@@ -7,7 +7,7 @@
 | 2027.1a or 2027.1b | TRIM; RatFS writes less often |
 | 2027.1b | Wi-Fi and Bluetooth through USB adapters |
 | 2027.2 | POSIX.1-1996 |
-| 2027.2a | RAID 0, RAID 1 and RAID 10; RatFS version 12: label and UUID |
+| 2027.2a | RAID 0, RAID 1 and RAID 10; RatFS version 12: label and UUID; finding duplicate files |
 | 2027.4 | POSIX.1-2001 |
 | 2027.8 | POSIX.1-2008; a swap partition for hibernation and fast boot |
 
@@ -113,6 +113,31 @@ To settle before starting:
 - Whether an older volume gets a UUID when it is first mounted to write, or
   only when somebody sets one. Without a label its place would change from
   `/mnt/part1` to `/mnt/<uuid>`.
+
+## 2027.2a: finding duplicate files
+
+Lists files with the same contents, so that the user can delete what is not
+needed. It changes nothing by itself, and works on every file system: the
+format of RatFS stays as it is.
+
+- [ ] **A command** that searches a folder: first files of the same size,
+      then a checksum of those, then byte by byte before it calls two files
+      the same. It shows how much space would come free.
+- [ ] **A regular search, off until the user turns it on**: never (as it
+      comes), every day, or every Monday, as the Software Center's update
+      check. It runs as the user, in the user's own folder, when the computer
+      has little else to do, and a notification says what it found.
+- [ ] **A window with the results**: choose which copies to delete; one of
+      each always stays.
+
+Not part of this: files that share blocks on the disk. That needs a count of
+users for every block, a copy before a shared block is changed, a checker
+that knows both, and a journal for all metadata.
+
+To settle before starting:
+
+- What the regular search leaves out: small files, hidden folders, projects
+  with their own copies (git).
 
 ## 2027.8: hibernation and fast boot
 
