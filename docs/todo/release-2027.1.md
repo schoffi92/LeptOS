@@ -75,12 +75,22 @@ Software Center. The wider list is in [usable-system.md](usable-system.md).
       - [x] 25 apps opened and closed 14 times over: the free memory stayed
         the same, and so did the speed.
       - [ ] Used by a person for a few days.
+- [ ] **The update source**, <https://leptos.schoffi.hu/>.
+      - [x] On the ISO as the Software Center's first source, with the build's
+        keys (`patching.md`, "The update source").
+      - [ ] The name in DNS, and a web server with a certificate: on 1 January
+        2027 the name did not exist yet.
+      - [ ] A signed list there, made with the final keys, and tried from
+        LeptOS. Its time is limited (90 days): renew it before.
+      - [ ] Apps that came with LeptOS cannot be updated from it: the Software
+        Center refuses what it did not install. To decide: let it take over
+        an app whose pack is signed with the source's own key.
 - [ ] **Signing keys**: make the final ones and back them up. After the
       release they cannot change.
 - [x] **Licences**: the exception for programs, in `LICENSE`, confirmed on
       31 December 2026: apps for LeptOS may be closed source.
 - [ ] **Release notes** (draft: [release-notes-2027.1.md](../release-notes-2027.1.md);
-      open: the two addresses, the ISO's SHA-256): what LeptOS is, what it needs, how to try it, and
+      open: the ISO's address and its SHA-256): what LeptOS is, what it needs, how to try it, and
       what does not work: no Wi-Fi, no Bluetooth, no browser with
       JavaScript; that it is tested in virtual machines and meant for them.
 

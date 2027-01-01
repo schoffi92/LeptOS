@@ -51,7 +51,8 @@ More in [install.md](install.md).
 - **Games**: LeptOS GP, Doom, game pads, achievements. Doom comes without
   its game data: put your `doom1.wad`, `doom.wad` or Freedoom's
   `freedoom1.wad` in the folder `.local/share/doom` of your home.
-- **Software Center**: installs and updates apps from signed sources. It
+- **Software Center**: installs and updates apps from signed sources.
+  LeptOS's own, <https://leptos.schoffi.hu/>, is there from the start. It
   looks for updates only if you tell it to.
 - **For programmers**: a terminal with the usual Unix commands, git, a C
   compiler, Lua, and the DevKit for writing and porting apps.
@@ -104,7 +105,7 @@ LeptOS comes without any warranty. Keep a copy of files that matter to you.
 
 - Download: `leptos-2027.1.iso`, from *(address on the author's site)*
 - Its SHA-256: *(from the final build)*
-- Source code: *(address on GitHub)*
+- Source code: <https://github.com/schoffi92/LeptOS>
 - Source code of GRUB, which starts LeptOS (Debian's, version
   2.12-9+deb13u4): <https://snapshot.debian.org/package/grub2/2.12-9%2Bdeb13u4/>
 - Report a fault: as an issue there. Please say which version of VirtualBox you

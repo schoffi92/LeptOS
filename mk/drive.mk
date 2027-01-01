@@ -38,6 +38,18 @@ DRIVE_ETC_ARGS += etc/pkg/keys/build.pub:0644=$(PACK_PUB)
 # The keys lpatch trusts for system patches (docs/patching.md): the build's
 # patch key (mk/tools.mk).
 DRIVE_ETC_ARGS += etc/patch/keys/build.pub:0644=$(PATCH_PUB)
+# The Software Center's first source: LeptOS's own apps and system updates,
+# signed with the same two keys. It asks there only when the user says so.
+# Without an address (make iso UPDATE_URL=) there is no source.
+UPDATE_URL  ?= https://leptos.schoffi.hu/
+UPDATE_CONF := $(if $(strip $(UPDATE_URL)),$(BUILD_DIR)/update-source.conf)
+DRIVE_ETC_ARGS += $(if $(UPDATE_CONF),etc/software/:0755 etc/software/sources/:0755 \
+                    etc/software/sources/leptos.conf:0644=$(UPDATE_CONF))
+# Every build looks (the address is no file); written only when it changes.
+$(BUILD_DIR)/update-source.conf: $(PACK_PUB) $(PATCH_PUB) FORCE
+	@new=$$(printf 'name = leptos\ntitle = LeptOS\nurl = %s\ntype = packs\non = yes\napp_key = %s\nsystem_key = %s' \
+	    '$(strip $(UPDATE_URL))' "$$(sed -n 2p $(PACK_PUB))" "$$(sed -n 2p $(PATCH_PUB))"); \
+	[ "$$new" = "$$(cat $@ 2>/dev/null)" ] || printf '%s\n' "$$new" > $@
 
 # The programs on the drive: DRIVE_PROGRAMS in /bin and
 # DRIVE_SYSTEM_PROGRAMS in /sbin (services run as root), stripped of debug
@@ -270,7 +282,7 @@ define drive_newline
 
 endef
 
-$(DRIVE): $(MKRATFS) $(RATFSCK) $(SOUND_SRC) $(DRIVE_FILES) $(DESKTOP_SRC) $(SHARED_DESKTOP_SRC) $(DRIVE_ETC) $(DRIVE_DAEMONS) $(CA_BUNDLE) src/user/scripts/scpt $(PACK_PUB) $(PATCH_PUB) \
+$(DRIVE): $(MKRATFS) $(RATFSCK) $(SOUND_SRC) $(DRIVE_FILES) $(DESKTOP_SRC) $(SHARED_DESKTOP_SRC) $(DRIVE_ETC) $(DRIVE_DAEMONS) $(CA_BUNDLE) src/user/scripts/scpt $(PACK_PUB) $(PATCH_PUB) $(UPDATE_CONF) \
           $(DRIVE_LIST) $(SHADOW) $(DRIVE_PROGRAM_FILES) $(FORM_SRC) $(LANG_SRC) $(ZONE_SRC) $(HYPH_SRC) $(FONTS) $(TTF_FILES) $(ICONS) $(THEMES) \
           $(LOOSE_PACKS) src/drive/var/lib/pkg/registry $(DRIVE_LIB_FILES) mk/libversions.mk $(DEVROOT)/.stamp tools/mkpatch/filelist.py tools/mkpatch/mkpatch.py \
           $(GRUB_BOOT_IMG) $(GRUB_CORE_IMG) $(GRUB_EFI_IMG) $(LOCALE_MO) $(LICENSE_STAMP)

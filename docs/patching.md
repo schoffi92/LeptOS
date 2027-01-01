@@ -360,6 +360,29 @@ It is a key of its own, not the pack key: whoever may sign apps cannot
 sign changes to the system. Keep the file: systems built on this machine
 trust only patches signed with it.
 
+## The update source
+
+The Software Center starts with one source, `leptos`, at
+<https://leptos.schoffi.hu/>. The build writes it to
+`/etc/software/sources/leptos.conf` (`mk/drive.mk`), with the public halves of
+the pack key as its app key and of the patch key as its system key. So the
+site's list and packs must be signed with the pack key of the release, its
+patches with the patch key, and the `id` in its `repo.json` must be `leptos`.
+How to make the site: the DevKit's `docs/software-center.md`, "Publishing a
+source".
+
+Who builds LeptOS with keys of their own needs a site of their own, or none:
+
+```
+make iso UPDATE_URL=https://example.org/leptos/
+make iso UPDATE_URL=
+```
+
+**Apps that came with LeptOS** (`/apps`) are not updated by either yet: patches
+leave packs out, and the Software Center refuses an app it did not install
+itself. `sudo pkg install new.lapp` does it, or `sudo pkg remove` first and
+then the Software Center.
+
 ## Tests
 
 At boot, `patchtest` (tests pack, as root) runs `lpatch --root` on a

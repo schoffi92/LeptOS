@@ -48,8 +48,8 @@ cable, not on any laptop.
 ## Needed for trust and comfort
 
 - [ ] **Updates over the internet.** The Software Center installs and
-      updates apps, and brings system updates, from signed sources. LeptOS
-      comes without a source of its own yet: its address has to be chosen.
+      updates apps, and brings system updates, from signed sources. LeptOS's
+      own, <https://leptos.schoffi.hu/>, is built in; the site is not up yet.
 - [ ] **Disk encryption.**
 - [ ] **Secure Boot:** LeptOS is unsigned.
 - [ ] **Editing text documents:** DOCX and ODT can be viewed, not edited
