@@ -7,7 +7,7 @@
 | 2027.1a or 2027.1b | TRIM; RatFS writes less often |
 | 2027.1b | Wi-Fi and Bluetooth through USB adapters |
 | 2027.2 | POSIX.1-1996 |
-| 2027.2a | RAID 0, RAID 1 and RAID 10; labels for RatFS volumes |
+| 2027.2a | RAID 0, RAID 1 and RAID 10; RatFS version 12: label and UUID |
 | 2027.4 | POSIX.1-2001 |
 | 2027.8 | POSIX.1-2008; a swap partition for hibernation and fast boot |
 
@@ -85,31 +85,34 @@ To settle before starting:
 
 RAID is no backup: a deleted file is gone from both disks.
 
-## 2027.2a: labels for RatFS
+## 2027.2a: RatFS version 12, label and UUID
 
 A RatFS volume has no name of its own: it mounts under its partition's
 (`/mnt/part1`). ext2 and FAT volumes have a label and mount under that.
 
-- [ ] **A label in the superblock**, in bytes that are 0 today: a volume
-      without one reads as before.
+Decided on 1 January 2027: format version 12, a label of 16 bytes as on
+ext2, and a UUID. LeptOS 2027.1 refuses a version 12 volume; with version 11
+its checker would write zeros over the label in a repair.
+
+- [ ] **Label (16 bytes) and UUID (16 bytes) in the superblock**, in bytes
+      that are 0 today: an older volume reads as one without them.
+- [ ] **The UUID**: random, made by `mkfs.ratfs` and the installer. It tells
+      two volumes with the same label apart, and a volume without a label
+      mounts under it, as on ext2.
 - [ ] **Setting it**: `mkfs.ratfs -L`, the Disks window when it formats, and
       a way to change the label of a volume that has files on it. The backup
-      superblock gets it too.
+      superblock gets both too.
 - [ ] **Using it**: the volume mounts at `/mnt/<label>` (`automount` takes a
-      label already, `fs` gives it none); the Disks window, `disks` and
-      `fsinfo` show it.
-- [ ] **The checker** keeps the label, and brings it back from the backup
+      label and a UUID already, `fs` gives it neither); the Disks window,
+      `disks` and `fsinfo` show both.
+- [ ] **The checker** keeps both, and brings them back from the backup
       superblock. `ratfs_spec.md` and `ratfs_vs_ext2.md` say so.
 
 To settle before starting:
 
-- A new version of the format (12), or not. The server of LeptOS 2027.1
-  keeps bytes of the superblock it does not know, but its checker writes
-  zeros there, so a repair would erase the label. With version 12, 2027.1
-  refuses the volume instead.
-- The length: 16 bytes as on ext2, or more (32).
-- A UUID at the same time: it would tell two volumes with the same label
-  apart, and the members of a RAID.
+- Whether an older volume gets a UUID when it is first mounted to write, or
+  only when somebody sets one. Without a label its place would change from
+  `/mnt/part1` to `/mnt/<uuid>`.
 
 ## 2027.8: hibernation and fast boot
 
