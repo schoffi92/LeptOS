@@ -14,7 +14,16 @@ and repairs them (`ratfsck.c`, see `docs/fsck.md`). Where this document says "th
 reference handler", that is a choice of `fs`, not a requirement of the format;
 everything else is the format itself.
 
-Current version: **11**. Oldest version a handler must still read: **8**.
+Current version: **11**, which is 0.11. Oldest version a handler must still
+read: **8** (0.8).
+
+**Version numbers.** The high 16 bits of the superblock's `version` are the
+major number, the low 16 bits the minor one: 11 is 0.11, 0x10000 will be 1.0,
+and 0x1007A would be 1.122. This document writes 0.x without the "0.".
+
+- **0.x:** a new version may be incompatible with the ones before it.
+- **From 1.0 on:** changes are optional or backward compatible. Every later
+  1.x handler reads and writes a 1.0 volume.
 
 ---
 

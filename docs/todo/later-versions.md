@@ -2,12 +2,12 @@
 
 | Version | |
 |---|---|
-| 2027.1a | the SATA driver's flush; a trash for each user |
+| 2027.1a | the SATA driver's flush; a trash for each user; the C++ library on the ISO |
 | 2027.1a or 2027.1b | TRIM; RatFS writes less often |
 | 2027.1b | Wi-Fi and Bluetooth through USB adapters |
 | 2027.1c | the Drosophila Scheduler: commands at a set time |
 | 2027.2 | POSIX.1-1996 |
-| 2027.2a | RAID 0, RAID 1 and RAID 10; RatFS version 12: label, UUID, space for root, checksums, hard links; a full disk; the trash's size and emptying; finding duplicate files |
+| 2027.2a | RAID 0, RAID 1 and RAID 10; RatFS 0.12: label, UUID, space for root, checksums, hard links; a full disk; the trash's size and emptying; finding duplicate files |
 | 2027.3 | real hardware: LeptOS on real PCs |
 | 2027.4 | POSIX.1-2001 |
 | 2027.8 | POSIX.1-2008; a swap partition for hibernation and fast boot |
@@ -34,6 +34,34 @@ the file system's.
 - [ ] **Each user has a trash of their own, on each disk.** Today there is
       one, `/trash`, on the system's disk: a file deleted on another disk is
       copied there first, and is not deleted when there is no room for it.
+
+## 2027.1a: the C++ library on the ISO
+
+LLVM's libc++ (with libc++abi and libunwind) is a port of the DevKit today,
+linked into every C++ program. It moves into LeptOS's own build and onto the
+ISO.
+
+- [ ] **The source** goes to `third_party/`, with its patch and its licence
+      (Apache 2.0 with the LLVM exception); the public repository fetches it.
+- [ ] **A shared library** in `/lib`, built as position-independent code.
+      Programs get smaller, and a fix reaches all of them at once.
+- [ ] **Exceptions through shared libraries**: libunwind finds the tables in
+      the program only, so LeptOS needs `dl_iterate_phdr` (libc and `ld.so`).
+      Then packs can have libraries written in C++ as well.
+- [ ] **The devkit** gets the headers and the library from LeptOS, as it does
+      the C libraries; its port goes, and `leptos-c++` links the shared one.
+      `-static-libc++` stays possible.
+- [ ] **A boot test**: exceptions, also through a library; threads,
+      `thread_local`, iostreams, `<filesystem>`.
+- [ ] The DevKit's C++ ports built again with it. Those built before keep
+      working: the library is inside them.
+
+To settle before starting:
+
+- The release of libc++: 12.0.1 (2021) was chosen for GCC 9. The build machine
+  has GCC 14, so a newer one is possible, with more of C++20 and 23.
+
+There is no C++ compiler on LeptOS: TinyCC is for C.
 
 ## 2027.1b: USB Wi-Fi and Bluetooth
 
@@ -120,15 +148,15 @@ To settle before starting:
 
 RAID is no backup: a deleted file is gone from both disks.
 
-## 2027.2a: RatFS version 12
+## 2027.2a: RatFS 0.12
 
 ### Label and UUID
 
 A RatFS volume has no name of its own: it mounts under its partition's
 (`/mnt/part1`). ext2 and FAT volumes have a label and mount under that.
 
-Decided on 1 January 2027: format version 12, a label of 16 bytes as on
-ext2, and a UUID. LeptOS 2027.1 refuses a version 12 volume; with version 11
+Decided on 1 January 2027: format version 0.12 (12 in the superblock), a label
+of 16 bytes as on ext2, and a UUID. LeptOS 2027.1 refuses a 0.12 volume; with 0.11
 its checker would write zeros over the label in a repair.
 
 - [ ] **Label (16 bytes) and UUID (16 bytes) in the superblock**, in bytes
@@ -252,7 +280,7 @@ LeptOS is for virtual machines. On a real PC people keep files they have no
 copy of, and the power does fail, so the disk comes first:
 
 - [ ] The SATA flush (2027.1a).
-- [ ] The journal for all metadata, and RatFS version 12 (2027.2a): checksums,
+- [ ] The journal for all metadata, and RatFS 0.12 (2027.2a): checksums,
       space for root. The format should not change soon after people keep
       their files on it.
 - [ ] Then the trials on real PCs: what may fail there is listed in
@@ -260,6 +288,19 @@ copy of, and the power does fail, so the disk comes first:
       in [install.md](../install.md), "Trying a real PC".
 
 RAID 1 is good to have by then, but not needed for it.
+
+**RatFS 1.0** (0x10000 in the superblock) is the format that stays: changes
+after it are optional or backward compatible (`ratfs_spec.md`, "Version
+numbers"). 0.x may still change in ways an older LeptOS cannot read.
+
+- [ ] Programs show the version as 0.12 and 1.0, not 12 and 65536 (`fsinfo`,
+      `fs`, `fsck.ratfs`).
+- [ ] From 1.0 on a server refuses only another major number, or a feature
+      flag that says so; today it refuses every newer version.
+
+To settle before starting:
+
+- When 1.0 comes. Proposed: with 2027.3, before people keep files on real PCs.
 
 ## 2027.8: hibernation and fast boot
 
