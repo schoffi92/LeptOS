@@ -7,7 +7,7 @@
 | 2027.1a or 2027.1b | TRIM; RatFS writes less often |
 | 2027.1b | Wi-Fi and Bluetooth through USB adapters |
 | 2027.2 | POSIX.1-1996 |
-| 2027.2a | RAID 0, RAID 1 and RAID 10; RatFS version 12: label and UUID; finding duplicate files |
+| 2027.2a | RAID 0, RAID 1 and RAID 10; RatFS version 12: label, UUID, space for root, checksums, hard links; `/tmp` in memory; finding duplicate files |
 | 2027.4 | POSIX.1-2001 |
 | 2027.8 | POSIX.1-2008; a swap partition for hibernation and fast boot |
 
@@ -85,7 +85,9 @@ To settle before starting:
 
 RAID is no backup: a deleted file is gone from both disks.
 
-## 2027.2a: RatFS version 12, label and UUID
+## 2027.2a: RatFS version 12
+
+### Label and UUID
 
 A RatFS volume has no name of its own: it mounts under its partition's
 (`/mnt/part1`). ext2 and FAT volumes have a label and mount under that.
@@ -108,11 +110,69 @@ its checker would write zeros over the label in a repair.
 - [ ] **The checker** keeps both, and brings them back from the backup
       superblock. `ratfs_spec.md` and `ratfs_vs_ext2.md` say so.
 
+### Space, flags, checksums, hard links
+
+Also decided on 1 January 2027. An inode has 4 unused bytes left: 2 for the
+number of links and 2 for the checksum. So inodes stay at 64 bytes, and
+volumes of version 8 to 11 are upgraded without a new format.
+
+- [ ] **5% of the blocks kept for root**, as on ext2: when users have filled
+      the disk, the system can still write. `mkfs.ratfs -m` sets another
+      share; `df` shows users what is free for them.
+- [ ] **Three kinds of feature flags**: one a server may ignore, one that
+      allows reading only, one that refuses the volume. Today every unknown
+      flag refuses it.
+- [ ] **Checksums** of the superblock and of each inode. A wrong one gives an
+      error and never wrong data; `fsck.ratfs` reports it. On a RAID 1 they
+      show which copy of an inode is the right one.
+- [ ] **Hard links** (`link`, `ln`), as POSIX has them: a count in the inode,
+      0 in an older volume meaning one name. Files only, not directories. The
+      checker counts the names, as on ext2, and no longer takes a second name
+      for damage.
+
+The journal for all metadata, which "RatFS writes less often" needs (above),
+may change the format too: best in the same version, so that it changes once.
+
 To settle before starting:
 
+- Whether the 5% have an upper limit: of 1 TB they are 50 GB.
 - Whether an older volume gets a UUID when it is first mounted to write, or
   only when somebody sets one. Without a label its place would change from
   `/mnt/part1` to `/mnt/<uuid>`.
+
+## 2027.2a: a full disk
+
+Some systems do not start, or nobody can log in, when the disk is full. Tried
+on 1 January 2027 with 2027.1 and not one free block: LeptOS starts, the
+desktop comes up, and a user can delete files. But `/tmp` is on the disk, and
+dialogs pass their answers through it: with a full disk a file dialog's answer
+is lost, and a settings window opens with the defaults in place of the user's
+values.
+
+Space set aside on the disk for temporary files could be filled as well.
+Better is not to need the disk:
+
+- [ ] **`/tmp` in memory**, a small file system of its own, empty at every
+      start. Programs need no change. It also spares an SSD many writes.
+- [ ] **Limits**, as it takes memory: a share of the memory for all of it, a
+      smaller one for each user, and a part only root can use.
+- [ ] **Large temporary files** go to the disk: `/var/tmp`, or `~/.tmp` of the
+      user. Look through the programs that write such files to `/tmp` (mail,
+      archives, the C compiler).
+- [ ] **A warning** when the disk is nearly full, with a way to the trash and
+      to the duplicate files (below).
+- [ ] **Settings are saved whole or not at all**: check that every program
+      writes a new file and renames it, so a full disk never leaves an empty
+      one.
+- [ ] **A boot test** with a full disk: start, log in, change a setting, open
+      a file dialog, delete a file.
+
+With the 5% for root, the system's own files have room as well.
+
+To settle before starting:
+
+- How much memory: proposed, a quarter of it at most, and half of that for
+  one user.
 
 ## 2027.2a: finding duplicate files
 
