@@ -6,7 +6,7 @@
 | 2027.1a | the SATA driver's flush; a trash for each user |
 | 2027.1a or 2027.1b | TRIM; RatFS writes less often |
 | 2027.1b | Wi-Fi and Bluetooth through USB adapters |
-| 2027.1c | a scheduler: commands at a set time |
+| 2027.1c | the Drosophila Scheduler: commands at a set time |
 | 2027.2 | POSIX.1-1996 |
 | 2027.2a | RAID 0, RAID 1 and RAID 10; RatFS version 12: label, UUID, space for root, checksums, hard links; a full disk; the trash's size and emptying; finding duplicate files |
 | 2027.4 | POSIX.1-2001 |
@@ -51,14 +51,14 @@ To settle before starting:
 - Firmware: many of these chips need a file from their maker. Whether its
   licence lets LeptOS ship it decides which chips are possible.
 
-## 2027.1c: a scheduler
+## 2027.1c: the Drosophila Scheduler
 
-LeptOS has none: `svcd` starts daemons at boot or by hand, a daemon can repeat
+LeptOS has no scheduler for programs: `svcd` starts daemons at boot or by hand, a daemon can repeat
 something by itself (`ldaemon_every`), and the Software Center's update check
 keeps a small schedule of its own. One scheduler for all, before the duplicate
 search and `trashratd` (2027.2a) need it.
 
-- [ ] **A daemon**, `schedratd` (`/etc/daemons`): runs commands every hour,
+- [ ] **A daemon**, `drosophilad` (`/etc/daemons`): runs commands every hour,
       day, week or month, or once at a given time.
 - [ ] **A run that was missed is made up** soon after the next start, once,
       as a PC is often off. A change of the clock or the time zone neither
@@ -67,7 +67,8 @@ search and `trashratd` (2027.2a) need it.
       root adds jobs of the system.
 - [ ] **Only when the computer has little else to do**, for a job that asks
       for it. A job still running is not started a second time.
-- [ ] **A command** to list, add, remove, pause and run jobs, and a page
+- [ ] **A command**, `drosophila`, to list, add, remove, pause and run jobs,
+      and a page
       **Schedule** in Settings: the last run, its result and output, the next
       run.
 - [ ] **Packs can bring jobs**, off until the user allows them.
@@ -230,8 +231,9 @@ format of RatFS stays as it is.
       then a checksum of those, then byte by byte before it calls two files
       the same. It shows how much space would come free.
 - [ ] **A regular search, off until the user turns it on**: never (as it
-      comes), every day, or every Monday: a job of the scheduler (2027.1c). It runs as the user, in the user's own folder, when the computer
-      has little else to do, and a notification says what it found.
+      comes), every day, or every Monday: a job of the scheduler (2027.1c).
+      It runs as the user, in the user's own folder, when the computer has
+      little else to do, and a notification says what it found.
 - [ ] **What the regular search skips** (decided on 1 January 2027): files
       under 1 MB, hidden folders, and git projects (a folder with a `.git`
       in it, and all below). The command skips the same, unless an option
