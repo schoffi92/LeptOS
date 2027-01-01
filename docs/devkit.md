@@ -16,7 +16,7 @@ system it was built with.
 
 | In the devkit | From |
 |---|---|
-| `include/` | the devroot (`mk/drive.mk`): the same headers `/bin/tcc` compiles with on LeptOS: every library's public headers, with the configuration headers its build used (`pnglibconf.h`, `jconfig.h`, `ogg/config_types.h`, FreeType's options through the devkit's own `ft2build.h`); LeptOS's own beyond the first five in `lept/` |
+| `include/` | the devroot (`mk/drive.mk`): the same headers `/bin/tcc` compiles with on LeptOS: every library's public headers, with the configuration headers its build used (`pnglibconf.h`, `jconfig.h`, `ogg/config_types.h`, FreeType's options through the devkit's own `ft2build.h`); LeptOS's own in `lept/`, but for those with a library of their own (`gfx.h`, `mgf.h`, `lgame.h`, ...) |
 | `lib/pkgconfig/` | `tools/mkpc.sh`: a `.pc` file for each library under its Linux name (`zlib`, `sdl2`, `freetype2`, `libavcodec`, ...); `prefix=${pcfiledir}/../..`, so it works wherever the devkit is |
 | `cmake/leptos.cmake` | `src/devkit/cmake`: the CMake toolchain file |
 | `lib/` | the devroot's start files (`crt1.o` = `crt0_dyn`), and the stripped shared libraries of `/lib`, as `lib<x>.so` |
@@ -26,7 +26,8 @@ system it was built with.
 | `sim/linux`, `sim/windows` | the simulator's builds (`mk/sim.mk`, `src/sim`), by `make devkit-sim` (`tools/mkdevkit.sh --sim`): simkernel and the programs it runs, stripped, without its own tests; a root made afresh from the drive's items (not the build's, which the tests write in), its modes in `root.modes`; and `cc/`, what `leptos-cc --sim` compiles Lua C modules with (`src/sim/cc`). Windows only when MinGW-w64 is installed (`DEVKIT_SIM_HOSTS`) |
 | `bin/mkpack`, `bin/packkey` | the build's host tools (`mk/tools.mk`) |
 | `templates/` | `src/devkit/templates` |
-| `docs/`, `lua/` | `src/devkit/docs`, `src/devkit/lua`, and from `docs/`: `manifest.md`, `gfx_api.md`, `mgf.md`, `lept2d.md`, `office.md`, `sheet.md`, `mail.md`, `pim.md`, `printing.md`, `lua_api.md`, `pack_keys.md`, `tinycc.md`, `form_dialog.md`, `file_types.md`, `threads.md`, `sdl2.md`, `opengl.md`, `video.md`, `screenshots.md`, `desktop.md`, `gamepads.md`; each also as HTML (`tools/md2html.py`). The devkit's own include `libraries.md`, `platform_comparison.md` and `posix.md` (the C library compared with macOS, FreeBSD and Linux) |
+| `licenses/` | `tools/mklicenses.sh`: the licence texts of other people's work in it (`docs/licenses.md`) |
+| `docs/`, `lua/` | `src/devkit/docs`, `src/devkit/lua`, and from `docs/`: `manifest.md`, `gfx_api.md`, `mgf.md`, `lept2d.md`, `office.md`, `sheet.md`, `mail.md`, `pim.md`, `printing.md`, `lua_api.md`, `pack_keys.md`, `tinycc.md`, `form_dialog.md`, `file_types.md`, `threads.md`, `virtual-machines.md`, `sdl2.md`, `opengl.md`, `video.md`, `clipboard.md`, `screenshots.md`, `desktop.md`, `gamepads.md`, `porting-games.md`, `games.md`, `daemons.md`, `sound.md`, `shared_libraries.md`; each also as HTML (`tools/md2html.py`). The devkit's own include `simulator.md`, `libraries.md`, `platform_comparison.md` and `posix.md` (the C library compared with macOS, FreeBSD and Linux) |
 
 `tools/mkdevkit.sh` puts it together in the build tree; `make devkit`
 copies that into the checkout. The boot test's packs need the devkit but
@@ -67,8 +68,9 @@ DevKit repository's ports and examples that build there, and how:
   the repository, makes a project from each template with `lapp-new`,
   builds and packs it with its Makefile (also projects called `myapp2` and
   `2-lib`, names that were trouble once), and checks the results: the C
-  programs start through `/lib/ld.so` and need only `libc.so.2` (and
-  `libgfx.so.2` for the window), every pack has its `SHA256SUMS`; and
+  programs start through `/lib/ld.so` and need only `libc.so.2` and the
+  libraries they use (`libgfx.so.2` and `libintl.so.1` for the window,
+  say), every pack has its `SHA256SUMS`; and
   `leptos-cc -c`, two sources, a library of one's own. Then the
   libraries (`src/devkit/check`): every header compiles on its own (a
   list of exceptions, each with its reason, in the script), a program

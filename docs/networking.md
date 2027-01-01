@@ -33,9 +33,9 @@ network is down.
 | `<rat/net.h>` | `src/include/rat/net.h` | netd's calls: `NET_INFO`, `NET_PING`, `NET_RESOLVE`, `NET_TCP_*`, `NET_UDP_*`, `NET_POLL`, `NET_FW_*`. |
 | BSD sockets | `src/user/posix/socket.c` | `socket`, `connect`, `bind`, `listen`, `accept`, `send`, `recv`, `poll`, `select`, `getaddrinfo` and the rest; the headers are in `src/user/posix/include`. |
 | httpc | `src/user/lib/httpc.c` | A small HTTP/1.1 client: http and https, redirects, chunked encoding. Shared by wget and curl. |
-| tls | `src/user/lib/tls.c` | TLS 1.2/1.3 on a connected socket, over Mbed TLS 4 (`third_party/mbedtls`). Checks the server's certificate against `/etc/ssl/certs/ca-certificates.crt` (Mozilla's list). httpc, tls and Mbed TLS are archives (`libnet.a`, `libmbedtls.a`): only programs that use them carry them. |
-| ossl | `src/user/lib/ossl/` | The OpenSSL API, the part a TLS client needs, over Mbed TLS: for programs written for OpenSSL (Links). Headers in `lib/ossl/include/openssl/`; an archive, `libossl.a`. |
-| libcurl | `third_party/curl` | curl's library (8.24.0), for NetSurf: http and https over Mbed TLS (curl's own backend), easy and multi interfaces. Configured by `src/user/lib/curl/curl_config.h`; an archive, `libcurl.a`, linked only into the programs that ask for it. (`/bin/curl` is our own tool, not this.) |
+| tls | `src/user/lib/tls.c` | TLS 1.2/1.3 on a connected socket, over Mbed TLS 4 (`third_party/mbedtls`). Checks the server's certificate against `/etc/ssl/certs/ca-certificates.crt` (Mozilla's list). httpc, tls and Mbed TLS are one shared library, `/lib/libtls.so`. |
+| ossl | `src/user/lib/ossl/` | The OpenSSL API, the part a TLS client needs, over Mbed TLS: for programs written for OpenSSL (Links). Headers in `lib/ossl/include/openssl/`; also in `libtls.so`. |
+| libcurl | `third_party/curl` | curl's library (8.24.0), for NetSurf: http and https over Mbed TLS (curl's own backend), easy and multi interfaces. Configured by `src/user/lib/curl/curl_config.h`; a shared library, `/lib/libcurl.so`. (`/bin/curl` is our own tool, not this.) |
 | NetSurf's libraries | `third_party/netsurf` | From NetSurf 3.11, for the browser: the HTML parser (hubbub), the DOM (libdom), CSS (libcss), the public suffix list, Unicode, GIF and BMP decoders. One archive each, linked only into programs that ask for them (`NS_PROGRAM` in `src/user/mk/netsurf-libs.mk`). No network code of their own: NetSurf fetches through libcurl. |
 
 ## How a call becomes packets
@@ -140,8 +140,8 @@ broadcast address works with or without it.
 | `ifconfig` | The interface: MAC address, link, address, router, DNS server, lease. |
 | `netcfg [dhcp [dns A] \| static A/SIZE ROUTER [dns A] \| reload]` | Show how the address is got (DHCP or fixed), or change it (root): see Addresses. |
 | `ping [-c N] [-s size] host` | ICMP echo, with round-trip times. Takes names or numbers. |
-| `wget [-q] [-S] [-O file] [-P dir] [-T s] [--no-check-certificate] URL...` | Download to files. Redirects are followed; existing files are never overwritten (`name.1`, ...); progress bar on a terminal. |
-| `curl [-LiIfsSvk] [-o file \| -O] [-X m] [-H h] [-d data\|@file] [-w fmt] URL` | Transfer one URL to standard output or a file; POST, extra headers, `-w '%{http_code}\n'`. Exit codes as curl's. |
+| `wget [-q] [-S] [-O file] [-P dir] [-T s] [-U agent] [--max-redirect N] [--no-check-certificate] URL...` | Download to files. Redirects are followed; existing files are never overwritten (`name.1`, ...); progress bar on a terminal. |
+| `curl [-LiIfsSvk] [-o file \| -O] [-X m] [-H h] [-d data\|@file] [-A agent] [-m s] [-w fmt] URL` | Transfer one URL to standard output or a file; POST, extra headers, `-w '%{http_code}\n'`. Exit codes as curl's. |
 | `links [URL]`, `links -dump URL` | The Links web browser, in the terminal; `-dump` writes the page as text. See `links.md`. |
 
 ### HTTPS

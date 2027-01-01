@@ -131,6 +131,7 @@ single boot), or in a menu entry of `src/boot/grub.cfg`:
 | `clock=tick` | the clock counts ticks (no HPET or PM timer used) |
 | `nogpu` | the graphics card is left alone: the display keeps the firmware's framebuffer |
 | `ncpus=<n>` | start at most n processors in all; `ncpus=1`: only the first. Without it all, in VirtualBox all but the last (docs/smp.md) |
+| `patcher` | with `root=ram`: the System Patcher's window in place of the login screen (`upgrading.md`) |
 | `tests` | The boot tests run once the system is up (GRUB: Tests > Boot tests) |
 | `nosvm`, `novmx` | AMD's SVM or Intel's VT-x stays off (either word does): no virtual machines |
 | `panic=<s>` | restart that many seconds after a panic |

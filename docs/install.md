@@ -282,14 +282,14 @@ VirtualBox:
 
 ## NVMe
 
-`nvmed` (`src/user/programs/nvmed`) serves the first namespace of the first
-NVMe controller as `nvme0`, with the same block protocol as the SATA driver,
-so nothing above it changes. It resets the controller, sets up the admin
-queue and one I/O queue pair, and polls for completions (as `ahcid` does).
-A namespace with 4 KiB blocks is still served in 512-byte blocks: a write
-that covers part of a block reads the block first. With a volatile write
-cache, every write is followed by a FLUSH, so a write that returned is on
-the disk.
+`nvmed` (`src/user/programs/nvmed`) serves the first namespace of one
+NVMe controller (`nvme0`, `nvme1`, ...: one `nvmed` each), with the same
+block protocol as the SATA driver, so nothing above it changes. It
+resets the controller, sets up the admin queue and one I/O queue pair,
+and polls for completions (as `ahcid` does). A namespace with 4 KiB
+blocks is still served in 512-byte blocks: a write that covers part of a
+block reads the block first. With a volatile write cache, every write is
+followed by a FLUSH, so a write that returned is on the disk.
 
 ## Trying a real PC
 
@@ -347,13 +347,15 @@ the kernel arguments restarts by itself ten seconds after a panic.
 
 Known risks, untried:
 
-- No I/O APIC: a PCI device without MSI whose line is above 15 is
-  polled by its driver, which works but costs time (`interrupts.md`).
+- No I/O APIC: a PCI device without MSI whose line is above 15 has no
+  interrupt. A network card or the USB controller is then polled, which
+  works but costs time; a sound card is not used (`interrupts.md`).
 - On an I219, Linux applies chip-specific workarounds that e1000d does
   not. If the link comes up but frames are lost at gigabit speed, that is
   the first suspect.
-- Graphics: Intel display 12/13 only (`display.md`); other cards keep
-  the firmware's framebuffer, at the firmware's resolution.
+- Graphics: Intel only, display 7 to 10, 12 and 13 (Haswell to Comet Lake,
+  Tiger to Raptor Lake; `display.md`); other cards keep the firmware's
+  framebuffer, at the firmware's resolution.
 - Wi-Fi and Bluetooth: none.
 
 ## Limits

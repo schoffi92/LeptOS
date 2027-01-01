@@ -1,6 +1,6 @@
 # What LeptOS lacks as an everyday system
 
-As of 31 December 2026. Collected from the documents and a keyword search of
+As of 1 January 2027. Collected from the documents and a keyword search of
 the source, not by testing each part: check an item before starting on it.
 
 LeptOS is usable in a virtual machine. It has a desktop, an installer, a
@@ -47,10 +47,9 @@ cable, not on any laptop.
 
 ## Needed for trust and comfort
 
-- [ ] **Updates over the internet.** Upgrades come from a disc
-      ([upgrading.md](../upgrading.md)) or a patch file
-      ([patching.md](../patching.md)). No online updates or app catalogue
-      were found.
+- [ ] **Updates over the internet.** The Software Center installs and
+      updates apps, and brings system updates, from signed sources. LeptOS
+      comes without a source of its own yet: its address has to be chosen.
 - [ ] **Disk encryption.**
 - [ ] **Secure Boot:** LeptOS is unsigned.
 - [ ] **Editing text documents:** DOCX and ODT can be viewed, not edited
@@ -67,5 +66,5 @@ cable, not on any laptop.
    change all the other priorities.
 2. Fill the gaps in files and between processes. They are well defined, can
    be tested in virtual machines, and make most later ports easier.
-3. Online updates, so that testers get fixes without a new disc.
+3. LeptOS's own update source, so that testers get fixes without a new disc.
 4. The browser and Wi-Fi, the two largest jobs.

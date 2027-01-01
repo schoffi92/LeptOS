@@ -6,7 +6,7 @@ that layer does not do yet, and ranks what would matter most to add.
 
 The lists come from `libc.so`'s exported symbols, the POSIX layer's
 sources and the other documents (`threads.md`, `signals.md`,
-`shell.md`), as of 2026-12-24. Every interface of POSIX.1-1990 (IEEE
+`shell.md`), as of 2027-01-01. Every interface of POSIX.1-1990 (IEEE
 1003.1-1990) is there, checked by the boot test `p90test` (below,
 "POSIX.1-1990"); what is missing is from the later editions.
 
@@ -28,7 +28,8 @@ For a picture of the whole:
   `fork` makes, and private file mappings), `mprotect`, `munmap`.
 - **Threads** (`threads.md`): `pthread` threads, mutexes, condition
   variables, read-write locks, barriers, spinlocks, keys, `pthread_once`,
-  unnamed semaphores.
+  unnamed semaphores; which processors a thread may use
+  (`sched_setaffinity`, `smp.md`).
 - **Signals** (`signals.md`): `sigaction`, masks per thread, `kill`,
   `setitimer`, `alarm`, `sigtimedwait`, `sigwaitinfo`, job control on
   terminals.
@@ -37,7 +38,7 @@ For a picture of the whole:
   `isatty`, `tcsetpgrp`; `/dev/tty` opens the controlling terminal
   (`ctermid`), which `ttyname` names. Other ptys have no path.
 - **Network:** IPv4 TCP and UDP sockets, `select`, `poll`,
-  `getaddrinfo`.
+  `getaddrinfo`, `getifaddrs`, `if_nametoindex`.
 - **Processes:** `fork` (copy-on-write) and the `exec` family,
   real, effective and saved IDs, set-user-ID programs (root volume only).
 - **Files, more:** `fcntl` record locks, FIFOs (`mkfifo`), `cpio` and
@@ -58,7 +59,7 @@ For a picture of the whole:
   attributes, no `addchdir` file action.
 - `waitid`, `wait3`, `wait4`.
 - `getrlimit` and `setrlimit`.
-- `nice`, `getpriority`, `setpriority`, `sched_setaffinity`.
+- `nice`, `getpriority`, `setpriority`.
 - `setreuid`, `setregid`, `setgroups`, `initgroups`, `getgrouplist`:
   there are no supplementary groups (`getgroups` returns none).
   (`seteuid` and `setegid` work.)
@@ -124,7 +125,7 @@ For a picture of the whole:
 
 - `socket()` takes `AF_INET` only, with TCP or UDP: no IPv6
   (`AF_INET6`), no local sockets (`AF_UNIX`), no raw sockets.
-- `getifaddrs`, `if_nametoindex`, `getprotobyname`.
+- `getprotobyname`.
 - `epoll`, `pselect`, `ppoll`, `eventfd`, `signalfd`, `timerfd`.
 
 ### Terminals
@@ -165,7 +166,6 @@ the first group fits LeptOS's design as it is.
 | `MAP_SHARED` writable file mappings, `msync` | LMDB, some databases; SQLite's memory-mapped I/O | Moderate to large: the kernel and the file system services keep the pages in step |
 | `posix_openpt`, `grantpt`, `unlockpt`, `ptsname` | Terminal emulators, tmux, expect, an SSH server | Small: ptyd is there |
 | `waitid`, `wait4` | Build tools, test runners | Small |
-| The `posix_spawn` attributes (process group, signal mask, signal defaults) | Every program that starts others: without `fork`, `posix_spawn` should do all POSIX lets it | Small to moderate |
 | `fchown`, `pipe2`, `dup3`, `confstr`, `sync` | configure scripts, ported tools | Trivial |
 
 ### Nice to have
@@ -226,7 +226,7 @@ six steps, half of them in the POSIX layer alone:
 2. Directory descriptors and the `*at` calls (user space).
 3. `getrlimit` and `setrlimit`.
 4. File locks: `flock` (`fcntl` record locks are done: P5).
-5. `posix_openpt` and the pty calls; the `posix_spawn` attributes.
+5. `posix_openpt` and the pty calls.
 6. `AF_UNIX` stream sockets, then descriptor passing.
 
 Each with checks in `posixtest`, as the other POSIX work has.
@@ -234,9 +234,9 @@ Each with checks in `posixtest`, as the other POSIX work has.
 ## POSIX.1-1990
 
 Every interface of IEEE 1003.1-1990 (sections 3 to 10) is there. They
-came as a phase of their own, step by step, each checked by the boot test
-`p90test` (133 checks; `/apps/tests/bin/p90test`, run from
-`tests.list`). Its own choices, where the standard leaves one:
+came as a phase of their own, step by step, each checked by the boot
+test `p90test` (`/apps/tests/bin/p90test`, run from `tests.list`). Its
+own choices, where the standard leaves one:
 
 | Where | LeptOS |
 |---|---|
@@ -325,18 +325,18 @@ The steps:
   keeps them. `lockd` keeps up to 1024 locks; past that `ENOLCK`. In the
   simulator there is no `lockd`: `ENOLCK`.
 - **Done (P6):** FIFOs. `mkfifo` (the function and the command) makes a
-  named pipe on a RatFS volume (a new inode type; RatFS version 10, which
-  a version 9 volume becomes when mounted to write) or an ext2 one. The
-  file only names the pipe: opening it, the C library asks the pty
-  service for an end of the pipe that service keeps for that file, and
-  the bytes go through it as through any pipe of `ptyd`. Whoever opens
-  first waits for the other side: a reader for a writer, a writer for a
-  reader. With `O_NONBLOCK` a reader opens at once and a writer with no
-  reader gets `ENXIO`. `O_RDWR`, which POSIX leaves undefined, is
-  refused with `EINVAL`. A signal ends a waiting open (`EINTR`). The pipe
-  and what is still in it go when the last end closes. `fsck.ratfs` knows
-  the new type (and clears a FIFO that holds data). The simulator's
-  filesystem has no FIFOs: `EINVAL`.
+  named pipe on a RatFS volume (an inode type of its own, since RatFS
+  version 10; an older volume is upgraded when mounted to write) or an
+  ext2 one. The file only names the pipe: opening it, the C library asks
+  the pty service for an end of the pipe that service keeps for that
+  file, and the bytes go through it as through any pipe of `ptyd`.
+  Whoever opens first waits for the other side: a reader for a writer, a
+  writer for a reader. With `O_NONBLOCK` a reader opens at once and a
+  writer with no reader gets `ENXIO`. `O_RDWR`, which POSIX leaves
+  undefined, is refused with `EINVAL`. A signal ends a waiting open
+  (`EINTR`). The pipe and what is still in it go when the last end
+  closes. `fsck.ratfs` knows the new type (and clears a FIFO that holds
+  data). The simulator's filesystem has no FIFOs: `EINVAL`.
 - **Done (P7):** real, effective and saved user and group IDs, in the
   kernel (`_POSIX_SAVED_IDS`). The effective ones are what every check
   uses: services learn them with each call, as before. `getuid` and

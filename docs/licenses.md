@@ -139,7 +139,8 @@ The licence texts are on the image in `/usr/share/licenses`, one file for
 each work, with a list in `README` there (`less
 /usr/share/licenses/README`), and in the devkit's `licenses/`. The packs
 carry those of the programs in them as well, since a pack can be passed on
-alone: Doom, Links, NetSurf, ffplay, LeptOS GP and the EPUB reader.
+alone: Doom, Links, NetSurf, ffplay, LeptOS GP, the EPUB reader, and the
+fonts' in Documents, Spreadsheet and Mail.
 
 `tools/mklicenses.sh` has the table and makes the files, out of the
 libraries' own licence files, and out of `src/licenses` for the few that

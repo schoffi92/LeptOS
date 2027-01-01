@@ -30,7 +30,8 @@ writes "vector *v*" to the CPU's local APIC, with no line and no router in
 between. Every PCIe device must support MSI.
 
 LeptOS does not program the I/O APIC; a PCI device without MSI whose line
-is above 15 is polled by its driver.
+is above 15 has no interrupt ("Setting a device up", below, says what
+happens then).
 
 ## The local APIC
 
@@ -64,8 +65,9 @@ their kernel arguments.
 ## Setting a device up: `pci_irq_setup`
 
 `src/kernel/hardware/pci.c`. The kernel calls it for each device it gives
-a driver (the network card, the sound card, VMMDev) before starting the
-driver. It picks, in order:
+a driver (the network card, the sound card, the USB controller, VMMDev)
+before starting the driver. (The disk drivers get no interrupt: they
+poll.) It picks, in order:
 
 1. **MSI-X**, if the device has the capability: entry 0 of its table gets
    the local APIC's address and the vector; the function is masked while
@@ -73,12 +75,13 @@ driver. It picks, in order:
 2. **MSI**: the address and data registers in the capability; one
    message, vector 0 unmasked if the device can mask vectors.
 3. **The legacy line**, if it is below 16.
-4. **Polling**: no interrupt at all (`PCI_IRQ_POLL`); the driver checks the
-   device on a timer.
+4. **Polling**: no interrupt at all (`PCI_IRQ_POLL`); the driver of a
+   network card or the USB controller checks the device on a timer. A
+   sound card or VMMDev is left alone then: its driver is not started.
 
 With MSI or MSI-X the device's legacy line is turned off (the command
 register's "interrupt disable" bit), so it cannot also raise the old line.
-The result is in the log: `Ethernet card 82574L ... MSI-X 16`, `... IRQ line
+The result is in the log: `Ethernet card 82574L ... MSI-X 17`, `... IRQ line
 11`.
 
 The kernel option `nomsi` (on the GRUB command line) turns MSI off: every
@@ -168,16 +171,21 @@ its work, and calls `sys_irq_ack(irq)`.
 
 ## Drivers that poll until the first interrupt
 
-The network drivers (`e1000d`, `rtl8168d`), the sound drivers (`ac97d`,
-`hdad`) and `vmmdevd` look at their device every 10 ms until the first
-interrupt has arrived, and then only when told. VirtualBox with UEFI and
-the ICH9 chipset leaves the legacy lines unrouted, and real UEFI PCs may
-too. AC'97 has no MSI, so there `ac97d` polls for good: it uses longer
-buffers then, and asks `audiod` for a bigger ring. A card
-whose interrupt never comes (no MSI and an unprogrammed router) still
-works, a little slower; after three looks that found work, the driver
-says so once: `e1000d: IRQ 11 does not arrive; checking the card every 10
-ms`.
+The network drivers (`e1000d`, `rtl8168d`) and `vmmdevd` look at their
+device every 10 ms until the first interrupt has arrived, and then only
+when told. VirtualBox with UEFI and the ICH9 chipset leaves the legacy
+lines unrouted, and real UEFI PCs may too.
+
+The sound drivers (`ac97d`, `hdad`) always look when no interrupt has come
+for 10 ms. If none comes in the first second, or later ones often come
+late (a virtual machine may hold them back while its processor is busy),
+they change to longer buffers and ask `audiod` for a bigger ring. AC'97
+has no MSI, so with unrouted lines `ac97d` polls for good.
+
+A network card whose interrupt never comes (no MSI and an unprogrammed
+router) still works, a little slower; after three looks that found work,
+the driver says so once: `e1000d: IRQ 11 does not arrive; checking the
+card every 10 ms`.
 
 ## Later
 

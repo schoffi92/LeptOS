@@ -21,8 +21,8 @@
 - [ ] **RatFS writes less often**: changed blocks stay in the cache and go
       out together after some seconds, at once for `fsync` and a shutdown.
       Today 100 bytes added to a file write two blocks of 4 KB. First the
-      journal must cover all metadata, not only renames, or a power cut
-      could damage the volume.
+      journal must cover all metadata, not only renames and cut files, or a
+      power cut could damage the volume.
 
 Which physical block is written is the SSD's own work (wear levelling), not
 the file system's.

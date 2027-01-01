@@ -72,7 +72,7 @@ Stored in the first 512 bytes of block 0.
 | Offset | Type      | Field          | Meaning |
 |-------:|-----------|----------------|---------|
 | 0      | char[8]   | magic          | `"RATFS01"` (7 chars + NUL) |
-| 8      | u32       | version        | format version (currently 9) |
+| 8      | u32       | version        | format version (currently 11) |
 | 12     | u32       | block_size     | 512, 2048 or 4096 |
 | 16     | u32       | block_count    | blocks in the whole filesystem |
 | 20     | u32       | bitmap_start   | first block-bitmap block (always 1) |

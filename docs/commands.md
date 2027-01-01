@@ -26,7 +26,7 @@ ls [-1aAdlhRrStFC] [path...]
 
 | Option | Does |
 |---|---|
-| `-l` | long form: mode, owner, group, size, the date (where the filesystem keeps one: ext2 does, RatFS not), name |
+| `-l` | long form: mode, owner, group, size, the date of the last change (nothing where it is not known: a file from before RatFS kept times), name |
 | `-h` | with `-l`: sizes as `1.5K`, `20M` |
 | `-a` / `-A` | also names that start with a dot (`-A`: without `.` and `..`) |
 | `-d` | a directory itself, not what is in it |
@@ -131,7 +131,7 @@ stat -L ...                a link's target, not the link
 | `%a` `%A` | mode in octal / as `-rw-r--r--` |
 | `%u` `%U` `%g` `%G` | owner and group, number and name |
 | `%i` `%h` `%b` | inode, links, blocks |
-| `%Y` `%y` / `%X` `%x` | last change / last read: seconds, date (0 on RatFS) |
+| `%Y` `%y` / `%X` `%x` | last change / last read: seconds, date (0: not known; RatFS and FAT keep only the last change, and give it for both) |
 | `%%` | a percent sign |
 
 ### find
@@ -644,6 +644,7 @@ pack without `--allow-untrusted`.
 
 ```
 devkit update | list | install name | build name
+devkit remove name | clean name | log name | key
 ```
 
 Downloads the DevKit's ports and examples, builds them here and installs
@@ -692,7 +693,7 @@ date                 Fri Dec 18 05:46:25 CET 2026
 date +FORMAT         date +%Y-%m-%d, date '+%H:%M:%S', +%s (seconds since 1970)
 date -u              in UTC
 date -d @SECONDS     that moment, not now
-date -r FILE         the file's last change (on ext2)
+date -r FILE         the file's last change
 date -I, date -R     2026-12-18 / Fri, 18 Dec 2026 05:46:25 +0100
 date -s TIME         set the clock (root): '2026-12-18 14:30[:05]', 14:30 (today), @SECONDS
 ```
@@ -1099,14 +1100,20 @@ Anyone may list; the rest is root's (`sudo daemon ...`). See `docs/daemons.md`.
 
 | Programs | Where they are described |
 |---|---|
+| `sh` | `docs/shell.md` |
 | `pkg`, `applaunch`, `open` | `docs/manifest.md`, `docs/file_types.md` |
 | `ping`, `ifconfig`, `netstat`, `arp`, `nslookup`, `traceroute`, `telnet`, `nc`, `wget`, `curl` | `docs/networking.md` |
 | `soundctl`, `record` | `docs/sound.md` |
+| `notify` | `docs/gfx_api.md` |
+| `glinfo` | `docs/opengl.md` |
+| `fontbake` | `docs/form_dialog.md` |
 | `git` | `docs/git.md` |
 | `tcc`, `leptos-cc` (`cc`) | `docs/tinycc.md` |
 | `minisign`, `age`, `age-keygen`, `ssh-keygen` | `docs/signing.md` |
 | `ffmpeg`, `ffprobe` | `docs/video.md` |
 | `mkfs.ext2` | `docs/ext2.md` |
+| `fsck.ratfs`, `fsck.ext2` (in `/sbin`) | `docs/fsck.md` |
+| `leptinstall`, `lpatch`, `sysupgrade` (in `/sbin`) | `docs/install.md`, `docs/patching.md`, `docs/upgrading.md` |
 | `lua` | `docs/lua_api.md` (`lua --test`: a pack's unit tests; `lua -m`: the modules, and what one offers) |
 | `settings`, `timeset`, `netset`, `userset`, `diskset` | `docs/settings.md` |
 | `edit`, `logview`, `terminal`, ... | the windows of the desktop |

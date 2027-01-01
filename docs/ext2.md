@@ -32,23 +32,31 @@ On a standard boot:
 
 | Path | What | Where |
 |---|---|---|
-| `/mnt/data` | ext2, labelled `data` | the SATA disk's partition 2 (made by diskinit) |
+| `/mnt/data` | ext2, labelled `data` | the disk's partition 2 (made by diskinit) |
+
+Started with the boot tests (GRUB: Tests, Boot tests), three more:
+
+| Path | What | Where |
+|---|---|---|
 | `/mnt/ext2test` | ext2, a small test volume with files | partition 2 of the RAM disk image |
 | `/mnt/fresh` | ext2, formatted at every boot by LeptOS's `mkfs.ext2` | partition 3 of the RAM disk image |
 | `/mnt/part1` | RatFS, a second one | partition 1 of the RAM disk image |
 
 The RAM disk image is a GRUB module; whatever is written there is gone at the
-next boot. `/mnt/data` is on the virtual SATA disk and stays.
+next boot. `/mnt/data` is on the disk and stays. Volumes on other disks and
+USB sticks mount themselves too (`docs/usb.md`).
 
 ## The disk layout
 
-A blank SATA disk (sector 0 all zeros) is laid out once, at its first boot,
-by `diskinit`:
+A blank disk (its first MiB and its end all zeros) is laid out once, at its
+first boot, by `diskinit`. It gets a GPT. Two of its partitions matter here;
+the other three are for starting from the disk (`docs/install.md`, "The
+disk"):
 
-| Partition | Type | Start | Size | Contents |
+| Partition | Type | Where | Size | Contents |
 |---|---|---|---|---|
-| 1 | `0x7F` | LBA 2048 (1 MiB) | `rootsize=`, else 10% of the disk but at least 1 GiB | the RatFS root, formatted at that size and filled from the RAM drive |
-| 2 | `0x83` (Linux) | after partition 1 | the rest of the disk, at most 2 TiB | ext2, labelled `data`, a random UUID |
+| 1 | LeptOS root | after the boot partitions | `rootsize=`, else 10% of the disk but at least 1 GiB | the RatFS root, formatted at that size and filled from the RAM drive |
+| 2 | Linux | after partition 1 | the rest of the disk | ext2, labelled `data`, a random UUID |
 
 **The root's size** is the user's choice, made once, when the disk is laid
 out. diskinit runs before there is a screen or a keyboard, so it cannot ask.
@@ -62,9 +70,9 @@ load_ratkernel rootsize=8G        # also 512M; a bare number is MiB
 
 The LeptOS entry in `src/boot/grub.cfg` gives the example in a comment. To
 use it, add it to `load_ratkernel` there, or edit the entry once at the GRUB
-menu (`e`) before the first boot of a new disk. Whatever is asked for, partition 1 is never smaller than what the
-RAM drive holds plus 16 MiB. If partition 2 would get less than 16 MiB,
-partition 1 takes the whole disk.
+menu (`e`) before the first boot of a new disk. Whatever is asked for, partition 1 is
+never smaller than what the RAM drive holds plus 16 MiB. If partition 2 would get less than 16 MiB,
+partition 1 takes the whole disk but the boot partitions.
 
 **Filling it.** diskinit formats partition 1 with the RatFS library
 (`src/user/lib/ratfs/`) at its full size, with a journal as the RAM drive
@@ -74,13 +82,15 @@ A backup superblock goes into the partition's last sector. Disks laid out
 before this change (a 48 MiB RatFS in a 256 MiB partition) keep working as
 they are; a new disk gets the new layout.
 
-The MBR is written last: until it is there, the disk still reads as blank and
+The partition table is written last: until it is there, the disk still reads as blank and
 the next boot starts again, so an interrupted layout never leaves half a disk.
 A disk too small even for partition 1 gets RatFS from sector 0, as before
 partitions.
 
 Other disks are left alone:
 
+- A disk with an MBR and the same partitions (the layout before this one):
+  used as it is.
 - RatFS at sector 0 (the layout before partitions): kept as it is, as the
   root, without an ext2 volume. To get the new layout, give the VM a new
   disk.
@@ -89,7 +99,7 @@ Other disks are left alone:
 
 At boot the kernel starts `diskpart` for partitions 1 and 2 of `"disk"` (as
 `disk1` and `disk2`). `fsck.ratfs -p` checks `disk1` if it was not left
-clean, then `fs` mounts it as the root when the disk has this MBR, else the
+clean, then `fs` mounts it as the root when the disk has this layout, else the
 whole disk or the RAM drive, as before. In `/kernel/launch.list`,
 `fsck.ext2 -p disk2` checks partition 2 in the same way, and then
 `ext2fs disk2 ext2data` serves it.
@@ -132,8 +142,10 @@ What it does:
   superblock are kept exact; the 5% kept for root is enforced.
 - Changing an indexed directory clears its index flag, as old ext2 drivers
   do. The directory stays correct; `e2fsck -D` can index it again.
-- Devices, pipes and sockets made elsewhere are listed (as files) but cannot
-  be opened, and LeptOS makes none.
+- Named pipes: `mkfifo` makes them, and their bytes go through the pty
+  service.
+- Devices and sockets made elsewhere are listed (as files) but cannot be
+  opened, and LeptOS makes none.
 
 ### Writing safely
 
@@ -220,17 +232,17 @@ clean):
 - **Another VM:** attach the same `.vdi` to a Linux VM as a second disk and
   `mount /dev/sdb2 /mnt`.
 - **WSL or a Linux host:** convert the disk to a raw image and cut the
-  partition out at its offset, from the MBR:
+  partition out at its first sector, which `fdisk -l` shows:
 
   ```
   VBoxManage clonemedium disk leptos.vdi leptos.raw --format RAW
-  # partition 2 starts at LBA 526336 on a 1 GiB disk (fdisk -l leptos.raw says)
-  dd if=leptos.raw of=data.img bs=512 skip=526336
+  fdisk -l leptos.raw           # partition 2: START and SECTORS
+  dd if=leptos.raw of=data.img bs=512 skip=START count=SECTORS
   e2fsck -fn data.img
   sudo mount -o loop data.img /mnt
   ```
 
-  Changes made there go back with the reverse: `dd ... seek=526336
+  Changes made there go back with the reverse: `dd ... seek=START
   conv=notrunc`, then `VBoxManage convertfromraw`.
 
 Linux may write things LeptOS then serves as described above: an indexed
@@ -279,7 +291,7 @@ gained, for every filesystem:
 - the errors `RAT_ENAMETOOLONG`, `RAT_EXDEV` (rename or link across two
   filesystems), `RAT_EROFS` and `RAT_EMLINK`.
 
-RatFS answers what it can: one link, times of 0, `RAT_EPERM` for a hard
-link, truncation to 0 or longer. The POSIX layer passes it all on
+RatFS answers what it can: one link, the modification time for all three
+(since its version 11), and `RAT_EPERM` for a hard link. The POSIX layer passes it all on
 (`stat`, `link`, `utimes`/`utimensat`, `truncate`, `statvfs`), so ported
 programs see real times and link counts on ext2.

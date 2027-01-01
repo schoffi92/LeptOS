@@ -2,8 +2,7 @@
 
 A third look for LeptOS, after Light and Dark, after the
 pop-up windows of old computers: cream paper, thick black
-outlines, and flat yellow, teal and orange. It is being tried on the
-`retro-design` branch.
+outlines, and flat yellow, teal and orange.
 
 Pick it in **Appearance → Theme → Retro**. It is saved as `theme=retro` in
 `~/.config/appearance`, and every program draws it from the theme file
@@ -74,10 +73,8 @@ Outlines, borders and rules are 2 pixels thick (the metrics `outline`,
   inverse video, comes out as a paper-on-ink band.
 - **Kernel journal** (`programs/logview`): the theme's `log_background`,
   `log_text`, `log_program` (lines from programs) and `log_notice`. Retro
-  is ink on paper, with programs' lines in green and notes in orange. init
-  starts it as root before anyone logs in, so it starts in root's theme
-  (`/.config/appearance`); once a session starts, it follows the
-  session's theme (see below).
+  is ink on paper, with programs' lines in green and notes in orange.
+  `logview` in the Terminal starts it, in that user's theme.
 - **Clock** (`programs/clock`): the theme's `clock_background`,
   `clock_time` and `clock_dim` (the date and uptime). Retro is ink digits
   on paper with warm-grey small print. `/etc/session` starts it as the
@@ -113,7 +110,9 @@ colours for the new one's, then asks for a redraw.
 Open dialogs switch too: the message box, input box, file dialog,
 Properties, Run as root and the form dialog (every settings dialog, such
 as Appearance itself) redraw in the new theme. A form keeps the values it
-shows. Apps with their own colours (the games, the Lua apps) don't change.
+shows. So do all programs on MGF, and the Lua apps that take the theme
+(Archives, the Image Viewer, the Jukebox). Apps with their own colours (the
+games, some Lua apps) don't change.
 
 ## Icons
 
@@ -129,7 +128,7 @@ function and run the script on a machine with Pillow.
 |---------------|--------------------------------------------------|
 | `folder`      | a folder                                         |
 | `folder-open` | `..`, the parent folder                          |
-| `file`        | any other file (the pack's PDF page, label removed) |
+| `file`        | any other file                                   |
 | `pdf`         | `.pdf`                                           |
 | `image`       | `.bmp .png .jpg .jpeg .gif`                      |
 | `archive`     | `.zip .lapp .tar .gz .tgz`                       |
@@ -149,7 +148,7 @@ no fallback, so an app the theme doesn't cover keeps its own picture.
 | Icon | Apps | The picture |
 |---|---|---|
 | `appman` | App Manager | an arrow into a box |
-| `settings` | Appearance | sliders |
+| `settings` | Settings | sliders |
 | `leptgp` | LeptOS GP | the chequered flag |
 | `doom` | Doom | a horned face |
 | `edit` | Editor | a page and a pencil |
@@ -169,4 +168,5 @@ no fallback, so an app the theme doesn't cover keeps its own picture.
 Home and Temp are folders and get the folder picture. The other apps
 (Calendar, Mail, Spreadsheet...) keep their own tiles.
 
-Other apps (Doom, LeptOS GP, the Lua apps...) draw their own colours.
+Inside their windows, Doom, LeptOS GP and some Lua apps draw their own
+colours.

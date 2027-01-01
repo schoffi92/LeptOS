@@ -15,7 +15,7 @@ built-in commands: [shell.md](shell.md).
 | Users | `id` `whoami` `sudo` `passwd` `useradd` `userdel` `usermod` |
 | Network | `ping` `ifconfig` `netcfg` `netstat` `arp` `nslookup` `traceroute` `telnet` `nc` `wget` `curl` `fw` |
 | Desktop, sound, devices | `clip` `screenshot` `wndls` `notify` `soundctl` `record` `pads` `lp` `glinfo` `fontbake` |
-| Apps and packs | `pkg` `applaunch` `mkpack` `scpt` (needs the DevKit's Software Center) |
+| Apps and packs | `pkg` `applaunch` `mkpack` `scpt` (the Software Center's) |
 | Programming | `sh` `lua` `tcc` `cc` `leptos-cc` `ar` `ranlib` `strip` `pkg-config` `git` `devkit` |
 | Keys and encryption | `minisign` `age` `age-keygen` `ssh-keygen` |
 | Pictures, sound, video | `ffmpeg` `ffprobe` |

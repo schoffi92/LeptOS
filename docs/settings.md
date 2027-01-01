@@ -46,13 +46,16 @@ tools write them, through sudo.
 | `/var/lib/timesync/status` | the last time the clock was set, and how | `timesync` | Date and Time, `timesync -s` |
 | `/etc/passwd`, `/etc/group` | the accounts; the administrators (`wheel`), who may have virtual machines (`virt`) and link sound nodes (`audio`) | `useradd`, `userdel`, `usermod` (Users) | everyone |
 | `/etc/shadow` | the password hashes (0600) | `passwd`, `useradd`, the sudo service (your own) | the greeter, the lock screen, the sudo service |
+| `/etc/firewall.conf` | the firewall's settings and rules | `fw` (Firewall) | `netd`, at start and on `fw reload` |
+| `/etc/daemons/*.conf` | the daemons, and whether they start at boot | `daemon` (Daemons), `pkg` | `svcd`, at boot and on `daemon reload` |
 | `/etc/audio.conf` | the speaker protection's switch (docs/sound.md) | `soundctl protect` | `audiod`, when it starts |
 | `/etc/virt.conf` | how much memory virtual machines may have (docs/virtual-machines.md) | by hand | `virtd`, whenever a program asks for one |
 | the partition tables | the disks' partitions | `disks` (Disks) | `diskpart`, at boot and for a new one |
 
 What a user sets for themselves (the look, the language, 12 or 24 hours,
-the keyboard and mouse) is in their `~/.config`: `appearance`, `locale`,
-`input`. Nobody else's settings change, and no password is asked.
+the keyboard and mouse, the screen, game pads, printers) is in their
+`~/.config`: `appearance`, `locale`, `input`, `display`, `gamepads`,
+`printers`. Nobody else's settings change, and no password is asked.
 
 ## How a panel is made
 
@@ -67,11 +70,11 @@ does the work and checks it. The same tools work from the Terminal, with
 
 A POSIX panel runs its root command with `root_run` (`lib/rootrun.h`).
 `/bin/sudo` needs a terminal, so `root_run` opens a pseudo-terminal of its
-own, runs `sudo` on it and collects what the command writes. sudo cannot
-pass the command's exit code back (the command is the sudo service's
-child), so each tool ends with a line that says it succeeded
-(`timeset: done`), and the panel looks for it. When the line is missing,
-the panel shows everything the command said.
+own, runs `sudo` on it and collects what the command writes. `sudo` ends
+with the command's exit code, but also with 1 when it refuses to run it.
+So each tool ends with a line that says it succeeded (`timeset: done`),
+and the panel looks for it. When the line is missing, the panel shows
+everything the command said.
 
 A panel gathers all of a change into one root command, so the user types
 the password once per OK. The Date and Time panel runs `timeset --apply
@@ -174,7 +177,7 @@ The boot self-test `tztest` checks every zone. newlib's `localtime` and
 
 **A new tzdata.** IANA publishes a few releases a year, when a country
 changes its rules. To take one in, unpack `tzdata-<version>.tar.gz` from
-https://data.iana.org/time-zones/ and run (in WSL; the host's `zic` compiles
+https://data.iana.org/time-zones/ and run (on Linux; the host's `zic` compiles
 it):
 
 ```

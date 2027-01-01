@@ -33,7 +33,7 @@ x86_64 Linux, with two files of ours:
 
 | File | What |
 |---|---|
-| `src/user/lib/ffi/fficonfig.h` | the configuration, as configure writes it, less what LeptOS lacks (memfd, `mkostemp`, `/proc/self/maps`) |
+| `src/user/lib/ffi/fficonfig.h` | the configuration, as configure writes it, less what only upstream's `closures.c` and `tramp.c` use (memfd, `mkostemp`, `/proc/self/maps`) |
 | `ffi.h` (generated) | from `include/ffi.h.in` by the substitutions configure makes (`X86_64`, the version, long double on, no Apple trampoline table) |
 | `src/user/lib/ffi/leptos_closures.c` | closure memory, in place of upstream's `closures.c` and `tramp.c` (below) |
 
@@ -61,7 +61,8 @@ So the code never changes; only a page of plain data does:
     ...  (128 of 32 bytes)       ...
 
 On Linux, upstream maps page 1 from libffi's own file, found through
-`/proc/self/maps`, above an anonymous page 2. LeptOS cannot map files.
+`/proc/self/maps`, above an anonymous page 2. LeptOS has no
+`/proc/self/maps`, and its `mmap` of a file is a copy in any case.
 `leptos_closures.c` builds the same pair from anonymous memory:
 
 1. `mmap` two pages, read+write.
@@ -93,8 +94,7 @@ The functions are upstream's, with upstream's contracts
 and `ffi_tramp_is_supported`, `_alloc`, `_set_parms`, `_get_addr` and
 `_free`.
 
-LeptOS has no threads yet; a spin lock around the tables is there for
-when it has.
+A spin lock around the tables lets several threads make and free closures.
 
 ## Versions
 

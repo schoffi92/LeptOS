@@ -200,7 +200,7 @@ draws the pointer, as with `fb.c`.
    "LeptOS, the firmware's screen mode (UEFI)"; with a BIOS or CSM,
    "LeptOS". A USB keyboard and mouse work through LeptOS's xHCI driver
    (`docs/usb.md`).
-3. Log in and open the journal, or `logcat` in a terminal. The display
+3. Log in and run `logview` or `logcat` in a terminal. The display
    server's lines start with `[display]`. A good boot reads like this:
 
         [display] graphics card 8086:46a6
@@ -360,7 +360,7 @@ mode: `/etc/display`'s if it was set, otherwise the boot mode.
 
 ## Tests
 
-- `modetest`, at the end of the boot (in the tests pack's `sbin`), lists the
+- `modetest`, one of the boot tests (in the tests pack's `sbin`), lists the
   modes and switches to 800x600 and 1280x1024 and back. At each step it
   checks the reply, `WIN_MODES`, `WIN_SCREEN` and its window's
   `WIN_EVENT_SCREEN`. It also checks that a window off the shrunk screen

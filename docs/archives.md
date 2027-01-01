@@ -60,14 +60,12 @@ keeps owners only when made by root.
 - No adding to or deleting from an existing archive (`zip` makes a new
   one each time), no encrypted zips, no zip64 (4 GiB at most), no other
   kinds (7z, rar, xz, bzip2).
-- Names with `* ? [` in a zip are matched exactly and as patterns, so
-  extracting `a[1].txt` may take `a1.txt` along.
 
 ## For programs: popen, system, io.popen
 
 Archives is the first app on libc 2.4's `popen`, `pclose` and `system`
-(`src/user/posix/popen.c`). LeptOS has no `fork`; these start
-`/bin/sh -c command` with `posix_spawn`, its standard output (`"r"`) or
+(`src/user/posix/popen.c`). They start `/bin/sh -c command`
+with `posix_spawn`, not `fork`, its standard output (`"r"`) or
 input (`"w"`) on a pipe, and `pclose` and `system` give the shell's wait
 status. In Lua, `io.popen` and `os.execute` are built on them
 (`docs/lua_api.md`):

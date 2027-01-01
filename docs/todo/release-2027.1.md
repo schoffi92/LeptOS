@@ -52,8 +52,10 @@ Software Center. The wider list is in [usable-system.md](usable-system.md).
       `lapp-new` takes any name it allows; C++ programs can link every
       library. Smaller ones are left for 2027.1a.
 - [ ] **The DevKit's ports built with the release build**: programs built
-      before 1 January 2027 read files' numbers wrongly or crash. Not built
-      since: Linux, clang, Rust (ripgrep, fd, bat, hexyl), V8, Node.
+      before 1 January 2027 read files' numbers wrongly or crash. Built from
+      fresh sources, installed and tried on 1 January 2027: 24 ports and
+      the examples; again with the release candidate. Not built since:
+      Linux, clang, Rust (ripgrep, fd, bat, hexyl), V8, Node.
 - [ ] **All tests on the release build**: the boot tests, the checks on the
       build machine, the simulator's and the DevKit's.
 - [x] **A new user's first hour**, from the ISO, 31 December 2026, in
@@ -159,8 +161,8 @@ none of it has been seen on a machine:
 - [ ] SATA: the controller's registers may not start at a page's start
       (`grant_pages`): no disk then. A disk not yet spinning when the kernel
       looks is left out (`start_ahci`).
-- [ ] Sound: only the first HD Audio controller is used, often the graphics
-      card's; subclass 01 of newer laptops is taken for AC'97.
+- [ ] Sound: subclass 01 of newer laptops is taken for AC'97. (Up to four HD
+      Audio controllers are used since 31 December 2026.)
 - [ ] Start: control register bits the firmware left on (5-level paging,
       SMAP) are kept (`start.asm`).
 - [ ] Devices without an address from the firmware, or asleep (D3), are

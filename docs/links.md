@@ -69,7 +69,7 @@ written for); see "Programs written for OpenSSL" in `networking.md`.
 
 ## Limits
 
-What LeptOS does not have yet, and what that changes:
+What LeptOS, or this build of Links, does not have:
 
 - **Looking up a name waits.** Links normally looks names up in a forked
   child so that the screen stays alive; it is built without fork (it came
@@ -77,12 +77,10 @@ What LeptOS does not have yet, and what that changes:
   (usually a moment, up to the DNS timeout).
 - **No external programs.** Links cannot start a mail program, telnet,
   or an image or PDF viewer for a link (its build has no fork and exec).
-- **The terminal size is read once,** at the start: there are no signals,
-  so it does not hear about a resized window.
 - **One browser at a time is on its own.** On Unix a second `links` hands
   its window to the first through an AF_UNIX socket; LeptOS has none, so
   each one is separate (and keeps its own history until it exits).
-- **Ctrl-Z does nothing** (no job control).
+- **Ctrl-Z does nothing:** it is built without job control (`NO_CTRL_Z`).
 - **No compressed transfers** (gzip, brotli): pages come uncompressed.
 - **Text mode only.** Links' graphics mode (pictures, fonts) comes later.
 

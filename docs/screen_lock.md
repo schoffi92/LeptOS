@@ -66,7 +66,7 @@ resolution.
 
 ## Tests
 
-- `modetest` (boot): `lock_after` is written and read back, and
+- `modetest` (a boot test): `lock_after` is written and read back, and
   `WIN_IDLE` grows while nobody types.
 - By hand in VirtualBox: Super+L, a wrong and then the right password,
   and `lock_after=1` locking after a minute.

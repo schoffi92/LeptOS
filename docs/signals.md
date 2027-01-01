@@ -309,4 +309,5 @@ signal came; the shell runs the command between commands, which is safe.
 
 `sigtest` (the kernel's side), `posixtest` (sections 1b4 to 1b7 and 13b:
 the C library, groups, terminals and job control, signals and threads)
-and `shtest` (`trap`, `kill %1`) run at boot in the test build.
+and `shtest` (`trap`, `kill %1`) are boot tests (GRUB: Tests > Boot
+tests).

@@ -12,7 +12,8 @@
 > Files can reach 4 TiB (64-bit sizes, a triple-indirect block), and a
 > volume 16 TiB. `diskinit` formats the root partition at its real size
 > (`rootsize=`, `docs/ext2.md`). `docs/ratfs_spec.md` is the specification.
-> What follows is the original design note, kept for its reasoning.
+> What follows is the original design note, kept for its reasoning: "today"
+> in it is version 6, and the numbers are of that time.
 
 > Version note: v6 shipped symbolic links (a new inode type only, no
 > superblock change). The scaling work here changes the superblock, so it is

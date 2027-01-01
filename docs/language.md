@@ -15,6 +15,9 @@ they start again, at the next login at the latest: a running program's
 environment cannot be changed from outside, and the session's `LANG`
 stays as it was until then.
 
+The first start of an installed LeptOS asks for the language too, for the
+account it makes (`install.md`).
+
 ## Installed languages
 
 Each language is one file in `/usr/share/system/lang`, named by its locale
@@ -106,7 +109,8 @@ others write numbers and dates its way.
 
 - **Real locales:** newlib is built with the "C" locale only.
   `setlocale(LC_ALL, "")` with `LANG=hu_HU.UTF-8` stays in "C": programs
-  format with LeptOS's `intl_*` functions instead, and there is no
-  collation.
+  format with LeptOS's `intl_*` functions instead. Names sort the same way
+  in every language, accents and capitals aside (`localization.md`,
+  "Limits").
 - **Fonts:** a language needing characters outside the bundled fonts would
   need fonts for them.

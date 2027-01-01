@@ -56,10 +56,11 @@ SMP: CPU 2 runs tasks
    kernel lock, makes its own idle task, starts its own local APIC timer
    as its tick, and from then on picks tasks to run ("CPU n runs tasks").
 
-A core that does not answer within a second is reported ("did not start")
-and left alone. The system goes on with the others. A core without a tick
-of its own (no measured APIC timer, or no hardware clock: `clock=tick`)
-stays halted.
+A core that does not answer within a second is reported ("did not
+start") and left alone, and no further one is started: it may still come
+late, and would take the next one's stack. The system goes on with those
+that run. A core without a tick of its own (no measured APIC timer, or
+no hardware clock: `clock=tick`) stays halted.
 
 ## Each core's own
 
@@ -325,12 +326,14 @@ again while others compute on each processor in turn, then on all.
 
 ## Testing
 
-`smptest` runs at boot. It checks that:
+`smptest` is one of the boot tests (GRUB: Tests > Boot tests). It checks
+that:
 - the two `sysconf` counts agree with each other;
 - `SYS_CPUINFO` has a record for every processor, with distinct APIC IDs,
   CPU 0 running, and nothing past the last;
 - `/proc/cpuinfo` has a paragraph per processor;
-- without `ncpus=`, every listed processor runs;
+- without `ncpus=`, every listed processor runs (in VirtualBox all but the
+  last);
 - as many threads as processors finish in far less time than one after
   another (4 threads took 425 ms where one took 319 ms, in QEMU with 4);
 - atomic and mutex counters shared by threads on several cores come out

@@ -32,6 +32,7 @@ the image, `/usr/share/licenses`).
 - Driver framework: port I/O, IRQ forwarding, DMA, driver loading from GRUB modules
 - Kernel console for boot messages and panics
 - Kernel log ring buffer, forwarded to the log service
+- Virtual machines: what a program needs to run another system as a guest (AMD SVM or Intel VT-x with nested paging; members of the group `virt`; `docs/virtual-machines.md`)
 
 The kernel contains no ATA, SATA, or other storage drivers, and no filesystem code.
 
@@ -43,7 +44,7 @@ The kernel contains no ATA, SATA, or other storage drivers, and no filesystem co
 - Removable storage: USB sticks, disks and card readers, mounted when plugged in and ejected safely (`docs/usb.md`); FAT and exFAT through ChaN's FatFs (`docs/fat.md`); CD/DVD drives on SATA and USB with ISO 9660 (Rock Ridge, Joliet), `mkiso` for images and `burn` to write them (`docs/cdrom.md`)
 - Filesystem checkers `fsck.ratfs` and `fsck.ext2`: e2fsck's passes, options and exit codes; at boot they check a volume that was not left clean before its server starts, and the build checks every image it makes (`docs/fsck.md`)
 - Log file service
-- Keyboard and mouse: PS/2, and USB through the xHCI driver `xhcid` (keyboards, mice, hubs, storage, sound cards, plugging in and out; `docs/usb.md`), all feeding the input service `inputd`, which also repeats held keys; mouse wheels (PS/2 IntelliMouse and USB) scroll the window under the pointer (`docs/input.md`)
+- Keyboard and mouse: PS/2, and USB through the xHCI driver `xhcid` (keyboards, mice, hubs, storage, sound cards, MIDI devices, plugging in and out; `docs/usb.md`), all feeding the input service `inputd`, which also repeats held keys; mouse wheels (PS/2 IntelliMouse and USB) scroll the window under the pointer (`docs/input.md`)
 - Game pads and joysticks on USB: Xbox One/Series and Xbox 360 controllers, DualShock 4 and DualSense, and any HID pad, read by `xhcid` into `inputd`'s pad service in one standard layout, with rumble; each user's dead zones, calibration and button layout applied there (Settings > Game Controllers; `docs/gamepads.md`)
 - Games: time played, achievements with toasts as they unlock, the Games app, a full-screen couch view for a pad, and Super+G over a running game (`docs/games.md`)
 - Serial driver
@@ -64,12 +65,12 @@ Newlib with system call stubs, providing only what the planned applications use:
 
 - Memory: `malloc`, `free`, `realloc`, anonymous `mmap`, `munmap`
 - Stdio and files: `open`, `read`, `write`, `close`, `lseek`, `fstat`, `dup2`
-- Processes: `posix_spawn`, `waitpid`, `exit`, `getenv`, `chdir`, `getcwd`; `pipe` (within a program, or between processes: an end passed to a child moves the pipe to the pseudo-terminal service), `FD_CLOEXEC` (`posix_spawn` is the exec), scripts with `#!` (the interpreter is started), `waitpid` for any child and with `WNOHANG`
+- Processes: `posix_spawn`, `waitpid`, `exit`, `getenv`, `chdir`, `getcwd`; `pipe` (within a program, or between processes: an end passed to a child moves the pipe to the pseudo-terminal service), `FD_CLOEXEC`, scripts with `#!` (the interpreter is started), `waitpid` for any child and with `WNOHANG`
 - Text: `regcomp`/`regexec`, `fnmatch`, `glob` (from newlib's `libc/posix`)
 - Users and permissions: `getuid`, `setuid`, `chmod`, `chown`, `umask`, `access`, `getpwuid`, `getgrgid` (owner, group and `rwx` bits on RatFS files, checked by the filesystem server; users and groups named in `/etc/passwd` and `/etc/group`)
 - Terminal: `openpty`, `isatty`, `tcgetattr`, `tcsetattr`, `cfmakeraw`, `tcgetwinsize` (raw mode and echo)
 - Time: `clock_gettime`, `nanosleep`
-- Shared libraries: newlib and the POSIX layer are `/lib/libc.so`, the graphics library `/lib/libgfx.so`, Mbed TLS with our TLS and HTTP layers `/lib/libtls.so`, and `libcurl.so`, `libz.so`, `libpng.so`, `libjpeg.so`, `libcjson.so`, `liblua.so` (any app can run Lua code), `libfreetype.so` (fonts), `libogg.so` and `libvorbis.so` (with `libvorbisfile.so` and `libvorbisenc.so`: Ogg Vorbis audio), `libaudiodec.so` (sound files: WAV, MP3, FLAC, Ogg Vorbis), `libwebp.so` (with `libwebpdemux.so`, `libwebpmux.so`, `libsharpyuv.so`: WebP images, also in NetSurf), `libimage.so` (one call for PNG, JPEG, GIF, BMP, TGA, PNM and WebP; Lua's `gfx.loadimage`; it writes PNG too), `libtcc.so` (TinyCC), `libffi.so` (calls and closures described at run time; see `docs/libffi.md`), `libmonocypher.so` (Ed25519, X25519, BLAKE2b, ChaCha20-Poly1305: the signing tools' cryptography, `docs/signing.md`), `libSDL2.so` (`docs/sdl2.md`), `libintl.so` (translations), `libGL.so` and `libGLU.so` (OpenGL 1.1 in software, `docs/opengl.md`), FFmpeg's `libavcodec.so`, `libavformat.so`, `libavutil.so`, `libavfilter.so`, `libavdevice.so`, `libswscale.so`, `libswresample.so` and `libdav1d.so` (AV1; `docs/video.md`); programs can load libraries while running (`dlopen`); every POSIX app is dynamically linked against them. Versioned as on Linux: `libz.so.1.4.0`, with links `libz.so.1` (the soname programs load) and `libz.so`. A pack may carry libraries of its own (`lib/`, found through `$ORIGIN` only inside the pack) or install shared ones into `/lib` as a library pack, which `pkg` keeps apart from the system's and checks against each app's `needs`. See `docs/shared_libraries.md`
+- Shared libraries: newlib and the POSIX layer are `/lib/libc.so`, the graphics library `/lib/libgfx.so`, Mbed TLS with our TLS and HTTP layers `/lib/libtls.so`, and `libcurl.so`, `libz.so`, `libpng.so`, `libjpeg.so`, `libcjson.so`, `liblua.so` (any app can run Lua code), `libfreetype.so` (fonts), `libogg.so` and `libvorbis.so` (with `libvorbisfile.so` and `libvorbisenc.so`: Ogg Vorbis audio), `libaudiodec.so` (sound files: WAV, MP3, FLAC, Ogg Vorbis), `libwebp.so` (with `libwebpdemux.so`, `libwebpmux.so`, `libsharpyuv.so`: WebP images, also in NetSurf), `libimage.so` (one call for PNG, JPEG, GIF, BMP, TGA, PNM and WebP; Lua's `gfx.loadimage`; it writes PNG too), `libtcc.so` (TinyCC), `libffi.so` (calls and closures described at run time; see `docs/libffi.md`), `libmonocypher.so` (Ed25519, X25519, BLAKE2b, ChaCha20-Poly1305: the signing tools' cryptography, `docs/signing.md`), `libSDL2.so` (`docs/sdl2.md`), `libintl.so` (translations), `libGL.so` and `libGLU.so` (OpenGL 1.1 in software, `docs/opengl.md`), `libmgf.so` (widgets, `docs/mgf.md`), `libgame.so`, `libdaemon.so` and `libsound.so` (software sound cards and effects, `docs/sound.md`), `libexpat.so` (XML), the office programs' `liblept2d.so`, `libtextlayout.so`, `libpdfout.so`, `liboffice.so`, `libsheet.so`, `libmail.so`, `libpim.so` and `libprint.so`, FFmpeg's `libavcodec.so`, `libavformat.so`, `libavutil.so`, `libavfilter.so`, `libavdevice.so`, `libswscale.so`, `libswresample.so` and `libdav1d.so` (AV1; `docs/video.md`); programs can load libraries while running (`dlopen`); every POSIX app is dynamically linked against them. Versioned as on Linux: `libz.so.1.4.0`, with links `libz.so.1` (the soname programs load) and `libz.so`. A pack may carry libraries of its own (`lib/`, found through `$ORIGIN` only inside the pack) or install shared ones into `/lib` as a library pack, which `pkg` keeps apart from the system's and checks against each app's `needs`. See `docs/shared_libraries.md`
 
 Also there since the networking phase: sockets, and `poll`/`select` over sockets and the terminal. Since then: threads (`pthread`, thread-locals, futexes; `docs/threads.md`) and, since the signals phase, POSIX signals between processes: `kill`, `sigaction`, blocking, `sigwait`, process groups and sessions, job control on terminals (Ctrl+C, Ctrl+Z, `fg`/`bg` in the shell) and per-thread signals (`docs/signals.md`). Pipes between processes (through the pty service) since the shell phase, and `popen`, `pclose` and `system` (`/bin/sh -c`) since libc 2.4. Since the POSIX.1-1990 phase, every interface of IEEE 1003.1-1990: `fork` (copy-on-write) and the `exec` family, open file descriptions shared after `fork`, `fcntl` record locks (`lockd`), FIFOs (`mkfifo`), real, effective and saved IDs with set-user-ID programs on the root volume (`setidd`), and `cpio`; the boot test `p90test` checks them (`docs/posix.md`). Not included: writable shared file `mmap`.
 
@@ -79,7 +80,7 @@ Also there since the networking phase: sockets, and `poll`/`select` over sockets
 - cJSON (JSON parsing)
 - Shell (`/bin/sh`): most of the POSIX shell language: quoting, variables and `${...}` forms, `~`, globbing, pipelines, `;` `&&` `||` `!`, background jobs (`&`, `jobs`, `wait`), redirections and here-documents, `if`/`while`/`until`/`for`/`case`, functions, `$(...)`, `$((...))`, `sh -c`, `sh file` and `#!` scripts; built-ins from `cd` to `test`, `read` and `getopts` (`help` lists them). At the prompt: line editing, history (Up/Down, `~/.sh_history`), Tab completion, Ctrl-C to drop a line, a `PS1` with `\u \h \w \W \$`. Programs are found in `$PATH` (else `/bin`), then as a pack's command
 - Text tools in `/bin`: `grep` (basic, extended and fixed patterns, `-r`), `sed` (addresses and ranges, `s///`, hold space, branches, `-i`), `sort` (keys, numbers), `uniq`, `wc`, `head`, `tail` (`-f`), `cut`, `tr`, `tee`, `xargs`, `nl`, `seq`, `printf`; checked against GNU's on the build machine
-- File and system tools in `/bin`: `find` (tests, `-exec`, `-delete`, `-prune`), `diff` (normal and unified, `-r`, `-N`), `less` (search, keys), `tar` (ustar with GNU long names, `z`), `gzip`/`gunzip`/`zcat`, `zip`/`unzip`, `ps`, `df`, `du`, `date` (formats, `-d @N`), `uname`, `env`, `whoami`, `which`, `stat`, `cmp`, `sleep`, `basename`, `dirname`, `true`, `false`, `clear`; `ls` sorts, shows columns and takes `-laRhSt`; getopt takes a lone `-` as standard input; `chmod` takes symbolic modes (`+x`, `go-w`) and `-R`. The shell's language: `docs/shell.md`; every command's options: `docs/commands.md`
+- File and system tools in `/bin`: `find` (tests, `-exec`, `-delete`, `-prune`), `diff` (normal and unified, `-r`, `-N`), `less` (search, keys), `tar` (ustar with GNU long names, `z`), `gzip`/`gunzip`/`zcat`, `zip`/`unzip`, `ps`, `df`, `du`, `date` (formats, `-d @N`), `uname`, `env`, `whoami`, `which`, `stat`, `cmp`, `sleep`, `basename`, `dirname`, `true`, `false`, `clear`; `ls` sorts, shows columns and takes `-laRhSt`; getopt takes a lone `-` as standard input; `chmod` takes symbolic modes (`+x`, `go-w`) and `-R`. The shell's language: `docs/shell.md`; every command's options: `docs/commands.md`, and all of them by what they are for: `docs/commandline.md`
 - Terminal window (80x25, can be maximised: programs see the new size; ANSI escapes and colours, 200 lines of scrollback with Shift+PgUp); runs the shell (`termdemo` remains as a standalone demo)
 - The desktop: icons, its right-click menu, and the keys that work everywhere (Alt+Tab, Super+D/E/L/Up/Down, PrtSc). See `docs/desktop.md`
 - Lua terminal editor: the Text Editor (selection, clipboard, undo/redo, find and replace, go to line, line numbers, colours for Lua, C, shell, Markdown and JSON; `docs/edit.md`)
@@ -91,7 +92,7 @@ Also there since the networking phase: sockets, and `poll`/`select` over sockets
 - Signed packages: the build signs every `.lapp` (a minisign signature of its `SHA256SUMS`); `pkg install` takes only packs signed by a key in `/etc/pkg/keys` (`pkg verify`, `pkg keys`, `--allow-untrusted`). See `docs/signing.md`
 - Encrypting files: `/bin/age` and `/bin/age-keygen`, compatible with age and rage (X25519 keys, passphrases, armor; not age 1.4's post-quantum keys). See `docs/signing.md`
 - SSH keys and signed git commits: `/bin/ssh-keygen` (Ed25519 keys, `-Y sign`/`verify`, OpenSSH's files and messages); `git commit -S`, `git tag -s`, `commit.gpgsign`, `git verify-commit`, `git log --show-signature`, byte for byte what git with OpenSSH makes ("Verified" on GitHub). See `docs/git.md`
-- Sound: `play` (WAV, MP3, FLAC, Ogg Vorbis, through `libaudiodec.so`), a Lua `audio` module, Doom sound effects and music (a SoundFont synthesizer)
+- Sound: `play` (WAV, MP3, FLAC, Ogg Vorbis, through `libaudiodec.so`), `record` (the microphone, what is heard, or one program's sound, to a WAV file), a Lua `audio` module, Doom sound effects and music (a SoundFont synthesizer)
 - Software Center (the pack `software`, and the command `scpt`): installs and updates apps and LeptOS itself from signed sources the user chooses; if the user wants, it looks every day or every Monday, and says what is newer. Its source code is in the DevKit (`src/packs/software/pack.mk`)
 - SDL 2 (`libSDL2.so`): games and media programs written for SDL build unchanged; windows, the software renderer, OpenGL, sound, threads, events, joysticks and game controllers, relative mouse mode for mouse look. See `docs/sdl2.md`
 - OpenGL 1.1, our own, drawn in software (`libGL.so`, `libGLU.so`), on every processor core (the picture's rows shared out among threads): through SDL or on a gfx window (`<GL/lept.h>`); post-processing on the finished picture (FXAA, bloom, depth of field, fog, colour grading, CRT scanlines, ...; `LEPTOS_GL_POST` for any program); the Gears demo. See `docs/opengl.md`
@@ -135,7 +136,7 @@ Estimates assume about 15 hours a week of part-time work, starting 4 January 202
 
 ### Phase 2: Storage
 
-Files survive a reboot: a SATA driver replaces the drive in RAM. The target is the AHCI (SATA) controller of a VirtualBox VM. (NVMe SSDs and installing to a real disk came later; see Installing.) A blank disk is laid out once: an MBR, the RatFS root in partition 1 (10% of the disk, at least 1 GiB, or what `rootsize=` on the kernel command line says) and an ext2 data volume in the rest (`/mnt/data`). RatFS volumes can be up to 16 TiB and files up to 4 TiB (`docs/ratfs_spec.md`). A disk that is not blank and not LeptOS's own is left alone, so attaching the wrong virtual disk cannot destroy it.
+Files survive a reboot: a SATA driver replaces the drive in RAM. The target is the AHCI (SATA) controller of a VirtualBox VM. (NVMe SSDs and installing to a real disk came later; see Installing.) A blank disk is laid out once: a GPT with the partitions for starting from it, the RatFS root in partition 1 (10% of the disk, at least 1 GiB, or what `rootsize=` on the kernel command line says) and an ext2 data volume in the rest (`/mnt/data`). RatFS volumes can be up to 16 TiB and files up to 4 TiB (`docs/ratfs_spec.md`). A disk that is not blank and not LeptOS's own is left alone, so attaching the wrong virtual disk cannot destroy it.
 
 | Item | Weeks |
 |---|---|
@@ -143,7 +144,7 @@ Files survive a reboot: a SATA driver replaces the drive in RAM. The target is t
 | Kernel: map a device's registers (MMIO) and DMA memory (with its physical addresses) into its driver | 2–3 |
 | AHCI driver: start the ports, IDENTIFY, READ/WRITE DMA EXT, FLUSH CACHE; it serves the block protocol `blockd` serves, so the filesystem does not change | 3–4 |
 | Root filesystem on the SATA disk instead of the GRUB module; a disk image for the VM | 1–2 |
-| RatFS durability: a backup superblock, and no data lost when a write is interrupted (see Open Items) | 2–3 |
+| RatFS durability: a backup superblock, and no data lost when a write is interrupted (`docs/ratfs_journal.md`) | 2–3 |
 
 Done when files written in LeptOS are still there after the VM restarts. Phase 2 totals 9–14 weeks, about 2–3.5 months.
 
@@ -172,11 +173,11 @@ Done when a second RatFS partition mounts at `/mnt` and survives a reboot, and `
 | Launcher and desktop integration (`applaunch`, crash logs), the Application Manager | Done |
 | `lua-app` packs on the shared `/bin/lua` (Lua and module version checks) | Done |
 | GUI text editors (`mdedit`, `edit.lapp`) and the GUI terminal | Done |
-| Later: per-user installs, signed packs, the desktop finding installed packs by itself | Deferred |
+| Later: per-user installs, the desktop finding installed packs by itself | Deferred |
 
 ### Phase 5: Sound and GUI apps
 
-Sound on all three audio controllers a VirtualBox VM can have: ICH AC'97, Intel HD Audio and Sound Blaster 16. A VM has one of them at a time. The kernel finds which one is present and starts the matching driver. Every driver serves the same PCM protocol to the playback service `audiod`, so programs never know which card is underneath. `audiod` has its own mixer and resampler (miniaudio only later, for decoding files).
+Sound on all three audio controllers a VirtualBox VM can have: ICH AC'97, Intel HD Audio and Sound Blaster 16. A VM has one of them at a time. The kernel finds which one is present and starts the matching driver. Every driver serves the same PCM protocol to the playback service `audiod`, so programs never know which card is underneath. `audiod` has its own mixer and resampler; sound files are decoded by `libaudiodec.so`.
 
 | Item | Weeks |
 |---|---|
@@ -205,7 +206,7 @@ The VirtualBox network card (Intel PRO/1000, "e1000") behind VirtualBox's NAT. A
 | Sockets in the POSIX layer (`socket`, `bind`, `connect`, `send`, `recv`, `getaddrinfo`) | 2–3 |
 | Tools: `ifconfig`, `ping`, `nslookup`, and an HTTP download tool that saves a file to the user's home directory | 1–2 |
 
-Done when LeptOS gets its address by DHCP, pings a host by name, and downloads a file over HTTP. Phase 6 totals 13–20 weeks, about 3–5 months. Still to decide: our own protocol stack, or a ported one such as lwIP.
+Done when LeptOS gets its address by DHCP, pings a host by name, and downloads a file over HTTP. Phase 6 totals 13–20 weeks, about 3–5 months. The protocol stack is our own (`docs/networking.md`).
 
 ### Phase 7: GPU
 
@@ -416,7 +417,7 @@ Background programs: a daemon manager, its command and Settings panel, and daemo
 | Lua daemons: `lua-daemon` packs, `require "daemon"` | done |
 | Settings > Daemons | done |
 
-### Engines from the DevKit (in progress)
+### Engines from the DevKit (done)
 
 What game engines such as Quake II and Quake III Arena need, so their ports in the LeptOS DevKit build and play (the ports live there), and building ports on LeptOS itself. See `docs/porting-games.md`.
 
@@ -426,7 +427,7 @@ What game engines such as Quake II and Quake III Arena need, so their ports in t
 | OpenGL extensions engines look for: point parameters, compiled vertex arrays, generated mipmaps, `GL_ADD`, edge clamp, BGRA | done |
 | The LAN: `getifaddrs`, `if_nametoindex`, broadcasts reaching this machine too, longer UDP queues | done |
 | `docs/porting-games.md`: porting an engine | done |
-| Build tools on LeptOS (`patch`, `install`, `awk`, `xz` and `bzip2` for `tar`), `leptos-cc` on TinyCC, the DevKit's ports built and installed on the machine by a DevKit app | planned |
+| Build tools on LeptOS (`patch`, `install`, `awk`, `xz` and `bzip2` for `tar`), `leptos-cc` on TinyCC, the DevKit's ports built and installed on the machine by a DevKit app (`docs/tinycc.md`, `docs/devkit-ports.md`) | done |
 
 ### Firewall
 
@@ -448,12 +449,12 @@ A stateful firewall in `netd`, with rules per program and no questions asked. Se
 - Drivers and filesystems are user-space code. No storage drivers in the kernel.
 - The POSIX layer covers only what the planned apps use. Threads came later (for SDL 2), and signals between processes later still (`docs/signals.md`).
 - Software rendering on the framebuffer, OpenGL 1.1 included. No GPU acceleration in the first release. The graphics card drivers are VMware SVGA II (VirtualBox VMSVGA) and Intel integrated graphics (display 7 to 10, 12 and 13), which builds on the mode the firmware set rather than setting modes from nothing.
-- Sound drivers are user-space programs behind one PCM protocol. The playback service `audiod` mixes and resamples with its own code. miniaudio may come later, for decoding files only.
+- Sound drivers are user-space programs behind one PCM protocol. The playback service `audiod` mixes and resamples with its own code. Sound files are decoded by `libaudiodec.so` (dr_mp3, dr_flac and libvorbis inside or below it).
 
 ## Open Items
 
 - Real AMD or NVIDIA GPU support is a separate later project. It would need a Unix compatibility layer and is not in this plan.
 - The first real PC: the I219 and RTL8168 drivers and the Intel display backend are untried on hardware (`docs/install.md`, "Trying a real PC").
 - Writing discs: `burn` has not met a real drive (emulators have none that writes); `burn write -dummy` first (`docs/cdrom.md`).
-- Known risks on real PCs: one CPU only; no I/O APIC, so a PCI device without MSI on a line above 15 is polled. A PC that does not start well: safe mode and `hwreport` (`docs/install.md`).
+- Known risks on real PCs: no I/O APIC, so a PCI device without MSI on a line above 15 is polled. A PC that does not start well: safe mode and `hwreport` (`docs/install.md`).
 - Secure Boot: LeptOS is unsigned. Signing would need a shim signed by Microsoft or the user's own keys enrolled in the firmware.

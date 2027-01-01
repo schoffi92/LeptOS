@@ -1,72 +1,119 @@
 # RatFS vs ext2
 
-A feature comparison, to decide how ext2 support should fit into LeptOS.
-RatFS figures are taken from `src/include/rat/ratfs.h` (v5) and the `fs`
-server (`src/user/programs/fs/fs.c`). ext2 figures are from the standard
+LeptOS writes two filesystems of its own making: **RatFS** (format version
+11), which holds the system, and **ext2**, which holds data that other
+systems should be able to read too. This page compares them: what each
+format can store, and what LeptOS's two servers make of it.
+
+The details are elsewhere: `docs/ratfs_spec.md` specifies RatFS,
+`docs/ext2.md` describes the ext2 server and its tools, and `docs/fsck.md`
+the two checkers. The RatFS figures come from `src/include/rat/ratfs.h` and
+the server, `src/user/programs/fs/fs.c`; the ext2 figures from the standard
 on-disk format.
 
-**Decided (December 2026), and done:** RatFS stays the system root, and
-ext2 is a data volume beside it, as recommended below. LeptOS has its own
-ext2 server and formatter, and a blank SATA disk gets an ext2 partition at
-`/mnt/data`. See `docs/ext2.md`. The comparison below still holds for
-RatFS itself, with one change: since version 11 it keeps modification
-times. It has no hard links; the file protocol carries them, for ext2.
-
-**Context:** the question was whether to add ext2 so LeptOS has a
-filesystem other operating systems can also read and write (a shared data
-volume). See the roadmap notes on the storage and mounts phases.
+**Decided in December 2026, and done:** RatFS stays the system's root, and
+ext2 is a data volume beside it. A blank disk gets both: RatFS on
+partition 1, and ext2 on partition 2, mounted at `/mnt/data`.
 
 ## Feature comparison
 
-| Feature | RatFS v5 | ext2 |
+| Feature | RatFS v11 | ext2 |
 |---|---|---|
-| Purpose | Purpose-built, minimal, teachable | Production Unix fs, broadly interoperable |
-| Block sizes | 512, 2048, 4096 | 1024, 2048, 4096 |
-| On-disk layout | Flat: one superblock, one block bitmap, one inode table, then data | Block groups, each with its own block+inode bitmaps and inode-table slice (locality, scales) |
-| Superblock backups | None (durability is future work) | Sparse backups across groups |
-| Inode size | 64 bytes | 128 (rev0) / 256 (rev1) |
-| Max number of files | inode_count, capped at 256 by the server (fixed in-RAM table) | Millions (grows with volume) |
-| File block map | 6 direct + single + double indirect (no triple) | 12 direct + single + double + triple indirect |
-| Max file size | `uint32_t` size, so 4 GiB - 1 (and only ~8 MiB at 512-byte blocks) | ~16 GiB (1K) up to ~2 TiB (4K) |
-| Max volume | Small in practice (256 inodes, metadata kept in RAM) | Up to ~16 TiB (4K blocks) |
-| Filename length | 123 chars (128-byte entry, v8; 27 before) | 255 bytes, variable-length entries |
-| Directory format | Fixed 32-byte name -> inode records | Variable-length records with `rec_len` + `file_type` |
-| Timestamps | mtime, in whole seconds to 2106 (v11) | atime, ctime, mtime, dtime |
-| Permissions | uid, gid, rwx (0777) + sticky | uid/gid (32-bit) + rwx + suid/sgid/sticky |
-| Hard links | No (no link count) | Yes (`i_links_count`) |
-| Symlinks | Yes (v6; target stored as the inode's data) | Yes (fast inline + slow) |
-| Device nodes / FIFO / socket | No (only FILE and DIR) | Yes |
-| Extended attrs / ACLs | No | Yes (optional) |
-| Reserved-for-root blocks | No | Yes (avoids full-disk lockout) |
-| Journaling | No | No (that is ext3) -- a tie, and keeps ext2 simpler than ext3 |
-| Atomic rename | Yes | Yes |
-| Consistency check | `fs_check` (used vs referenced blocks) | Mature `e2fsck` |
-| Metadata in RAM | Whole bitmap + inode table resident | Read on demand per group |
-| Interop with other OSes | None knows it | Linux, BSD, macOS/Windows via drivers |
-| Implementation complexity | Low (its whole point) | Moderate-high |
+| Purpose | LeptOS's own: small, easy to read, fully specified | The classic Linux filesystem, read nearly everywhere |
+| Block sizes | 512, 2048, 4096 (4096 by default) | 1024, 2048, 4096 |
+| Layout | Flat: superblock, block bitmap, inode bitmap, inode table, journal (if it has one), data | Block groups, each with its own bitmaps and a part of the inode table, so a file lies near its inode |
+| Superblock backup | One, in the device's last sector | Several, at the start of some groups |
+| Inode size | 64 bytes | 128 bytes, or larger (256 is usual on Linux) |
+| Number of files | Fixed at format: one inode per 16 KiB, at least 256 and at most 1,048,576; another number by `mkfs.ratfs -i` | Fixed at format: one inode per 4 to 64 KiB, by the volume's size; another ratio by `mkfs.ext2 -i` |
+| Blocks of a file | 6 direct, then single, double and triple indirect (v9) | 12 direct, then single, double and triple indirect |
+| Largest file | 1 GiB (512-byte blocks), 256 GiB (2 KiB), 4 TiB (4 KiB) | About 16 GiB (1 KiB blocks), 256 GiB (2 KiB), 2 TiB (4 KiB) |
+| Largest volume | 16 TiB (4 KiB blocks; 32-bit block numbers) | 16 TiB (4 KiB blocks; 32-bit block numbers) |
+| Holes in files | Yes | Yes |
+| Names | 123 bytes (v8) | 255 bytes |
+| Directories | Entries of 128 bytes each, searched from the start | Entries of varying length with the file's type; searched from the start (Linux can add an index) |
+| Times | Modification only, whole seconds to 2106 (v11); the access and change times read the same | Access, change, modification and deletion, whole seconds |
+| Owner and permissions | uid, gid (32 bits), rwx for owner, group and others, sticky, set-user-ID, set-group-ID | The same |
+| Hard links | No: a file has one name | Yes, up to 32,000 |
+| Symbolic links | Yes (v6), the target in a data block | Yes, a short target in the inode itself |
+| Named pipes | Yes (v10) | Yes |
+| Device files, sockets | No | In the format; LeptOS lists them but cannot open them |
+| Extended attributes, ACLs | No | Optional; LeptOS keeps them but does not use them |
+| Blocks kept for root | No | Yes, 5% by default |
+| Label, UUID | No: it mounts under its partition's name | Yes, and it mounts under them |
+| Journal | Optional, for metadata; the system's root has one | No (that is ext3) |
+| Clean flag | Yes (v9): clean, in use, or errors | Yes |
+| Checker on LeptOS | `fsck.ratfs`, at boot if the volume was not left clean | `fsck.ext2`, the same |
+| Read by other systems | No | Linux, the BSDs; Windows and macOS with extra drivers |
+| Size of the server (`fs.c`, `ext2fs.c`) | about 2,700 lines | about 2,400 lines |
 
-## What matters for a shared data volume
+Set-user-ID and set-group-ID bits are kept on both, but count only for
+programs on the system's root volume (`docs/posix.md`).
 
-The differences that actually matter for "store data usable by other OSes":
+A partition in an MBR (the older kind of partition table) ends at 2 TiB,
+whatever filesystem is on it. New disks get a GPT, which has no such limit.
 
-- **Interop** -- the whole reason to do this. Only ext2 is readable elsewhere.
-- **Capacity** -- RatFS tops out at 256 files and 4 GiB per file; a real data
-  disk needs ext2's scale.
-- **Filenames** -- 123 vs 255 chars; since v8 (27 before) practically every real file fits.
-- **Metadata (hard links, access and change times, device files)** -- other
-  OSes expect these; a round-trip through RatFS would lose them.
+## Memory
 
-## What RatFS is deliberately better at
+Neither server keeps a whole table of its volume in memory. Inodes and
+bitmaps are read when they are needed, so the time to mount and the memory
+used do not grow with the volume.
 
-For its actual job -- the trusted system root -- RatFS wins on simplicity:
-tiny, auditable, metadata-in-RAM (fast, no per-group seeking), and its v5
-permission model is woven into the microkernel's uid/gid design. That is why
-the recommended plan keeps RatFS as the root and adds ext2 only as the shared
-**data** volume, where its scale and interop are needed.
+- **RatFS** (`fs`) has a block cache of up to 1/64 of the computer's memory,
+  64 MiB at most, and takes it in pieces of 256 KiB as it fills. The cache
+  holds what was read and written; a write goes to the disk at once, too.
+- **ext2** (`ext2fs`) has a cache of 64 blocks.
 
-## Correctness note if we adopt ext2
+## After a crash
 
-Neither filesystem journals, but ext2's maturity (backup superblocks,
-`e2fsck`) makes it far more recoverable than RatFS is today -- and *other*
-OSes will run `fsck` on the volume, so the ext2 writer must be strictly
-spec-correct. That is where most of the ext2 write-path effort goes.
+Both servers write a change to the disk before they answer the request, in
+an order that leaves no name pointing at a file that is not there. So what
+was answered is stored, and a crash in the middle of a change leaves, at
+worst, blocks or inodes that are marked used but belong to no file, and
+counts that are off. The checker puts that right at the next boot.
+
+RatFS has one thing more. Changes that must happen whole or not at all go
+through its **journal**: renaming (the new name, the old name and a moved
+directory's `..`) and cutting a file shorter. On ext2, a crash in the middle
+of a rename can leave a file with both names.
+
+Neither journals the contents of files.
+
+## Which one for what
+
+**RatFS for the system.** It is small enough to read in an evening, its
+specification is complete, and its rename is safe against a crash, which
+matters when the system replaces its own files. What it cannot do, the
+system does not need: no program on the root has two names, and no other
+system has to read it.
+
+**ext2 for data to share.** What counts there:
+
+- **Other systems can read it.** This is the reason it is there. Take the
+  disk to Linux, and it mounts.
+- **It keeps what other systems store:** long names, hard links, access and
+  change times, attributes. Copying such files to RatFS and back loses them.
+
+Size is no longer a reason to choose. Until version 8, RatFS files ended at
+4 GiB, and before version 7 a volume held 256 files at most. Both now reach
+16 TiB, and a RatFS file may even be the larger one.
+
+Either can be made on any partition with the Disks window or with
+`mkfs.ratfs` and `mkfs.ext2`. For a USB stick that Windows or macOS should
+read, use FAT32 or exFAT instead (`docs/fat.md`).
+
+## Since the first comparison
+
+This page was first written for RatFS version 5, to decide whether LeptOS
+needed ext2. What has changed since then:
+
+| Version | |
+|---|---|
+| 6 | symbolic links; the optional journal and the superblock's backup came in the same time, without a version of their own |
+| 7 | an inode bitmap and free counts: no more limit of 256 files |
+| 8 | names of up to 123 characters (27 before) |
+| 9 | files of up to 4 TiB, volumes of up to 16 TiB; the clean flag and the checker, in place of a scan at every mount |
+| 10 | named pipes |
+| 11 | modification times |
+
+LeptOS 2027.1 reads versions 8 to 11, and stores 11 in an older one when it
+mounts it to write; an older LeptOS then refuses the volume.

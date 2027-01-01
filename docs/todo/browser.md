@@ -49,7 +49,8 @@ can. LeptOS would supply the window, the tabs and the downloads.
 For the compatibility layer and any native port, and useful to many other
 programs ([posix.md](../posix.md), "What is missing"):
 
-- [ ] shared memory between processes, and `mmap` with `MAP_SHARED` and
+- [ ] shared memory between any processes (only a program and the children it
+      forks can have it), and `mmap` of a file with `MAP_SHARED` and
       `PROT_WRITE`
 - [ ] synchronisation between processes (futexes work within one only)
 - [ ] local sockets (`AF_UNIX`), which can also pass descriptors on

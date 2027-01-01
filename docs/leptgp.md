@@ -9,7 +9,7 @@ included, is drawn in code from rectangles, trapezoids and ellipses.
 
 It is a Lua application pack, `leptgp.lapp`, installed at `/apps/leptgp`
 and run by the system's `/bin/lua` (type `lua-app`; the manifest asks for
-Lua 5.5 and the `gfx` 1.3, `audio` 1.0 and `sys` 1.0 modules). The
+Lua 5.5 and the `gfx` 1.3, `audio` 1.0, `sys` 1.0 and `game` 1.0 modules). The
 **LeptOS GP** desktop icon starts it, or `applaunch leptgp`. Everything
 is in one script, `src/packs/leptgp/leptgp.lua`. Its text is set in
 Racing Sans One (SIL Open Font License, `OFL.txt` beside it), which
@@ -228,8 +228,8 @@ shows place, name, total, best lap and date. Left/Right change the laps
 shown, Up/Down the hazard setting, Esc or Enter go back.
 
 The times are kept in `$LOCALAPPDATA/leptgp/scores`, or
-`~/.config/leptgp/scores` when that is not set (applaunch passes no
-environment, so from the desktop it is usually the second). It is a text
+`~/.config/leptgp/scores` when that is not set (the login sets it to
+`~/.config`, so they are the same file). It is a text
 file, one line per time, with fields split by tabs:
 
 ```

@@ -22,11 +22,13 @@ What follows the language:
   or of the session's user);
 - the desktop: its menu and the launchers' names (`Name[hu]` lines in
   `.desktop` files);
-- the system's windows: Appearance, Input, Display, Files, the App
-  Manager, the Terminal's window, the volume mixer, Run as root, the
-  file and message dialogs, the installer;
-- the apps in packs: Clock, System Monitor, Paint, Calculator, Editor,
-  the EPUB reader, the Markdown editor, LeptOS GP;
+- the system's windows: Settings and its panels, Files, the App
+  Manager, Games, the Terminal's window, the Kernel journal's title, the
+  volume mixer, Run as root, the file and message dialogs, the installer;
+- the apps in packs: Archives, Calculator, Calendar, Clock, Contacts,
+  DevKit, Documents, Doom's messages, Editor, the EPUB reader, the
+  Image Viewer, the Jukebox, LeptOS GP, Mail, the Markdown editor, Paint,
+  the Software Center, Spreadsheet, System Monitor, the Video Player;
 - the App Manager's list: each pack's title and description;
 - Links (its own translations) and NetSurf (German and French; it has no
   Hungarian);
@@ -34,8 +36,7 @@ What follows the language:
   "1.234,5" and "16.12.2026" in German.
 
 What stays English: command-line tools and their messages, the kernel
-log and the log viewer (it starts before anyone logs in), and anything
-a translation does not have yet.
+log, and anything a translation does not have yet.
 
 ## How it works
 
@@ -210,17 +211,18 @@ A new system domain is a `src/locale/<domain>/POTFILES` and a
 
 ## Tests
 
-- `intltest` (tests pack, at boot): lookups, plurals, contexts and the
+- `intltest` (a boot test): lookups, plurals, contexts and the
   pack's own catalogs, through `/lib/libintl.so`.
-- `intlsystest` (at boot): the native library and the system catalogs.
+- `intlsystest` (a boot test): the native library and the system catalogs.
 - `make intl-check` (on the build machine, not part of the build): the
   library against glibc's gettext and Python's on the same catalogs, and
   the formats against golden cases and Python's calendar.
 
 ## Limits
 
-- Sorting is by bytes: an accented name ("Óra") sorts before the
-  unaccented ones.
+- Sorting is the same in every language: case and accents aside ("Óra"
+  among the o's), numbers by their value (`src/user/lib/namecmp.h`). A
+  language's own order (ö after o in Hungarian) is not followed.
 - newlib has the "C" locale only: `setlocale` changes nothing, and
   `printf("%f")` always writes a point. Programs format with `intl_*`.
 - One language at a time: the first match in `hu_HU`, `hu`; no fallback

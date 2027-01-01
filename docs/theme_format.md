@@ -88,7 +88,7 @@ value. A reader older than the file ignores the entries it doesn't know.
   `executable` (a program with no icon of its own), `pdf`, `image`,
   `archive`, `trash`, `trash_full`; then app icons, from
   `THEME_I_FIRST_APP` on, named as the `Icon=` of `.desktop` files
-  (`appman`, `doom`, `leptgp`, `edit`, `mdedit`, `monitor`, `sysmon`,
+  (`appman`, `leptgp`, `doom`, `edit`, `mdedit`, `monitor`, `sysmon`,
   `play`, `links`, `netsurf`, `settings`, `files`, `terminal`, `paint`,
   `epubreader`, `calc`, `clock`). The desktop prefers a theme's
   app icon to `/usr/share/icons/<name>.bmp`, and shows `trash_full` for

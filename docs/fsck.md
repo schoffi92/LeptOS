@@ -64,6 +64,8 @@ fsck.ratfs: disk1: 412/65536 inodes (380 files, 30 directories, 1 links), 9310/2
 - `fsck.ext2 -p disk2` checks the SATA disk's ext2 partition. It is a
   `wait` line in `/kernel/launch.list`, just before the line that starts
   `ext2fs disk2`.
+- Volumes on the other SATA and NVMe disks are checked with `-p` by
+  `disks automount` before it mounts them.
 - Without a SATA disk there is nothing to check. `fsck.ratfs` prints
   nothing, and `fsck.ext2 -p` says "no block device 'disk2': nothing to
   check" and exits with 0.
@@ -242,8 +244,8 @@ an entry added to it uses its direct blocks only.
   volume is not ext2 as LeptOS knows it, so it is not checked (exit 8). An
   unknown `RO_COMPAT` feature allows `-n` only.
 - **RatFS:** a superblock with any `features` bit, or a version other than
-  8 to 10, is not checked (exit 8). An older volume is checked as version
-  10 (a named pipe that holds data is cleared).
+  8 to 11, is not checked (exit 8). An older volume is checked as version
+  11 (a named pipe that holds data is cleared).
 
 ## Tests
 

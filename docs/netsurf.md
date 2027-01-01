@@ -8,7 +8,7 @@ files. It runs no JavaScript.
 
 It is an application pack, `netsurf.lapp`, installed at `/apps/netsurf`.
 Like any pack, it can be removed with `pkg remove netsurf`. You can open
-it two ways:
+it in these ways:
 
 - From the desktop: the **NetSurf** icon (`applaunch netsurf`) opens it on
   its welcome page.
@@ -37,7 +37,9 @@ takes the next word for itself.
 | Ctrl-`=`, Ctrl-`-`, Ctrl-`0` | zoom in, zoom out, back to 100% |
 | Ctrl-Z, Ctrl-Shift-Z / Ctrl-Y | undo / redo in a text field |
 | F6, or a click on the URL bar | go to the URL bar, its address selected: type the new one |
-| Delete | in the URL bar: erase the character after the caret |
+| Delete | erase the character after the caret, or what is selected |
+| Shift with the arrows, Home, End; a drag; a double click | in the URL bar: select (a double click: a word) |
+| Ctrl-A, Ctrl-C, Ctrl-X, Ctrl-V | in the URL bar: select all, copy, cut, paste |
 | left button | follow a link, press a toolbar button, put the caret in a field |
 | wheel | scroll |
 
@@ -123,15 +125,19 @@ theme's to the new one's. That reads fbtk's own widget struct
 (`fbtk/widget.h`, included unchanged), so `leptos_theme.o` is built with
 NetSurf's include paths.
 
-The URL bar is fbtk's writable text (`fbtk/text.c`). It has no Delete,
-and it inserts any key it has no case for as a character: a key that
-types nothing (Delete, Insert, Escape, Tab, the F-keys) became a junk
-byte 0xFF. The same `fbtk_create_writable_text` wrapper therefore puts
-`src/user/apps/netsurf/leptos_text.c`'s input handler in front of
-upstream's (`fbtk_set_handler` returns the old one). It erases the byte
-after the caret on Delete, drops keys that type no character, and passes
-the rest on. The first click on the URL bar, or F6, selects the whole
-address, so that typing replaces it; the next click places the caret.
+The URL bar is fbtk's writable text (`fbtk/text.c`). It has no Delete
+and no selection, moves and deletes a byte at a time, and inserts any key
+it has no case for as a character: a key that types nothing (Delete,
+Insert, Escape, Tab, the F-keys) became a junk byte 0xFF. The same
+`fbtk_create_writable_text` wrapper therefore puts
+`src/user/apps/netsurf/leptos_text.c`'s handlers in front of upstream's
+(`fbtk_set_handler` returns the old one). They do all the editing, in
+UTF-8 characters, with the selection and the clipboard; only Enter, the
+modifier keys and the focus go on to upstream. `fbtk_keycode_to_ucs4` is
+wrapped too, so that keys type what the session's keyboard layout says,
+in the page's fields as well. The first click on the URL bar, or F6,
+selects the whole address, so that typing replaces it; the next click
+places the caret.
 
 The wrappers come in by the linker's `--wrap` (`apps/netsurf/app.mk`).
 Without it NetSurf works, but has none of this: that happened unnoticed when

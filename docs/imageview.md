@@ -42,10 +42,9 @@ maximise it for more room.
 | F1 | the keys, in short |
 | Esc, `Q` | close |
 
-The folder's pictures come in the order Files shows them (by name,
-without regard to case). The status line gives the name, where it is in
-the folder, the size in pixels and the format, the zoom, and the file's
-size.
+The folder's pictures come by name, without regard to case. The status
+line gives the name, where it is in the folder, the size in pixels and
+the format, the zoom, and the file's size.
 
 Turning and mirroring are for looking only: the file stays as it is, and
 the next picture comes unturned.
@@ -66,11 +65,13 @@ time.
 
 ## Tests
 
-At every boot `imageview.lua --test /apps/tests/share/imgtest` lists the
+At every boot `main.lua --test /apps/tests/share/imgtest` lists the
 tests pack's pictures, loads them, goes forward and back (and round from
 the first to the last), turns, zooms, makes a smooth copy and checks that
-a folder without pictures says so. `gfximagetest.lua` checks the image
+a folder without pictures says so. The pack's `tests/*.lua` check its
+modules (`lua --test /apps/imageview`). `gfximagetest.lua` checks the image
 methods themselves on pictures it makes as PPM and TGA in memory.
 
-Source: `src/packs/imageview/imageview.lua`; translations in
+Source: `src/packs/imageview/main.lua`, with `src/view.lua` (zoom and
+moving) and `src/folder.lua` (the files) beside it; translations in
 `src/packs/imageview/locale`.

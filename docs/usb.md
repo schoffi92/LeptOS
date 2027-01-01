@@ -72,8 +72,9 @@ When a device is on a port:
         xhcid:     endpoint 81: interrupt IN, 8 bytes, interval 10
         xhcid: port 1: keyboard ready
 
-5. A keyboard, a mouse or a hub then gets its driver; any other device is
-   left configured and unused.
+5. A keyboard, mouse, game pad, hub, storage device, sound card or MIDI
+   device then gets its driver (below); any other device is left
+   configured and unused.
 
 ## Keyboards and mice
 
@@ -94,8 +95,8 @@ and the next transfer is queued at once.
   PS/2 key: keyboard layouts, AltGr and shortcuts work the same. A USB
   keyboard does not repeat a held key; `inputd` does, for every keyboard.
   Caps Lock lights the keyboard's LED (SET_REPORT).
-- **Mouse**, 3 or more bytes: the buttons, then X and Y movement. The
-  wheel byte is read but not used yet (`inputd` has no field for it).
+- **Mouse**, 3 or more bytes: the buttons, then X and Y movement. A
+  fourth byte is the wheel's: its notches go to `inputd` too (`input.md`).
 
 ## Game pads
 

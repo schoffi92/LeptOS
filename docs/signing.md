@@ -312,10 +312,11 @@ needs `128 * r * N` bytes of memory, so a password guesser cannot run it
 cheaply on many chips at once. The caller hands it that memory
 (`scrypt_work_size`); `pkg`, which only verifies, never needs it.
 
-For POSIX apps, `mk/monocypher.mk` builds `libmonocypher.a` (and from it
+For POSIX apps, `src/user/mk/monocypher.mk` builds `libmonocypher.a` (and from it
 `/lib/libmonocypher.so`) and `libsign.a` (`sha256.c`, `kdf.c`,
-`base64.c`, `bech32.c`, `minisig.c`, and the POSIX-only `age.c` and
-`sshsig.c`); an app names them in its `app.mk`
+`base64.c`, `bech32.c`, `minisig.c`, the POSIX-only `age.c` and
+`sshsig.c`, and `auth.c` and `users.c` for passwords and accounts); an
+app names them in its `app.mk`
 (`APP_LIBS_<app> := $(MONO_LIB) $(SIGN_LIB)`). Native programs get
 Monocypher through `LIB_OBJS`, compiled freestanding. The headers are in
 `/usr/include` for TinyCC (`tcc -lmonocypher`).

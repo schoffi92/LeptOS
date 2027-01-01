@@ -92,9 +92,9 @@ override with `--force`.
 
 ## Applying a patch: lpatch
 
-`/sbin/lpatch` runs as root: `sudo /sbin/lpatch apply /tmp/k.lpatch`.
-`sudo` takes a program's full path, and the program starts in `/`, not
-in the caller's folder, so give the patch's full path too.
+`/sbin/lpatch` runs as root: `sudo lpatch apply k.lpatch`. `sudo` finds it
+in `/sbin` and starts it in the caller's folder, so the patch's name may
+be a path from there.
 
 | Command | What |
 |---|---|
@@ -402,7 +402,7 @@ by `recover` and undone by `rollback`, back to starting from
 `make patch-check` runs `tools/mkpatch/patchcheck.py` on the build
 machine: two small releases that differ in a program, a library and its
 link, a removed program, the kernel and the version, a throwaway key,
-and the patch between them. 31 checks: the release lines (files, links,
+and the patch between them. 34 checks: the release lines (files, links,
 owners, boot modules); `mimetype` first, stored, at byte 38; the order of
 the entries; the manifest (each action, both hashes, no `/etc`, `/var`
 or `/home`, the `os_release` lines, the kernel and the restart,
@@ -411,7 +411,7 @@ hash; the signature with its trusted comment; another key, another
 upgrade path and a changed `SHA256SUMS` refused; a changed `/etc` file
 stopping the patch unless allowed; the same version twice and nothing
 changed refused; `--to-version` naming the new version in the title and
-every os-release line.
+every os-release line; the patch's `kind`.
 
 ### A full round in a VM
 

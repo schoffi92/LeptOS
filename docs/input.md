@@ -215,8 +215,9 @@ ASCII-only file still loads; a character it lacks is drawn as `?`.
 - **TrueType fonts** are baked with every character in the set, at build
   time by `tools/mkttf` (`DejaVuSansMono.rfn2`) and at run time by
   `lib/ttf.c` (Appearance's font choice). A grayscale font keeps at most
-  64 KiB of glyph pixels: at large sizes the last characters may be left
-  empty, but ASCII always fits because it comes first.
+  512 KiB of glyph pixels (64 KiB when `tools/mkttf` bakes it), which holds
+  every character at 54 pixels: at larger sizes the last ones may be left
+  empty, but ASCII comes first.
 
 ## Known limits
 

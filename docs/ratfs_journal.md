@@ -6,6 +6,12 @@
 > a committed transaction, in its pass 0. Wherever this note says `repair()`,
 > read "the checker". The journal itself is unchanged, and
 > `docs/ratfs_spec.md` §12 is its specification.
+>
+> The journal is done, and two operations use it: `rename`, and cutting a
+> file shorter (the inode and the pointer blocks at the cut). `mkratfs -j`
+> and `mkfs.ratfs -j` reserve it, always 16 blocks; the system's root has
+> one. What follows is the original design note: "today" in it is version 6,
+> and the option `--journal[=N]` and the compile-time switch were not made.
 
 > Version note: journaling is **optional and self-describing** — a filesystem
 > either reserves a journal region or does not. An image without one is exactly

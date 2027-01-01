@@ -339,7 +339,7 @@ is in `~/.sh_history`).
 
 ## How it works
 
-LeptOS has no `fork`. A shell starts programs with `posix_spawn`, which
+The shell does not use `fork`. It starts programs with `posix_spawn`, which
 takes the descriptor changes a child needs (its pipes and redirections)
 as a list. What must run in a process of its own but is not a program
 (a pipeline's built-ins and loops, `( )`, `$(...)`, `&`) is given to a
