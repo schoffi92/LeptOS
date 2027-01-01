@@ -368,8 +368,18 @@ The Software Center starts with one source, `leptos`, at
 the pack key as its app key and of the patch key as its system key. So the
 site's list and packs must be signed with the pack key of the release, its
 patches with the patch key, and the `id` in its `repo.json` must be `leptos`.
-How to make the site: the DevKit's `docs/software-center.md`, "Publishing a
-source".
+
+```
+make update-site                                  # build/site/
+make update-site SITE_PATCHES="build/leptos-2027.1-to-2027.1a.lpatch"
+```
+
+makes the folder to upload (`mk/site.mk`): the ISO's packs without the test
+packs, the patches named, and the signed list. Upload `packs/` and `patches/`
+first, `index.json` and `index.json.minisig` last: until then visitors have the
+old list. The list is good for 90 days (`SITE_DAYS`); make and upload it anew
+before they are over. An app is offered as an update only if the version in its
+manifest is higher.
 
 Who builds LeptOS with keys of their own needs a site of their own, or none:
 
@@ -378,10 +388,11 @@ make iso UPDATE_URL=https://example.org/leptos/
 make iso UPDATE_URL=
 ```
 
-**Apps that came with LeptOS** (`/apps`) are not updated by either yet: patches
-leave packs out, and the Software Center refuses an app it did not install
-itself. `sudo pkg install new.lapp` does it, or `sudo pkg remove` first and
-then the Software Center.
+**Apps that came with LeptOS** (`/apps`) are updated from there too: the
+Software Center takes an app for the source's if the source's key signed it.
+Patches leave packs out. On a LeptOS started from the disc they are not listed:
+only root may read the packs there, and updates would be gone at the next
+start.
 
 ## Tests
 

@@ -110,5 +110,6 @@ include mk/disk.mk
 include mk/drive.mk
 include mk/iso.mk
 include mk/patch.mk
+include mk/site.mk
 include mk/devkit.mk
 include mk/sim.mk

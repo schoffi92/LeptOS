@@ -15,7 +15,7 @@ calc 1.0 lua-app /apps/calc /proc/boot/calc.lapp
 epubreader 1.0 lua-app /apps/epubreader /proc/boot/epubreader.lapp
 edit 2.0 lua-app /apps/edit /proc/boot/edit.lapp
 leptgp 1.0 lua-app /apps/leptgp /proc/boot/leptgp.lapp
-jukebox 1.1 lua-app /apps/jukebox /proc/boot/jukebox.lapp
+jukebox 1.2 lua-app /apps/jukebox /proc/boot/jukebox.lapp
 imageview 1.0 lua-app /apps/imageview /proc/boot/imageview.lapp
 archives 1.0 lua-app /apps/archives /proc/boot/archives.lapp
 clock 1.0 native-app /apps/clock /proc/boot/clock.lapp

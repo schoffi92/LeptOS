@@ -82,9 +82,9 @@ Software Center. The wider list is in [usable-system.md](usable-system.md).
         2027 the name did not exist yet.
       - [ ] A signed list there, made with the final keys, and tried from
         LeptOS. Its time is limited (90 days): renew it before.
-      - [ ] Apps that came with LeptOS cannot be updated from it: the Software
-        Center refuses what it did not install. To decide: let it take over
-        an app whose pack is signed with the source's own key.
+      - [x] Apps that came with LeptOS are updated from it too, if the
+        source's own key signed them.
+      - [x] `make update-site` makes the folder to upload.
 - [ ] **Signing keys**: make the final ones and back them up. After the
       release they cannot change.
 - [x] **Licences**: the exception for programs, in `LICENSE`, confirmed on
