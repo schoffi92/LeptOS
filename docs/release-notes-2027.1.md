@@ -9,7 +9,7 @@ Programs written for Unix can be ported to it. This is its first release.
 
 **This release is for virtual machines.** It was tested in VirtualBox, and
 only there does it promise to work. Please do not install it on a real
-computer yet: that comes with an update, after tests on real hardware.
+computer yet: that is planned for 2027.3, after tests on real hardware.
 
 ## What you need
 

@@ -1,8 +1,7 @@
 # LeptOS 2027.1 (Whisker): 15 January 2027
 
 For virtual machines only: that is where it is tested, and what its notes
-say. Real hardware comes with a system patch, somewhere between 2027.1a and
-2027.2 ("After it", below).
+say. Real hardware is planned for 2027.3 ("After it", below).
 
 What has to be right before the release. New features wait, except the
 Software Center. The wider list is in [usable-system.md](usable-system.md).
@@ -152,8 +151,9 @@ Agreed on 31 December 2026.
 | 14 January | last candidate, all tests, keys backed up |
 | 15 January | release |
 
-## After it: real hardware, by a system patch
+## After it: real hardware, 2027.3
 
+What has to be ready before is in [later-versions.md](later-versions.md).
 Tested on real PCs ([install.md](../install.md), "Trying a real PC"). The
 kernel review of 31 December 2026 read the source for what may fail there;
 none of it has been seen on a machine:

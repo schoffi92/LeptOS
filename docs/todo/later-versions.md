@@ -2,13 +2,13 @@
 
 | Version | |
 |---|---|
-| 2027.1a to 2027.2 | real hardware, by a system patch ([release-2027.1.md](release-2027.1.md)) |
 | 2027.1a | the SATA driver's flush; a trash for each user |
 | 2027.1a or 2027.1b | TRIM; RatFS writes less often |
 | 2027.1b | Wi-Fi and Bluetooth through USB adapters |
 | 2027.1c | the Drosophila Scheduler: commands at a set time |
 | 2027.2 | POSIX.1-1996 |
 | 2027.2a | RAID 0, RAID 1 and RAID 10; RatFS version 12: label, UUID, space for root, checksums, hard links; a full disk; the trash's size and emptying; finding duplicate files |
+| 2027.3 | real hardware: LeptOS on real PCs |
 | 2027.4 | POSIX.1-2001 |
 | 2027.8 | POSIX.1-2008; a swap partition for hibernation and fast boot |
 
@@ -244,6 +244,22 @@ format of RatFS stays as it is.
 Not part of this: files that share blocks on the disk. That needs a count of
 users for every block, a copy before a shared block is changed, a checker
 that knows both, and a journal for all metadata.
+
+## 2027.3: real hardware
+
+Decided on 1 January 2027 (before: between 2027.1a and 2027.2). Until then
+LeptOS is for virtual machines. On a real PC people keep files they have no
+copy of, and the power does fail, so the disk comes first:
+
+- [ ] The SATA flush (2027.1a).
+- [ ] The journal for all metadata, and RatFS version 12 (2027.2a): checksums,
+      space for root. The format should not change soon after people keep
+      their files on it.
+- [ ] Then the trials on real PCs: what may fail there is listed in
+      [release-2027.1.md](release-2027.1.md), "After it", and how to try one
+      in [install.md](../install.md), "Trying a real PC".
+
+RAID 1 is good to have by then, but not needed for it.
 
 ## 2027.8: hibernation and fast boot
 
