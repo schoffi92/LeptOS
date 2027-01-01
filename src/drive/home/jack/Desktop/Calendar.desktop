@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Calendar
+Name[hu]=Naptár
+Name[de]=Kalender
+Name[fr]=Agenda
+Exec=applaunch calendar
+Icon=calendar

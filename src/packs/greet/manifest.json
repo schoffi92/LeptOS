@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "name": "greet",
+  "version": "1.0",
+  "title": "Greet",
+  "title[hu]": "Üdvözlő",
+  "title[de]": "Begrüßung",
+  "title[fr]": "Salutation",
+  "description": "A tiny test app: prints a greeting and its arguments, to check the app runner.",
+  "description[hu]": "Apró tesztalkalmazás: kiír egy üdvözlést és az argumentumait, az alkalmazásindító ellenőrzéséhez.",
+  "description[de]": "Eine winzige Test-App: gibt einen Gruß und ihre Argumente aus, um den App-Starter zu prüfen.",
+  "description[fr]": "Une toute petite application de test : affiche un salut et ses arguments, pour vérifier le lanceur.",
+  "company": "LeptOS project",
+  "type": "native-app",
+  "entry": {
+    "exec": "bin/greet",
+    "args": ["home=${home}", "pick=${CHOICE}"],
+    "pick_var": "CHOICE",
+    "pick_paths": ["${pack}/does-not-exist", "${pack}/manifest.json"]
+  },
+  "files": [
+    { "path": "bin/greet", "mode": "0755", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

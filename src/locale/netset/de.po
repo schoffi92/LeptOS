@@ -1,0 +1,197 @@
+# LeptOS: German translation of the "netset" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 15:32+0100\n"
+"PO-Revision-Date: 2026-12-18 04:30+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/netset/netset.c:34 src/user/apps/netset/netset.ui:46
+msgid "Fixed, set by hand"
+msgstr "Fest, von Hand eingestellt"
+
+#: src/user/apps/netset/netset.c:34 src/user/apps/netset/netset.ui:45
+msgid "From the network (DHCP)"
+msgstr "Vom Netzwerk (DHCP)"
+
+#: src/user/apps/netset/netset.c:68
+msgid "The network is not running (no network card, or no netd)."
+msgstr "Das Netzwerk läuft nicht (keine Netzwerkkarte oder kein netd)."
+
+#: src/user/apps/netset/netset.c:76
+msgid "No address yet: DHCP is still asking."
+msgstr "Noch keine Adresse: DHCP fragt noch."
+
+#: src/user/apps/netset/netset.c:78
+#, c-format
+msgid "Address %s/%d, fixed."
+msgstr "Adresse %s/%d, fest."
+
+#: src/user/apps/netset/netset.c:83
+#, c-format
+msgid "%u h"
+msgstr "%u h"
+
+#: src/user/apps/netset/netset.c:85
+#, c-format
+msgid "%u min"
+msgstr "%u min"
+
+#: src/user/apps/netset/netset.c:87
+#, c-format
+msgid "%u h %u min"
+msgstr "%u h %u min"
+
+#. TRANSLATORS: the address, its prefix, and how long it is lent:
+#. "Address 10.0.2.15/24, lent by DHCP for 24 h."
+#: src/user/apps/netset/netset.c:90
+#, c-format
+msgid "Address %s/%d, lent by DHCP for %s."
+msgstr "Adresse %s/%d, von DHCP für %s geliehen."
+
+#: src/user/apps/netset/netset.c:93
+#, c-format
+msgid "Router %s, DNS server %s."
+msgstr "Router %s, DNS-Server %s."
+
+#: src/user/apps/netset/netset.c:93 src/user/apps/netset/netset.c:94
+msgid "none"
+msgstr "keiner"
+
+#: src/user/apps/netset/netset.c:95
+#, c-format
+msgid "Hardware address %02x:%02x:%02x:%02x:%02x:%02x."
+msgstr "Hardwareadresse %02x:%02x:%02x:%02x:%02x:%02x."
+
+#: src/user/apps/netset/netset.c:97
+msgid "No cable: the link is down."
+msgstr "Kein Kabel: die Verbindung ist getrennt."
+
+#: src/user/apps/netset/netset.c:97
+msgid "The cable is in."
+msgstr "Das Kabel ist eingesteckt."
+
+#: src/user/apps/netset/netset.c:174
+msgid ""
+"The computer's name can have letters, digits and hyphens, at most 63, and no "
+"hyphen at either end."
+msgstr "Der Name des Computers darf Buchstaben, Ziffern und Bindestriche enthalten, höchstens 63, und keinen Bindestrich am Anfang oder Ende."
+
+#: src/user/apps/netset/netset.c:180
+msgid "The DNS server is not an address (like 192.168.1.1)."
+msgstr "Der DNS-Server ist keine Adresse (wie 192.168.1.1)."
+
+#: src/user/apps/netset/netset.c:186
+msgid ""
+"The address is not right: an address and its size, like 192.168.1.20/24."
+msgstr ""
+"Die Adresse stimmt nicht: eine Adresse und ihre Größe, wie 192.168.1.20/24."
+
+#: src/user/apps/netset/netset.c:190
+msgid "The router is not an address (like 192.168.1.1)."
+msgstr "Der Router ist keine Adresse (wie 192.168.1.1)."
+
+#: src/user/apps/netset/netset.c:280
+msgid "The network has not lent an address yet; LeptOS keeps asking."
+msgstr "Das Netzwerk hat noch keine Adresse verliehen; LeptOS fragt weiter."
+
+#: src/user/apps/netset/netset.c:285
+#, c-format
+msgid "Could not run sudo: %s."
+msgstr "sudo konnte nicht ausgeführt werden: %s."
+
+#: src/user/apps/netset/netset.c:287
+msgid "The change was not made."
+msgstr "Die Änderung wurde nicht vorgenommen."
+
+#: src/user/apps/netset/netset.ui:10
+msgid "Network"
+msgstr "Netzwerk"
+
+#: src/user/apps/netset/netset.ui:15
+msgid "The connection now"
+msgstr "Die Verbindung jetzt"
+
+#: src/user/apps/netset/netset.ui:29
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: src/user/apps/netset/netset.ui:32
+msgid "Computer name"
+msgstr "Computername"
+
+#: src/user/apps/netset/netset.ui:41
+msgid "The address"
+msgstr "Die Adresse"
+
+#: src/user/apps/netset/netset.ui:50
+msgid "Address"
+msgstr "Adresse"
+
+#: src/user/apps/netset/netset.ui:59
+msgid "Router"
+msgstr "Router"
+
+#: src/user/apps/netset/netset.ui:68
+msgid "DNS server"
+msgstr "DNS-Server"
+
+#: src/user/apps/netset/netset.ui:72
+msgid "empty: the network's"
+msgstr "leer: der des Netzwerks"
+
+#: src/user/apps/netset/netset.ui:78
+msgid ""
+"From the network, its DHCP server gives the address and the router; a DNS "
+"server given here is used instead of its own. The address's size: /24 or /"
+"255.255.255.0."
+msgstr ""
+"Vom Netzwerk: sein DHCP-Server gibt die Adresse und den Router; ein hier "
+"angegebener DNS-Server wird statt seines eigenen verwendet. Die Größe der "
+"Adresse: /24 oder /255.255.255.0."
+
+#: src/user/lib/netconf.c:112
+msgid "A fixed address needs the address."
+msgstr "Eine feste Adresse braucht die Adresse."
+
+#: src/user/lib/netconf.c:116
+msgid "The network's size must be between /8 and /30."
+msgstr "Die Größe des Netzwerks muss zwischen /8 und /30 liegen."
+
+#: src/user/lib/netconf.c:121
+msgid "That address names the network itself (or all of it): choose another."
+msgstr ""
+"Diese Adresse bezeichnet das Netzwerk selbst (oder alle darin): wählen Sie "
+"eine andere."
+
+#: src/user/lib/netconf.c:125
+msgid "The router must be on the same network as the address."
+msgstr "Der Router muss im selben Netzwerk wie die Adresse sein."
+
+#: src/user/lib/netconf.c:129
+msgid "The router cannot be this machine's own address."
+msgstr "Der Router kann nicht die eigene Adresse dieses Rechners sein."
+
+#: src/user/lib/netconf.c:171
+msgid "mode must be dhcp or static."
+msgstr "mode muss dhcp oder static sein."
+
+#: src/user/lib/netconf.c:177
+msgid "Not a setting of this file."
+msgstr "Keine Einstellung dieser Datei."
+
+#: src/user/lib/netconf.c:184 src/user/lib/netconf.c:195
+msgid "Not an address."
+msgstr "Keine Adresse."
+
+#: src/user/lib/netconf.c:195
+msgid "Not a netmask (like 255.255.255.0)."
+msgstr "Keine Netzmaske (wie 255.255.255.0)."

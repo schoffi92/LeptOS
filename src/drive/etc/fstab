@@ -1,0 +1,20 @@
+# /etc/fstab - filesystems to mount at boot.
+#
+# One per line:   <server>  <mountpoint>
+#   <server>      a registered filesystem server (see the "mount" command)
+#   <mountpoint>  an absolute path; it and everything under it route there
+#
+# '#' begins a comment; blank lines are ignored. init mounts these as root,
+# after the system has already brought up the mounts that must exist before
+# init runs (so they are not listed here):
+#
+#   fs     /         the root filesystem (the disk)
+#   devfs  /dev      null and zero
+#
+# Volumes on partitions are not listed here either: their servers (fs on
+# a partition, ext2fs) mount themselves at /mnt/<label>, /mnt/<uuid> or
+# /mnt/<partition> (docs/ext2.md).
+#
+# Add your own mounts below.
+# Application packs (/apps/*) are not listed here: regd mounts each installed
+# pack from the registry (/var/lib/pkg/registry) when it starts.

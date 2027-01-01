@@ -1,0 +1,5 @@
+{ "achievements": [
+  { "id": "hello", "title": "Hello", "title[de]": "Hallo", "description": "Say hello" },
+  { "id": "five", "title": "Five", "description": "Count to five", "goal": 5 },
+  { "id": "quiet", "title": "Quiet", "description": "A secret", "hidden": true }
+] }

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=EPUB Reader
+Name[hu]=EPUB-olvasó
+Name[de]=EPUB-Leser
+Name[fr]=Lecteur EPUB
+Exec=applaunch epubreader
+Icon=epubreader

@@ -1,55 +1,38 @@
-# Prerequisites
-*.d
+/build/
+release/
+# The developer kit: made by make devkit (mk/devkit.mk) from src/devkit
+/devkit/
 
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
+# Doom game data (shareware WAD): user-supplied, not committed
+src/drive/doom1.wad
 
-# Linker output
-*.ilk
-*.map
-*.exp
+# Qt Designer backups
+*.autosave
 
-# Precompiled Headers
-*.gch
-*.pch
+# Which machine builds LeptOS, on Windows (tools/on_build_machine.bat)
+/build_host.bat
 
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
+# Third-party sources: third_party/fetch.py gets them (third_party/README.md).
+# Only our own notes, lists and patches are here.
+/third_party/*
+!/third_party/README.md
+!/third_party/fetch.py
+!/third_party/sources.json
+!/third_party/files.sha256
+!/third_party/patches/
+!/third_party/doom/
+/third_party/doom/*
+!/third_party/doom/README.md
+!/third_party/hyph-utf8/
+/third_party/hyph-utf8/*
+!/third_party/hyph-utf8/README.md
+!/third_party/timgm6mb/
+/third_party/timgm6mb/*
+!/third_party/timgm6mb/COPYING
+!/third_party/timgm6mb/copyright
 
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
+# Bought or downloaded art, fonts and music: never published.
+/docs/design/
+/docs/leptGP/
 
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
-
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
-
-# debug information files
-*.dwo
+__pycache__/

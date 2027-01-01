@@ -1,0 +1,271 @@
+# LeptOS: French translation of the "docview" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 19:27+0100\n"
+"PO-Revision-Date: 2026-12-30 18:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/user/apps/docview/docview.c:178
+msgid "Open a document: DOCX or ODT"
+msgstr "Ouvrez un document : DOCX ou ODT"
+
+#. TRANSLATORS: in the status bar: the page shown, and how many there are
+#: src/user/apps/docview/docview.c:220
+#, c-format
+msgid "Page %d of %d"
+msgstr "Page %d sur %d"
+
+#: src/user/apps/docview/docview.c:354
+msgid "Too long for the clipboard: only the beginning was copied"
+msgstr "Trop long pour le presse-papiers : seul le début a été copié"
+
+#: src/user/apps/docview/docview.c:384
+#, c-format
+msgid ""
+"This link leads to\n"
+"%.400s\n"
+"which this program does not open."
+msgstr ""
+"Ce lien mène à\n"
+"%.400s\n"
+"que ce programme n'ouvre pas."
+
+#: src/user/apps/docview/docview.c:388
+#, c-format
+msgid ""
+"Open this address in the browser?\n"
+"%.400s"
+msgstr ""
+"Ouvrir cette adresse dans le navigateur ?\n"
+"%.400s"
+
+#: src/user/apps/docview/docview.c:395
+msgid "The browser cannot be started."
+msgstr "Le navigateur ne peut pas être lancé."
+
+#: src/user/apps/docview/docview.c:509
+#, c-format
+msgid "\"%.200s\" was not found"
+msgstr "« %.200s » est introuvable"
+
+#: src/user/apps/docview/docview.c:616
+msgid "it cannot be read"
+msgstr "il est illisible"
+
+#: src/user/apps/docview/docview.c:616
+msgid "locked with a password"
+msgstr "protégé par un mot de passe"
+
+#: src/user/apps/docview/docview.c:616
+msgid "no such file"
+msgstr "ce fichier n'existe pas"
+
+#. TRANSLATORS: after "NAME cannot be opened:"
+#: src/user/apps/docview/docview.c:616
+msgid "not a DOCX or ODT document"
+msgstr "ce n'est pas un document DOCX ou ODT"
+
+#: src/user/apps/docview/docview.c:616
+msgid "you may not read it"
+msgstr "vous n'avez pas le droit de le lire"
+
+#: src/user/apps/docview/docview.c:617
+msgid ""
+"an old Word document (.doc) or one with a password: save it as .docx or .odt"
+msgstr ""
+"un ancien document Word (.doc) ou un document avec mot de passe : "
+"enregistrez-le en .docx ou .odt"
+
+#: src/user/apps/docview/docview.c:618
+msgid "an OpenDocument file, but not a text"
+msgstr "un fichier OpenDocument, mais pas un texte"
+
+#: src/user/apps/docview/docview.c:618
+msgid "out of memory"
+msgstr "mémoire insuffisante"
+
+#: src/user/apps/docview/docview.c:637
+#, c-format
+msgid "%.200s cannot be opened: %s"
+msgstr "%.200s ne peut pas être ouvert : %s"
+
+#: src/user/apps/docview/docview.c:705
+#, c-format
+msgid "%.400s is there already. Replace it?"
+msgstr "%.400s existe déjà. Le remplacer ?"
+
+#: src/user/apps/docview/docview.c:711
+#, c-format
+msgid "%.400s could not be written."
+msgstr "%.400s n'a pas pu être écrit."
+
+#: src/user/apps/docview/docview.c:714
+#, c-format
+msgid "Saved as %.400s"
+msgstr "Enregistré sous %.400s"
+
+#: src/user/apps/docview/docview.c:744
+msgid "On its way to the printer"
+msgstr "En route vers l'imprimante"
+
+#: src/user/apps/docview/docview.c:758
+#, c-format
+msgid ""
+"Title: %.200s\n"
+"Author: %.200s\n"
+"Format: %s\n"
+"Pages: %d\n"
+"Words: %d"
+msgstr ""
+"Titre : %.200s\n"
+"Auteur : %.200s\n"
+"Format : %s\n"
+"Pages : %d\n"
+"Mots : %d"
+
+#: src/user/apps/docview/docview.c:777
+#, c-format
+msgid "Go to page (1 to %d):"
+msgstr "Aller à la page (1 à %d) :"
+
+#: src/user/apps/docview/docview.c:846
+msgid "&Open..."
+msgstr "&Ouvrir..."
+
+#: src/user/apps/docview/docview.c:854
+msgid "&Recent"
+msgstr "&Récents"
+
+#: src/user/apps/docview/docview.c:856
+msgid "Export as &PDF..."
+msgstr "Exporter en &PDF..."
+
+#: src/user/apps/docview/docview.c:857
+msgid "Prin&t..."
+msgstr "&Imprimer..."
+
+#: src/user/apps/docview/docview.c:858
+msgid "Propert&ies"
+msgstr "Proprié&tés"
+
+#: src/user/apps/docview/docview.c:860
+msgid "&Quit"
+msgstr "&Quitter"
+
+#: src/user/apps/docview/docview.c:861
+msgid "&File"
+msgstr "&Fichier"
+
+#: src/user/apps/docview/docview.c:864
+msgid "&Copy"
+msgstr "&Copier"
+
+#: src/user/apps/docview/docview.c:865
+msgid "Select &All"
+msgstr "&Tout sélectionner"
+
+#: src/user/apps/docview/docview.c:867
+msgid "&Find..."
+msgstr "&Rechercher..."
+
+#: src/user/apps/docview/docview.c:868
+msgid "Find &Next"
+msgstr "Occurrence &suivante"
+
+#: src/user/apps/docview/docview.c:869
+msgid "Find P&revious"
+msgstr "Occurrence &précédente"
+
+#: src/user/apps/docview/docview.c:870
+msgid "&Edit"
+msgstr "&Édition"
+
+#: src/user/apps/docview/docview.c:873
+msgid "Zoom &In"
+msgstr "Zoom &avant"
+
+#: src/user/apps/docview/docview.c:874
+msgid "Zoom &Out"
+msgstr "Zoom a&rrière"
+
+#: src/user/apps/docview/docview.c:875
+msgid "&Actual Size"
+msgstr "Taille &réelle"
+
+#: src/user/apps/docview/docview.c:876
+msgid "Fit &Width"
+msgstr "&Largeur de la page"
+
+#: src/user/apps/docview/docview.c:877
+msgid "Fit &Page"
+msgstr "&Page entière"
+
+#: src/user/apps/docview/docview.c:879
+msgid "&Contents"
+msgstr "&Sommaire"
+
+#: src/user/apps/docview/docview.c:882
+msgid "&View"
+msgstr "&Affichage"
+
+#: src/user/apps/docview/docview.c:885
+msgid "&Next Page"
+msgstr "Page &suivante"
+
+#: src/user/apps/docview/docview.c:886
+msgid "&Previous Page"
+msgstr "Page &précédente"
+
+#: src/user/apps/docview/docview.c:887
+msgid "&Go to Page..."
+msgstr "&Aller à la page..."
+
+#: src/user/apps/docview/docview.c:888
+msgid "&Go"
+msgstr "A&ller"
+
+#: src/user/apps/docview/docview.c:890
+msgid "Open"
+msgstr "Ouvrir"
+
+#: src/user/apps/docview/docview.c:894
+msgid "Width"
+msgstr "Largeur"
+
+#: src/user/apps/docview/docview.c:895
+msgid "Page"
+msgstr "Page"
+
+#: src/user/apps/docview/docview.c:897
+msgid "Find"
+msgstr "Rechercher"
+
+#: src/user/apps/docview/docview.c:916
+msgid "Find:"
+msgstr "Rechercher :"
+
+#: src/user/apps/docview/docview.c:920
+msgid "Next"
+msgstr "Suivant"
+
+#: src/user/apps/docview/docview.c:921
+msgid "Previous"
+msgstr "Précédent"
+
+#: src/user/apps/docview/docview.c:922
+msgid "Close"
+msgstr "Fermer"
+
+#: src/user/apps/docview/docview.c:1038
+msgid "Documents"
+msgstr "Documents"

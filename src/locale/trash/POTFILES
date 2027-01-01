@@ -1,0 +1,2 @@
+# The sources of the "trash" domain (mk/locale.mk).
+src/user/programs/trash/trash.c

@@ -1,0 +1,239 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the LeptOS package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: src/packs/jukebox/eqwin.lua:127
+msgid "Classical"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:127
+msgid "Flat"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:127
+msgid "Jazz"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:127
+msgid "Pop"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:127
+msgid "Rock"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:128
+msgid "Bass boost"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:128
+msgid "Treble boost"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:128
+msgid "Vocal"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:235 src/packs/jukebox/jukebox.lua:1662
+msgid "Custom"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:267
+msgid "The preset needs a name."
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:268
+msgid "A built-in preset has that name."
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:286
+msgid "There is no such preset."
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:287 src/packs/jukebox/eqwin.lua:310
+msgid "Built-in presets cannot be deleted."
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:301
+msgid "The preset's name:"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:311
+#, lua-format
+msgid "Delete the preset \"%s\"?"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:344
+msgid "Delete"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:344
+msgid "Save as"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:349
+msgid "Auto"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:349
+msgid "On"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:353
+msgid "Reset"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:405
+msgid "Pre"
+msgstr ""
+
+#: src/packs/jukebox/eqwin.lua:513
+msgid "Equalizer"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:408 src/packs/jukebox/jukebox.lua:1766
+msgid "The station ended the stream"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:501 src/packs/jukebox/jukebox.lua:720
+msgid "Volume"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:665
+msgid "No tracks: add some in the playlist (L)"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:666
+msgid "Press play"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:687
+msgid "Paused"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:687
+msgid "Playing"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:687
+msgid "Stopped"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:689
+msgid "LIVE"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:693
+msgid "Connecting..."
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:694
+#, lua-format
+msgid "Buffering %d%%"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:935
+msgid "A station's address starts with http:// or https://"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:974
+msgid "Add files"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:974
+msgid "Add folder"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:974 src/packs/jukebox/jukebox.lua:976
+msgid "Remove"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:975
+msgid "Clear"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:975
+msgid "Open..."
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:975
+msgid "Save..."
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:976
+msgid "Add station..."
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:976
+msgid "Play"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:981
+msgid "Files"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:981
+msgid "Radio"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:1074
+msgid "Empty: add files or a folder"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:1074
+msgid "No stations: add one"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:1102
+msgid "yours"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:1138
+#, lua-format
+msgid "%d track"
+msgid_plural "%d tracks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/packs/jukebox/jukebox.lua:1140
+#, lua-format
+msgid "%d station"
+msgid_plural "%d stations"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/packs/jukebox/jukebox.lua:1156
+msgid "Playlist"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:1193
+msgid "playlist"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:1199
+msgid "The station's address (a stream, or an .m3u or .pls link):"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:1206
+msgid "The station cannot be added:"
+msgstr ""
+
+#: src/packs/jukebox/jukebox.lua:1211
+msgid "The built-in stations cannot be removed."
+msgstr ""

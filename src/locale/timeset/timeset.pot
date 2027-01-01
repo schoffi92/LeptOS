@@ -1,0 +1,138 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the LeptOS package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 17:45+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/timeset/timeset.c:48 src/user/apps/timeset/timeset.ui:86
+msgid "12 hours (3:04 PM)"
+msgstr ""
+
+#: src/user/apps/timeset/timeset.c:48 src/user/apps/timeset/timeset.ui:87
+msgid "24 hours (15:04)"
+msgstr ""
+
+#: src/user/apps/timeset/timeset.c:48 src/user/apps/timeset/timeset.ui:85
+msgid "As the language has it"
+msgstr ""
+
+#. TRANSLATORS: the date, the time, then the zone's abbreviation, its
+#. offset from UTC and its name: "Friday, December 18, 2026, 3:04 PM
+#. (CET, UTC+01:00, Europe/Budapest)".
+#. UTC: its name says it all
+#. TRANSLATORS: the date, the time, then the time zone: "Friday,
+#. December 18, 2026, 3:04 PM (UTC)".
+#: src/user/apps/timeset/timeset.c:319
+#, c-format
+msgid "%s, %s (%s)"
+msgstr ""
+
+#: src/user/apps/timeset/timeset.c:321
+#, c-format
+msgid "%s, %s (%s, %s, %s)"
+msgstr ""
+
+#: src/user/apps/timeset/timeset.c:330
+msgid "The clock has not been set from the internet yet."
+msgstr ""
+
+#: src/user/apps/timeset/timeset.c:340
+#, c-format
+msgid "The last try, %s, failed: %s"
+msgstr ""
+
+#: src/user/apps/timeset/timeset.c:351
+#, c-format
+msgid "Last set %s from %s: it was %s s off."
+msgstr ""
+
+#: src/user/apps/timeset/timeset.c:353
+#, c-format
+msgid "Last checked %s with %s: the clock was right."
+msgstr ""
+
+#: src/user/apps/timeset/timeset.c:406
+#, c-format
+msgid "Could not run sudo: %s."
+msgstr ""
+
+#: src/user/apps/timeset/timeset.c:408
+msgid "The change was not made."
+msgstr ""
+
+#: src/user/apps/timeset/timeset.c:429
+msgid "Date and Time: the zone list does not fit in its window."
+msgstr ""
+
+#: src/user/apps/timeset/timeset.c:466
+msgid "Done."
+msgstr ""
+
+#: src/user/apps/timeset/timeset.c:475
+msgid "Could not save the clock's hours in your settings."
+msgstr ""
+
+#: src/user/apps/timeset/timeset.c:485
+msgid ""
+"To set the date and time by hand, turn off setting it automatically from the "
+"internet: it would soon set the clock back."
+msgstr ""
+
+#: src/user/apps/timeset/timeset.c:494
+msgid ""
+"The date is written 2026-12-18 and the time 14:30 or 14:30:05 (years 2000 to "
+"2099)."
+msgstr ""
+
+#: src/user/apps/timeset/timeset.ui:12
+msgid "Date and Time"
+msgstr ""
+
+#: src/user/apps/timeset/timeset.ui:24
+msgid "Time zone"
+msgstr ""
+
+#: src/user/apps/timeset/timeset.ui:28
+msgid "Type to search: a city or a region"
+msgstr ""
+
+#: src/user/apps/timeset/timeset.ui:43
+msgid "Clock"
+msgstr ""
+
+#: src/user/apps/timeset/timeset.ui:47
+msgid "Set the time automatically from the internet"
+msgstr ""
+
+#: src/user/apps/timeset/timeset.ui:59
+msgid "Set the date and time by hand:"
+msgstr ""
+
+#: src/user/apps/timeset/timeset.ui:63
+msgid "Date"
+msgstr ""
+
+#: src/user/apps/timeset/timeset.ui:72
+msgid "Time"
+msgstr ""
+
+#: src/user/apps/timeset/timeset.ui:81
+msgid "Clock shows"
+msgstr ""
+
+#: src/user/apps/timeset/timeset.ui:97
+msgid "Set from the internet now"
+msgstr ""

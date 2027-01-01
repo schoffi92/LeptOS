@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Games
+Name[hu]=Játékok
+Name[de]=Spiele
+Name[fr]=Jeux
+Exec=games
+Icon=games

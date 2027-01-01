@@ -1,0 +1,123 @@
+# LeptOS: Hungarian translation of the "patchbay" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 00:33+0100\n"
+"PO-Revision-Date: 2026-12-30 00:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/patchbay/patchbay.c:55
+msgid "The sound service does not answer."
+msgstr "A hangszolgáltatás nem válaszol."
+
+#. TRANSLATORS: a program in the sound graph: its name, how many inputs
+#. and outputs, by how much it delays the sound, how many blocks of
+#. sound it was too late with.
+#: src/user/apps/patchbay/patchbay.c:60
+#, c-format
+msgid "%s: %u in, %u out, delay %.1f ms, late %u times"
+msgstr "%s: %u be, %u ki, késleltetés %.1f ms, %u alkalommal késett"
+
+#. TRANSLATORS: a link: output number %u of a program to input number %u
+#. of another.
+#: src/user/apps/patchbay/patchbay.c:65
+#, c-format
+msgid "%s, output %u, to %s, input %u"
+msgstr "%s, %u. kimenet – %s, %u. bemenet"
+
+#: src/user/apps/patchbay/patchbay.c:68
+msgid "Drag from an output to an input to link them."
+msgstr "Húzzon egy kimenettől egy bemenetig az összekötéshez."
+
+#: src/user/apps/patchbay/patchbay.c:149
+msgid ""
+"Not allowed: only members of the group audio change links, and not those of "
+"other users."
+msgstr ""
+"Nem engedélyezett: csak az audio csoport tagjai módosíthatnak kapcsolatokat, "
+"másokét ők sem."
+
+#: src/user/apps/patchbay/patchbay.c:152
+msgid "That would be a loop: the sound would come back to where it started."
+msgstr "Ez hurok lenne: a hang visszajutna oda, ahonnan elindult."
+
+#: src/user/apps/patchbay/patchbay.c:155
+msgid "One of the two is gone."
+msgstr "A kettő közül az egyik már nincs meg."
+
+#: src/user/apps/patchbay/patchbay.c:158 src/user/apps/patchbay/patchbay.c:303
+#, c-format
+msgid "That did not work: %s"
+msgstr "Nem sikerült: %s"
+
+#: src/user/apps/patchbay/patchbay.c:174
+#, c-format
+msgid "The link could not be remembered: %s"
+msgstr "A kapcsolatot nem sikerült megjegyezni: %s"
+
+#. TRANSLATORS: all inputs, or all outputs, of the program %s.
+#: src/user/apps/patchbay/patchbay.c:241
+#, c-format
+msgid "%s, all"
+msgstr "%s, mind"
+
+#: src/user/apps/patchbay/patchbay.c:258
+msgid "Add a Link"
+msgstr "Kapcsolat hozzáadása"
+
+#: src/user/apps/patchbay/patchbay.c:263
+msgid "&From:"
+msgstr "&Innen:"
+
+#: src/user/apps/patchbay/patchbay.c:264
+msgid "&To:"
+msgstr "I&de:"
+
+#: src/user/apps/patchbay/patchbay.c:299
+msgid ""
+"Forget all links made here? Those that are there now stay until their "
+"programs end."
+msgstr ""
+"Elfelejti az itt létrehozott összes kapcsolatot? A mostaniak megmaradnak, "
+"amíg a programjaik futnak."
+
+#: src/user/apps/patchbay/patchbay.c:329
+msgid "Sound Links"
+msgstr "Hangkapcsolatok"
+
+#: src/user/apps/patchbay/patchbay.c:342
+msgid "&Add..."
+msgstr "&Hozzáadás..."
+
+#: src/user/apps/patchbay/patchbay.c:343 src/user/apps/patchbay/patchbay.c:354
+msgid "&Remove"
+msgstr "&Eltávolítás"
+
+#: src/user/apps/patchbay/patchbay.c:346
+msgid "&Forget Remembered Links..."
+msgstr "&Megjegyzett kapcsolatok elfelejtése..."
+
+#: src/user/apps/patchbay/patchbay.c:348
+msgid "&Close"
+msgstr "&Bezárás"
+
+#: src/user/apps/patchbay/patchbay.c:349
+msgid "&Links"
+msgstr "&Kapcsolatok"
+
+#: src/user/apps/patchbay/patchbay.c:351
+msgid "&Arrange"
+msgstr "&Elrendezés"
+
+#: src/user/apps/patchbay/patchbay.c:352
+msgid "&View"
+msgstr "&Nézet"

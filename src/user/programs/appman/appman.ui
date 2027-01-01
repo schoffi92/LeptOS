@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AppManager</class>
+ <widget class="QDialog" name="AppManager">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>568</width>
+    <height>416</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>App Manager</string>
+  </property>
+  <property name="domain" stdset="0">
+   <string>appman</string>
+  </property>
+  <layout class="QVBoxLayout" name="main" stretch="0,1,0,0">
+   <item>
+    <layout class="QHBoxLayout" name="horizontalLayout" stretch="0,0,0">
+     <property name="topMargin">
+      <number>0</number>
+     </property>
+     <item>
+      <widget class="QLabel" name="searchLabel">
+       <property name="text">
+        <string>Search:</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLineEdit" name="search">
+       <property name="placeholderText">
+        <string>Type to search</string>
+       </property>
+       <property name="filters" stdset="0">
+        <string>app</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="horizontalSpacer">
+       <property name="orientation">
+        <enum>Qt::Orientation::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QGridLayout" name="gridLayout" rowstretch="0,0,0,0,0,0,0">
+     <property name="topMargin">
+      <number>0</number>
+     </property>
+     <property name="rightMargin">
+      <number>10</number>
+     </property>
+     <item row="3" column="1" colspan="2">
+      <widget class="QLabel" name="appOwnerLabel">
+       <property name="text">
+        <string>Company: {company}</string>
+       </property>
+       <property name="list" stdset="0">
+        <string>app</string>
+       </property>
+      </widget>
+     </item>
+     <item row="4" column="1" colspan="2">
+      <widget class="QLabel" name="appDescriptionLabel">
+       <property name="text">
+        <string notr="true">{description}</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignTop</set>
+       </property>
+       <property name="wordWrap">
+        <bool>true</bool>
+       </property>
+       <property name="list" stdset="0">
+        <string>app</string>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="1" colspan="2">
+      <widget class="QLabel" name="appSizeLabel">
+       <property name="text">
+        <string>Size: {size}</string>
+       </property>
+       <property name="list" stdset="0">
+        <string>app</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QFrame" name="appIconFrame">
+       <property name="minimumSize">
+        <size>
+         <width>64</width>
+         <height>64</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>64</width>
+         <height>64</height>
+        </size>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::Shape::StyledPanel</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Shadow::Raised</enum>
+       </property>
+       <property name="leptos" stdset="0">
+        <string>image</string>
+       </property>
+       <property name="file" stdset="0">
+        <string>/usr/share/icons/{name}.bmp</string>
+       </property>
+       <property name="list" stdset="0">
+        <string>app</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="0" rowspan="7">
+      <widget class="QListWidget" name="app">
+       <property name="minimumSize">
+        <size>
+         <width>160</width>
+         <height>264</height>
+        </size>
+       </property>
+       <item>
+        <property name="text">
+         <string notr="true">{{items}}</string>
+        </property>
+       </item>
+      </widget>
+     </item>
+     <item row="2" column="1" colspan="2">
+      <widget class="QLabel" name="appTypeLabel">
+       <property name="text">
+        <string>Type: {type}</string>
+       </property>
+       <property name="list" stdset="0">
+        <string>app</string>
+       </property>
+      </widget>
+     </item>
+     <item row="5" column="1" colspan="2">
+      <widget class="QPushButton" name="launch">
+       <property name="text">
+        <string>Launch</string>
+       </property>
+       <property name="default">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="2">
+      <widget class="QLabel" name="appNameLabel">
+       <property name="minimumSize">
+        <size>
+         <width>260</width>
+         <height>80</height>
+        </size>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>12</pointsize>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="text">
+        <string notr="true">{text} {version}</string>
+       </property>
+       <property name="list" stdset="0">
+        <string>app</string>
+       </property>
+      </widget>
+     </item>
+     <item row="6" column="1" colspan="2">
+      <widget class="QPushButton" name="remove">
+       <property name="text">
+        <string>Remove</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="actions" stretch="1,0">
+     <item>
+      <widget class="QLabel" name="summary">
+       <property name="text">
+        <string notr="true">{{summary}}</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="install">
+       <property name="text">
+        <string>Install...</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="buttons">
+     <property name="standardButtons">
+      <set>QDialogButtonBox::StandardButton::Close</set>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

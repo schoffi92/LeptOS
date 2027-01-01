@@ -1,0 +1,20 @@
+# LeptOS: German translation of the "libgame" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 17:45+0100\n"
+"PO-Revision-Date: 2026-12-20 18:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/lib/game/lgame.c:407
+msgid "Achievement unlocked"
+msgstr "Erfolg freigeschaltet"

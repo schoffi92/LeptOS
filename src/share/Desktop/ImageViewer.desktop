@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Image Viewer
+Name[hu]=Képnézegető
+Name[de]=Bildbetrachter
+Name[fr]=Visionneuse d'images
+Exec=applaunch imageview
+Icon=imageview

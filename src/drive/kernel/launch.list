@@ -1,0 +1,22 @@
+# /kernel/launch.list - what init starts once the kernel has finished
+# booting and the desktop is up: what must come first and in order. The
+# daemons that need no order are in /etc/daemons (svcd starts them), the
+# boot tests in the tests pack (tests.list). One program per line:
+#
+#   [wait] [as <user>] <path> [arguments...]
+#
+#   wait        wait for it to end before the next line (tests, setup)
+#   as <user>   run it as that user (from /etc/passwd), not as root
+#
+# Only root may change this file, /kernel and the programs named here:
+# otherwise init refuses them (see the kernel journal).
+
+wait /sbin/lpatch recover   # a system patch cut off (power, crash): finished first (usually nothing to do)
+/sbin/crashsave             # a kernel panic last boot: its record to /var/log, and say so
+/sbin/usbstor               # USB sticks and disks as block devices: usb0, usb0p1... (nothing without xHCI)
+/sbin/satacd                # SATA CD/DVD drives as block devices: cd0... (nothing without one)
+wait /sbin/fsck.ext2 -p disk2   # checked first if it was not left clean (nothing to check on an IDE-only machine)
+/sbin/ext2fs disk2 ext2data # the SATA disk's ext2 partition (diskinit makes it): /mnt/data
+/bin/disks automount --fixed    # the volumes on the other SATA and NVMe disks: /mnt/<label>
+/sbin/regd                  # the registry: brings up each installed pack (/apps/*)
+/sbin/svcd                  # the daemon manager: the daemons in /etc/daemons

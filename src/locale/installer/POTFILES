@@ -1,0 +1,2 @@
+# The sources of the "installer" domain (mk/locale.mk).
+src/user/programs/installer/installer.c

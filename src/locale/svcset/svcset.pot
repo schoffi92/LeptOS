@@ -1,0 +1,144 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the LeptOS package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 17:45+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/svcset/log.ui:7
+msgid "A daemon's log"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:36
+msgid "failed"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:36
+msgid "paused"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:36
+msgid "running"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:36
+msgid "starting"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:36
+msgid "stopped"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:36
+msgid "stopping"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:72
+msgid "not at boot"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:72
+msgid "starts at boot"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:161 src/user/apps/svcset/svcset.c:179
+#, c-format
+msgid "Could not run sudo: %s."
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:163 src/user/apps/svcset/svcset.c:181
+msgid "sudo refused."
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:165
+msgid "The change was not made."
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:188
+#, c-format
+msgid "The last lines of %s's log (/var/log/daemons/%s.log):"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:214
+msgid "The daemon manager (svcd) is not running."
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:215
+msgid ""
+"There are no daemons. A daemon pack brings its own when it is installed; "
+"others are files in /etc/daemons."
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:217
+msgid ""
+"These are the system's daemons. Only an administrator may start, stop or "
+"change them."
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:218
+msgid "Choose a daemon. Each change asks for your password."
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:241
+msgid "Choose a daemon in the list first."
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:245
+msgid "Only an administrator may do this."
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:255
+msgid "Only a running daemon can be paused."
+msgstr ""
+
+#: src/user/apps/svcset/svcset.c:258
+msgid "It is not paused."
+msgstr ""
+
+#: src/user/apps/svcset/svcset.ui:10
+msgid "Daemons"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.ui:30
+msgid "Start"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.ui:31
+msgid "Stop"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.ui:32
+msgid "Restart"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.ui:33
+msgid "Pause"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.ui:34
+msgid "Resume"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.ui:35
+msgid "Start at boot: on/off"
+msgstr ""
+
+#: src/user/apps/svcset/svcset.ui:36
+msgid "Show the log..."
+msgstr ""
+
+#: src/user/apps/svcset/svcset.ui:37
+msgid "Refresh"
+msgstr ""

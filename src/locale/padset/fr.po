@@ -1,0 +1,252 @@
+# LeptOS: French translation of the "padset" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-19 20:00+0100\n"
+"PO-Revision-Date: 2026-12-19 20:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/programs/padset/padset.c:154
+msgid "Only the user at the screen can change the controllers."
+msgstr "Seul l'utilisateur devant l'écran peut modifier les manettes."
+
+#: src/user/programs/padset/padset.c:156
+msgid "The pad service refused the settings."
+msgstr "Le service des manettes a refusé les réglages."
+
+#: src/user/programs/padset/padset.c:158
+msgid "The settings could not be saved."
+msgstr "Les réglages n'ont pas pu être enregistrés."
+
+#: src/user/programs/padset/padset.c:191
+msgid "Calibrated."
+msgstr "Calibrée."
+
+#: src/user/programs/padset/padset.c:191
+msgid "Nothing moved: not calibrated."
+msgstr "Rien n'a bougé : pas de calibrage."
+
+#: src/user/programs/padset/padset.c:203
+msgid "Press A (the lowest face button)"
+msgstr "Appuyez sur A (le bouton du bas)"
+
+#: src/user/programs/padset/padset.c:204
+msgid "Press B (the right face button)"
+msgstr "Appuyez sur B (le bouton de droite)"
+
+#: src/user/programs/padset/padset.c:205
+msgid "Press X (the left face button)"
+msgstr "Appuyez sur X (le bouton de gauche)"
+
+#: src/user/programs/padset/padset.c:206
+msgid "Press Y (the top face button)"
+msgstr "Appuyez sur Y (le bouton du haut)"
+
+#: src/user/programs/padset/padset.c:207
+msgid "Press the left shoulder button (LB, L1)"
+msgstr "Appuyez sur la gâchette haute gauche (LB, L1)"
+
+#: src/user/programs/padset/padset.c:208
+msgid "Press the right shoulder button (RB, R1)"
+msgstr "Appuyez sur la gâchette haute droite (RB, R1)"
+
+#: src/user/programs/padset/padset.c:209
+msgid "Press Back (View, Select)"
+msgstr "Appuyez sur Retour (View, Select)"
+
+#: src/user/programs/padset/padset.c:210
+msgid "Press Start (Menu, Options)"
+msgstr "Appuyez sur Start (Menu, Options)"
+
+#: src/user/programs/padset/padset.c:211
+msgid "Press the left stick in"
+msgstr "Enfoncez le stick gauche"
+
+#: src/user/programs/padset/padset.c:212
+msgid "Press the right stick in"
+msgstr "Enfoncez le stick droit"
+
+#: src/user/programs/padset/padset.c:213
+msgid "Press the Guide button (Xbox, PS, Home)"
+msgstr "Appuyez sur le bouton Guide (Xbox, PS, Home)"
+
+#: src/user/programs/padset/padset.c:214
+msgid "Press Share, or the touchpad"
+msgstr "Appuyez sur Share, ou sur le pavé tactile"
+
+#: src/user/programs/padset/padset.c:215
+msgid "Press the D-pad up"
+msgstr "Appuyez sur la croix vers le haut"
+
+#: src/user/programs/padset/padset.c:216
+msgid "Press the D-pad right"
+msgstr "Appuyez sur la croix vers la droite"
+
+#: src/user/programs/padset/padset.c:217
+msgid "Press the D-pad down"
+msgstr "Appuyez sur la croix vers le bas"
+
+#: src/user/programs/padset/padset.c:218
+msgid "Press the D-pad left"
+msgstr "Appuyez sur la croix vers la gauche"
+
+#: src/user/programs/padset/padset.c:219
+msgid "Push the left stick right"
+msgstr "Poussez le stick gauche vers la droite"
+
+#: src/user/programs/padset/padset.c:220
+msgid "Push the left stick down"
+msgstr "Poussez le stick gauche vers le bas"
+
+#: src/user/programs/padset/padset.c:221
+msgid "Push the right stick right"
+msgstr "Poussez le stick droit vers la droite"
+
+#: src/user/programs/padset/padset.c:222
+msgid "Push the right stick down"
+msgstr "Poussez le stick droit vers le bas"
+
+#: src/user/programs/padset/padset.c:223
+msgid "Press the left trigger (LT, L2)"
+msgstr "Appuyez sur la gâchette gauche (LT, L2)"
+
+#: src/user/programs/padset/padset.c:224
+msgid "Press the right trigger (RT, R2)"
+msgstr "Appuyez sur la gâchette droite (RT, R2)"
+
+#: src/user/programs/padset/padset.c:327
+msgid "The new layout is in use."
+msgstr "La nouvelle disposition est en service."
+
+#: src/user/programs/padset/padset.c:327
+msgid "The pad's own layout is in use."
+msgstr "La disposition propre à la manette est en service."
+
+#: src/user/programs/padset/padset.c:354 src/user/programs/padset/padset.c:596
+msgid "No game controller is plugged in."
+msgstr "Aucune manette n'est branchée."
+
+#: src/user/programs/padset/padset.c:368
+msgid "This controller cannot rumble."
+msgstr "Cette manette ne peut pas vibrer."
+
+#: src/user/programs/padset/padset.c:376
+msgid "The controller's own settings are back."
+msgstr "Les réglages propres à la manette sont revenus."
+
+#: src/user/programs/padset/padset.c:473
+msgid "Back"
+msgstr "Retour"
+
+#: src/user/programs/padset/padset.c:474
+msgid "Start"
+msgstr "Start"
+
+#: src/user/programs/padset/padset.c:478
+msgid "Share"
+msgstr "Share"
+
+#: src/user/programs/padset/padset.c:513
+msgid "HID, mapped"
+msgstr "HID, associée"
+
+#: src/user/programs/padset/padset.c:521
+msgid "Calibrate..."
+msgstr "Calibrer..."
+
+#: src/user/programs/padset/padset.c:521
+msgid "Left stick dead zone"
+msgstr "Zone morte du stick gauche"
+
+#: src/user/programs/padset/padset.c:521
+msgid "Right stick dead zone"
+msgstr "Zone morte du stick droit"
+
+#: src/user/programs/padset/padset.c:522
+msgid "Remap buttons..."
+msgstr "Réassigner les boutons..."
+
+#: src/user/programs/padset/padset.c:522
+msgid "Reset this controller"
+msgstr "Réinitialiser cette manette"
+
+#: src/user/programs/padset/padset.c:522
+msgid "Test rumble"
+msgstr "Tester la vibration"
+
+#: src/user/programs/padset/padset.c:545
+msgid "calibrated"
+msgstr "calibrée"
+
+#: src/user/programs/padset/padset.c:545
+msgid "not calibrated"
+msgstr "non calibrée"
+
+#: src/user/programs/padset/padset.c:547
+msgid "its own layout"
+msgstr "sa propre disposition"
+
+#: src/user/programs/padset/padset.c:547
+msgid "remapped"
+msgstr "réassignée"
+
+#: src/user/programs/padset/padset.c:549
+msgid "cannot rumble"
+msgstr "ne peut pas vibrer"
+
+#: src/user/programs/padset/padset.c:562
+msgid "Let go of the sticks and the triggers."
+msgstr "Lâchez les sticks et les gâchettes."
+
+#: src/user/programs/padset/padset.c:563 src/user/programs/padset/padset.c:566
+msgid "Then press Enter."
+msgstr "Puis appuyez sur Entrée."
+
+#: src/user/programs/padset/padset.c:565
+msgid "Move both sticks all the way round, and press both triggers fully."
+msgstr "Faites faire le tour complet aux deux sticks et enfoncez les deux gâchettes à fond."
+
+#: src/user/programs/padset/padset.c:568
+msgid "Let go of everything, then press Enter to begin."
+msgstr "Lâchez tout, puis appuyez sur Entrée pour commencer."
+
+#: src/user/programs/padset/padset.c:569
+msgid "Then press each button the panel names. Esc skips one, Backspace goes back."
+msgstr "Puis appuyez sur chaque bouton nommé. Échap en saute un, Retour arrière revient."
+
+#: src/user/programs/padset/padset.c:574
+msgid "(let go first)"
+msgstr "(lâchez d'abord)"
+
+#: src/user/programs/padset/padset.c:597
+msgid "Plug one in: it shows here at once."
+msgstr "Branchez-en une : elle apparaît ici aussitôt."
+
+#: src/user/programs/padset/padset.c:622
+msgid "Enter go on   Esc cancel"
+msgstr "Entrée continuer   Échap annuler"
+
+#: src/user/programs/padset/padset.c:624
+msgid "Up/Down choose   Left/Right change   PgUp/PgDn controller   Esc close"
+msgstr "Haut/Bas choisir   Gauche/Droite modifier   PgPréc/PgSuiv manette   Échap fermer"
+
+#: src/user/programs/padset/padset.c:625
+msgid "Up/Down choose   Left/Right change   Enter do   Esc close"
+msgstr "Haut/Bas choisir   Gauche/Droite modifier   Entrée exécuter   Échap fermer"
+
+#: src/user/programs/padset/padset.c:655
+msgid "Cancelled."
+msgstr "Annulé."
+
+#: src/user/programs/padset/padset.c:737
+msgid "Game Controllers"
+msgstr "Manettes de jeu"

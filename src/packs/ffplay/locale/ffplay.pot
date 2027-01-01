@@ -1,0 +1,35 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the LeptOS package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-16 19:58+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/videoplay/videoplay.c:51
+msgid "The player does not know this kind of file, or it cannot be read."
+msgstr ""
+
+#: src/user/apps/videoplay/videoplay.c:57
+#: src/user/apps/videoplay/videoplay.c:72
+msgid "The player cannot find pictures or sound in this file."
+msgstr ""
+
+#: src/user/apps/videoplay/videoplay.c:71
+msgid "The player has no decoder for the pictures or sound in this file."
+msgstr ""
+
+#: src/user/apps/videoplay/videoplay.c:109
+msgid "The player could not be started."
+msgstr ""

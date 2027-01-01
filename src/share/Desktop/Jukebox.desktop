@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Jukebox
+Name[hu]=Zenegép
+Name[de]=Jukebox
+Name[fr]=Juke-box
+Exec=applaunch jukebox
+Icon=jukebox

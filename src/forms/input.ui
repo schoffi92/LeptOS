@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The Input settings (/bin/inputset, the desktop's "Input" icon),
+     installed as /usr/share/forms/input.ui and shown by /bin/formdlg. Open
+     it in Qt Designer to change it; the field names are the keys
+     /bin/inputset reads, so keep them. The layout box lists lib/keymap.c's
+     layouts by title, in its order: a new layout needs an item here too. -->
+<ui version="4.0">
+ <class>Input</class>
+ <widget class="QDialog" name="Input">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>380</width><height>260</height></rect></property>
+  <property name="windowTitle"><string>Input</string></property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QGroupBox" name="keyboardGroup">
+     <property name="title"><string>Keyboard</string></property>
+     <layout class="QFormLayout" name="keyboardLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="layoutLabel"><property name="text"><string>Layout</string></property></widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QComboBox" name="layout">
+        <item><property name="text"><string>English (US)</string></property></item>
+        <item><property name="text"><string>English (UK)</string></property></item>
+        <item><property name="text"><string>German</string></property></item>
+        <item><property name="text"><string>French</string></property></item>
+        <item><property name="text"><string>Hungarian</string></property></item>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="mouseGroup">
+     <property name="title"><string>Mouse</string></property>
+     <layout class="QFormLayout" name="mouseLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="speedLabel"><property name="text"><string>Speed</string></property></widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QSlider" name="speed">
+        <property name="minimum"><number>1</number></property>
+        <property name="maximum"><number>10</number></property>
+        <property name="value"><number>5</number></property>
+        <property name="orientation"><enum>Qt::Horizontal</enum></property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="primaryLabel"><property name="text"><string>Primary button</string></property></widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QComboBox" name="primary">
+        <item><property name="text"><string>Left</string></property></item>
+        <item><property name="text"><string>Right</string></property></item>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="standardButtons"><set>QDialogButtonBox::Cancel|QDialogButtonBox::Save</set></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+</ui>

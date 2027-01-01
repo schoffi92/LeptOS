@@ -1,0 +1,144 @@
+# LeptOS: German translation of the "greeter" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-16 00:07+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/programs/greeter/greeter.c:190
+#, c-format
+msgid "On the installer disc the password is \"%s\"."
+msgstr "Auf der Installations-CD lautet das Passwort „%s“."
+
+#: src/user/programs/greeter/greeter.c:232
+msgid "Sign in"
+msgstr "Anmelden"
+
+#: src/user/programs/greeter/greeter.c:260
+msgid "Pick a user"
+msgstr "Benutzer wählen"
+
+#: src/user/programs/greeter/greeter.c:266
+#: src/user/programs/greeter/greeter.c:267
+msgid "Log in"
+msgstr "Anmelden"
+
+#: src/user/programs/greeter/greeter.c:550
+#: src/user/programs/greeter/greeter.c:603
+#: src/user/programs/greeter/greeter.c:604
+msgid "Switch user"
+msgstr "Benutzer wechseln"
+
+#: src/user/programs/greeter/greeter.c:550
+#: src/user/programs/greeter/greeter.c:600
+#: src/user/programs/greeter/greeter.c:601
+msgid "Unlock"
+msgstr "Entsperren"
+
+#: src/user/programs/greeter/greeter.c:582
+msgid "Screen locked"
+msgstr "Bildschirm gesperrt"
+
+#: src/user/programs/greeter/greeter.c:634
+#: src/user/programs/greeter/greeter.c:839
+msgid "Wrong password"
+msgstr "Falsches Passwort"
+
+#: src/user/programs/greeter/greeter.c:960
+#: src/user/programs/greeter/greeter.c:1004
+msgid "Create the account"
+msgstr "Konto anlegen"
+
+#: src/user/programs/greeter/greeter.c:966
+msgid "Keyboard"
+msgstr "Tastatur"
+
+#: src/user/programs/greeter/greeter.c:966
+msgid "Language"
+msgstr "Sprache"
+
+#: src/user/programs/greeter/greeter.c:966
+msgid "User name"
+msgstr "Benutzername"
+
+#: src/user/programs/greeter/greeter.c:966
+msgid "Your name"
+msgstr "Ihr Name"
+
+#: src/user/programs/greeter/greeter.c:967
+msgid "Password"
+msgstr "Passwort"
+
+#: src/user/programs/greeter/greeter.c:967
+msgid "Password again"
+msgstr "Passwort noch einmal"
+
+#: src/user/programs/greeter/greeter.c:970
+msgid "Welcome to LeptOS"
+msgstr "Willkommen bei LeptOS"
+
+#: src/user/programs/greeter/greeter.c:971
+msgid "Make your account. It may change the system's settings."
+msgstr "Legen Sie Ihr Konto an. Es darf die Systemeinstellungen ändern."
+
+#: src/user/programs/greeter/greeter.c:972
+msgid "Tab: the next field. Click the language or the keyboard to change it."
+msgstr "Tab: nächstes Feld. Sprache und Tastatur wechseln per Klick."
+
+#: src/user/programs/greeter/greeter.c:1046
+msgid ""
+"A user name has small letters a-z, digits, - and _, and starts with a letter."
+msgstr ""
+"Erlaubt sind Kleinbuchstaben a-z, Ziffern, - und _; ein Buchstabe steht am "
+"Anfang."
+
+#: src/user/programs/greeter/greeter.c:1049
+msgid "The name is too long, or has a colon in it."
+msgstr "Der Name ist zu lang oder enthält einen Doppelpunkt."
+
+#: src/user/programs/greeter/greeter.c:1052
+msgid "Choose a password."
+msgstr "Wählen Sie ein Passwort."
+
+#: src/user/programs/greeter/greeter.c:1055
+msgid "The password is too long."
+msgstr "Das Passwort ist zu lang."
+
+#: src/user/programs/greeter/greeter.c:1059
+msgid "The two passwords are not the same."
+msgstr "Die beiden Passwörter sind verschieden."
+
+#: src/user/programs/greeter/greeter.c:1066
+msgid "The system uses that name itself. Choose another."
+msgstr "Diesen Namen verwendet das System selbst. Wählen Sie einen anderen."
+
+#: src/user/programs/greeter/greeter.c:1067
+msgid "The account could not be made."
+msgstr "Das Konto konnte nicht angelegt werden."
+
+#: src/user/programs/greeter/greeter.c:1239
+msgid ""
+"The LeptOS on this computer's disk is older than this disc, and was left "
+"alone. This one runs from memory: what you save here is lost.\n"
+"\n"
+"To upgrade the disk's, start \"System Patcher\" from the disc's menu."
+msgstr ""
+"Das LeptOS auf der Platte dieses Computers ist älter als dieser Datenträger "
+"und blieb unberührt. Dieses hier läuft im Speicher: Was Sie hier speichern, "
+"geht verloren.\n"
+"\n"
+"Zum Aktualisieren starten Sie „System Patcher“ aus dem Menü des Datenträgers."
+
+#: src/user/programs/greeter/greeter.c:1290
+msgid "Could not start the session"
+msgstr "Die Sitzung konnte nicht gestartet werden"

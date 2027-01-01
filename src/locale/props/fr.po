@@ -1,0 +1,72 @@
+# LeptOS: French translation of the "props" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-28 08:28+0100\n"
+"PO-Revision-Date: 2026-12-16 00:38+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/user/programs/props/props.c:58
+#, c-format
+msgid "cannot read it (error %ld)"
+msgstr "illisible (erreur %ld)"
+
+#: src/user/programs/props/props.c:78
+msgid "directory"
+msgstr "dossier"
+
+#: src/user/programs/props/props.c:78
+msgid "file"
+msgstr "fichier"
+
+#: src/user/programs/props/props.c:81
+#, c-format
+msgid "size: %s (%s bytes)"
+msgstr "taille : %s (%s octets)"
+
+#: src/user/programs/props/props.c:84
+#, c-format
+msgid "size: %s"
+msgstr "taille : %s"
+
+#: src/user/programs/props/props.c:85
+#, c-format
+msgid "perms: %s  %s"
+msgstr "droits : %s  %s"
+
+#: src/user/programs/props/props.c:86
+#, c-format
+msgid "owner: uid %lu  gid %lu"
+msgstr "propriétaire : uid %lu  gid %lu"
+
+#: src/user/programs/props/props.c:88
+#, c-format
+msgid "inode: %lu  links: %lu"
+msgstr "inode : %lu  liens : %lu"
+
+#: src/user/programs/props/props.c:90
+#, c-format
+msgid "inode: %lu"
+msgstr "inode : %lu"
+
+#: src/user/programs/props/props.c:95
+#, c-format
+msgid "modified: %s"
+msgstr "modifié : %s"
+
+#: src/user/programs/props/props.c:101
+msgid "Esc or close to dismiss"
+msgstr "Échap ou fermer pour quitter"
+
+#: src/user/programs/props/props.c:111
+msgid "Properties"
+msgstr "Propriétés"

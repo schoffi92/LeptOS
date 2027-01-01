@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "name": "paint",
+  "version": "1.0",
+  "title": "Paint",
+  "title[hu]": "Rajzoló",
+  "title[de]": "Malen",
+  "title[fr]": "Dessin",
+  "description": "A simple painting program: brushes, shapes, colours, and BMP files.",
+  "description[hu]": "Egyszerű rajzprogram: ecsetek, alakzatok, színek és BMP-fájlok.",
+  "description[de]": "Ein einfaches Malprogramm: Pinsel, Formen, Farben und BMP-Dateien.",
+  "description[fr]": "Un programme de dessin simple : pinceaux, formes, couleurs et fichiers BMP.",
+  "company": "LeptOS project",
+  "type": "native-app",
+  "entry": {
+    "exec": "bin/winpaint",
+    "args": ["0"]
+  },
+  "files": [
+    { "path": "bin/winpaint", "mode": "0755", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

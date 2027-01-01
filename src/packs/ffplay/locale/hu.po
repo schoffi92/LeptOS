@@ -1,0 +1,33 @@
+# LeptOS: Hungarian translation of the "ffplay" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-16 19:58+0100\n"
+"PO-Revision-Date: 2026-12-16 19:58+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/videoplay/videoplay.c:51
+msgid "The player does not know this kind of file, or it cannot be read."
+msgstr "A lejátszó nem ismeri ezt a fájltípust, vagy a fájl nem olvasható."
+
+#: src/user/apps/videoplay/videoplay.c:57
+#: src/user/apps/videoplay/videoplay.c:72
+msgid "The player cannot find pictures or sound in this file."
+msgstr "A lejátszó nem talál képet vagy hangot ebben a fájlban."
+
+#: src/user/apps/videoplay/videoplay.c:71
+msgid "The player has no decoder for the pictures or sound in this file."
+msgstr "A lejátszónak nincs dekódere a fájlban lévő képhez vagy hanghoz."
+
+#: src/user/apps/videoplay/videoplay.c:109
+msgid "The player could not be started."
+msgstr "A lejátszót nem sikerült elindítani."

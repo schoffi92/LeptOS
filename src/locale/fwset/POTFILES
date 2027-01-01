@@ -1,0 +1,7 @@
+# The sources of the "fwset" domain (mk/locale.mk); fwconf.c for its
+# messages about wrong rules, which the window shows.
+src/user/apps/fwset/fwset.c
+src/user/apps/fwset/fwset.ui
+src/user/apps/fwset/rule.ui
+src/user/apps/fwset/blocks.ui
+src/user/lib/fwconf.c

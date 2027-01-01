@@ -1,0 +1,209 @@
+# LeptOS: Hungarian translation of the "epubreader" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-16 01:04+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/packs/epubreader/epubreader.lua:189
+msgid "No font could be opened."
+msgstr "Egyetlen betűtípus sem nyitható meg."
+
+#: src/packs/epubreader/epubreader.lua:586
+msgid "Cover"
+msgstr "Borító"
+
+#: src/packs/epubreader/epubreader.lua:587
+#, lua-format
+msgid "Chapter %d"
+msgstr "%d. fejezet"
+
+#: src/packs/epubreader/epubreader.lua:597
+msgid "no container.xml"
+msgstr "nincs container.xml"
+
+#: src/packs/epubreader/epubreader.lua:600
+msgid "no OPF in container"
+msgstr "a containerben nincs OPF"
+
+#: src/packs/epubreader/epubreader.lua:603
+msgid "cannot read OPF"
+msgstr "az OPF nem olvasható"
+
+#: src/packs/epubreader/epubreader.lua:605
+msgid "(untitled)"
+msgstr "(cím nélkül)"
+
+#: src/packs/epubreader/epubreader.lua:630
+msgid "empty spine"
+msgstr "üres tartalomsor (spine)"
+
+#: src/packs/epubreader/epubreader.lua:904
+msgid "[image]"
+msgstr "[kép]"
+
+#: src/packs/epubreader/epubreader.lua:928
+msgid "[cover image unavailable]"
+msgstr "[a borítókép nem érhető el]"
+
+#: src/packs/epubreader/epubreader.lua:964
+#, lua-format
+msgid "%s is missing from this book."
+msgstr "%s hiányzik ebből a könyvből."
+
+#: src/packs/epubreader/epubreader.lua:989
+msgid "This chapter is damaged."
+msgstr "Ez a fejezet sérült."
+
+#: src/packs/epubreader/epubreader.lua:1255
+msgid "Could not open: "
+msgstr "Nem nyitható meg: "
+
+#. TRANSLATORS: a new bookmark's label: chapter and page.
+#: src/packs/epubreader/epubreader.lua:1261
+#: src/packs/epubreader/epubreader.lua:1280
+#, lua-format
+msgid "Ch %d p %d"
+msgstr "%d. fej. %d. o."
+
+#: src/packs/epubreader/epubreader.lua:1493
+msgid "Settings: "
+msgstr "Beállítások: "
+
+#: src/packs/epubreader/epubreader.lua:1520
+msgid "Bookmarks"
+msgstr "Könyvjelzők"
+
+#: src/packs/epubreader/epubreader.lua:1520
+#: src/packs/epubreader/epubreader.lua:1645
+msgid "Contents"
+msgstr "Tartalom"
+
+#: src/packs/epubreader/epubreader.lua:1520
+msgid "File"
+msgstr "Fájl"
+
+#: src/packs/epubreader/epubreader.lua:1559
+msgid "Open a book..."
+msgstr "Könyv megnyitása..."
+
+#: src/packs/epubreader/epubreader.lua:1560
+msgid "Find..."
+msgstr "Keresés..."
+
+#: src/packs/epubreader/epubreader.lua:1561
+msgid "Day / Night"
+msgstr "Nappal / éjjel"
+
+#: src/packs/epubreader/epubreader.lua:1562
+msgid "Settings..."
+msgstr "Beállítások..."
+
+#: src/packs/epubreader/epubreader.lua:1563
+msgid "Quit"
+msgstr "Kilépés"
+
+#: src/packs/epubreader/epubreader.lua:1565
+msgid "Add bookmark..."
+msgstr "Könyvjelző hozzáadása..."
+
+#: src/packs/epubreader/epubreader.lua:1568
+msgid "(no bookmarks yet)"
+msgstr "(még nincs könyvjelző)"
+
+#: src/packs/epubreader/epubreader.lua:1572
+#, lua-format
+msgid "ch %d p %d"
+msgstr "%d. fej. %d. o."
+
+#: src/packs/epubreader/epubreader.lua:1742
+msgid "Find in book   (Enter searches, Esc cancels)"
+msgstr "Keresés a könyvben   (Enter keres, Esc mégse)"
+
+#: src/packs/epubreader/epubreader.lua:1743
+msgid "Bookmark label   (Enter saves, Esc cancels)"
+msgstr "Könyvjelző neve   (Enter ment, Esc mégse)"
+
+#: src/packs/epubreader/epubreader.lua:1767
+msgid "bookmark"
+msgstr "könyvjelző"
+
+#: src/packs/epubreader/epubreader.lua:1825
+msgid "cover"
+msgstr "borító"
+
+#: src/packs/epubreader/epubreader.lua:1827
+#, lua-format
+msgid "ch %d/%d"
+msgstr "fej. %d/%d"
+
+#: src/packs/epubreader/epubreader.lua:1832
+#, lua-format
+msgid "\"%s\" not found   (Esc clears)"
+msgstr "„%s” nem található   (Esc töröl)"
+
+#: src/packs/epubreader/epubreader.lua:1833
+#, lua-format
+msgid "find \"%s\"   %d of %d   F3 next, Esc clears"
+msgstr "„%s” keresése   %d / %d   F3 következő, Esc töröl"
+
+#. TRANSLATORS: the footer: book, chapter, page, bookmark count.
+#: src/packs/epubreader/epubreader.lua:1837
+#, lua-format
+msgid "%s   %s   page %d/%d   [%d bm]"
+msgstr "%s   %s   %d/%d. oldal   [%d kj.]"
+
+#: src/packs/epubreader/epubreader.lua:2071
+msgid "Reader"
+msgstr "Olvasó"
+
+#: src/packs/epubreader/epubreader.lua:2080
+#: src/packs/epubreader/epubreader.lua:2082
+msgid "Press  o  to open an EPUB."
+msgstr "EPUB megnyitásához nyomja meg az  o  billentyűt."
+
+#: src/packs/epubreader/settings.ui:20
+msgid "Reader settings"
+msgstr "Olvasó beállításai"
+
+#: src/packs/epubreader/settings.ui:29 src/packs/epubreader/settings.ui:105
+msgid "Text"
+msgstr "Szöveg"
+
+#: src/packs/epubreader/settings.ui:35
+msgid "Font"
+msgstr "Betűtípus"
+
+#: src/packs/epubreader/settings.ui:49
+msgid "Size"
+msgstr "Méret"
+
+#: src/packs/epubreader/settings.ui:69
+msgid "Hyphenate words"
+msgstr "Elválasztás"
+
+#: src/packs/epubreader/settings.ui:82
+msgid "Colours"
+msgstr "Színek"
+
+#: src/packs/epubreader/settings.ui:88
+msgid "Page"
+msgstr "Oldal"
+
+#: src/packs/epubreader/settings.ui:122
+msgid "Bookmark"
+msgstr "Könyvjelző"
+
+#: src/packs/epubreader/settings.ui:139
+msgid "Bookmark label"
+msgstr "Könyvjelző felirata"

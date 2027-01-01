@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "name": "tlib",
+  "version": "1.2.0",
+  "type": "library",
+  "title": "Test library",
+  "description": "libpacktest's library pack: libtlib.so.1 and a Lua module, into /lib.",
+  "company": "LeptOS project",
+  "files": [
+    { "path": "lib/libtlib.so.1.2.0", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "lib/lua/tlibmod.lua", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

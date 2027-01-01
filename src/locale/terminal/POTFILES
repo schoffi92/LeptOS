@@ -1,0 +1,2 @@
+# The sources of the "terminal" domain (mk/locale.mk).
+src/user/programs/terminal/terminal.c

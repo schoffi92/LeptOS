@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "name": "archives",
+  "version": "1.0",
+  "title": "Archives",
+  "title[hu]": "Archívumok",
+  "title[de]": "Archive",
+  "title[fr]": "Archives",
+  "description": "Look inside zip, tar, tar.gz and gz files, extract all or what you select, open a file from inside, and pack a folder into a new archive. Written in Lua, on the system's zip, unzip, tar and gzip.",
+  "description[hu]": "Zip, tar, tar.gz és gz fájlok tartalma: kibontás egészben vagy a kijelöltek, egy fájl megnyitása belülről, egy mappa becsomagolása új archívumba. Luában írva, a rendszer zip, unzip, tar és gzip parancsaira építve.",
+  "description[de]": "In zip-, tar-, tar.gz- und gz-Dateien schauen, alles oder die Auswahl entpacken, eine Datei daraus öffnen und einen Ordner in ein neues Archiv packen. In Lua geschrieben, mit den Systembefehlen zip, unzip, tar und gzip.",
+  "description[fr]": "Voir le contenu des fichiers zip, tar, tar.gz et gz, tout extraire ou la sélection, ouvrir un fichier de l'intérieur et compresser un dossier dans une nouvelle archive. Écrit en Lua, avec les commandes zip, unzip, tar et gzip du système.",
+  "company": "LeptOS project",
+  "type": "lua-app",
+  "entry": {
+    "script": "share/archives/archives.lua",
+    "args": []
+  },
+  "file_types": [".zip", ".tar", ".tgz", ".gz"],
+  "lua": {
+    "version": "5.5",
+    "modules": { "gfx": "1.6", "sys": "1.3" }
+  },
+  "files": [
+    { "path": "share/archives/archives.lua", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

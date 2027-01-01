@@ -1,0 +1,2 @@
+# The sources of the archives pack's domain, "archives" (mk/locale.mk).
+src/packs/archives/archives.lua

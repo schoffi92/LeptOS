@@ -1,0 +1,6 @@
+root:x:0:
+users:x:100:jack,guest,daisy
+log:x:4:
+wheel:x:10:jack
+virt:x:36:
+audio:x:37:jack

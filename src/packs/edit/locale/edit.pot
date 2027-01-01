@@ -1,0 +1,230 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the LeptOS package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: src/packs/edit/edit.lua:251
+msgid "Nothing to redo"
+msgstr ""
+
+#: src/packs/edit/edit.lua:251
+msgid "Nothing to undo"
+msgstr ""
+
+#: src/packs/edit/edit.lua:303
+msgid "Cannot open: "
+msgstr ""
+
+#: src/packs/edit/edit.lua:310 src/packs/edit/edit.lua:1089
+msgid "New file"
+msgstr ""
+
+#: src/packs/edit/edit.lua:321
+#, lua-format
+msgid "%q, %d line"
+msgid_plural "%q, %d lines"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/packs/edit/edit.lua:327
+msgid "untitled"
+msgstr ""
+
+#: src/packs/edit/edit.lua:331
+msgid "No file name"
+msgstr ""
+
+#: src/packs/edit/edit.lua:331
+msgid "Not saved"
+msgstr ""
+
+#: src/packs/edit/edit.lua:343
+msgid "Cannot save: "
+msgstr ""
+
+#: src/packs/edit/edit.lua:347
+#, lua-format
+msgid "Wrote %d byte to %s"
+msgid_plural "Wrote %d bytes to %s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/packs/edit/edit.lua:640
+msgid "Text Editor keys"
+msgstr ""
+
+#: src/packs/edit/edit.lua:642
+msgid ""
+"Arrows, Home, End, PgUp, PgDn   move;  Ctrl: by word, to the start or end"
+msgstr ""
+
+#: src/packs/edit/edit.lua:643
+msgid "Shift + a move                  select;  Ctrl+A  select all"
+msgstr ""
+
+#: src/packs/edit/edit.lua:644
+msgid ""
+"Ctrl+C, Ctrl+X, Ctrl+V          copy, cut, paste (no selection: the line)"
+msgstr ""
+
+#: src/packs/edit/edit.lua:645
+msgid "Ctrl+Z, Ctrl+Y                  undo, redo"
+msgstr ""
+
+#: src/packs/edit/edit.lua:646
+msgid "Tab, Shift+Tab                  indent, unindent"
+msgstr ""
+
+#: src/packs/edit/edit.lua:647
+msgid "Ctrl+F, F3, Shift+F3            find, next, previous"
+msgstr ""
+
+#: src/packs/edit/edit.lua:648
+msgid "Ctrl+R                          replace"
+msgstr ""
+
+#: src/packs/edit/edit.lua:649
+msgid "Ctrl+G                          go to a line"
+msgstr ""
+
+#: src/packs/edit/edit.lua:650
+msgid "Ctrl+L                          line numbers"
+msgstr ""
+
+#: src/packs/edit/edit.lua:651
+msgid "Ctrl+S, F12, Ctrl+O             save, save as, open"
+msgstr ""
+
+#: src/packs/edit/edit.lua:652
+msgid "Ctrl+P                          print"
+msgstr ""
+
+#: src/packs/edit/edit.lua:653
+msgid "Ctrl+Q                          quit"
+msgstr ""
+
+#: src/packs/edit/edit.lua:655
+msgid "Press any key."
+msgstr ""
+
+#: src/packs/edit/edit.lua:696
+msgid "[no name]"
+msgstr ""
+
+#: src/packs/edit/edit.lua:698
+msgid "Ln"
+msgstr ""
+
+#: src/packs/edit/edit.lua:876
+#, lua-format
+msgid "Cut %d line"
+msgid_plural "Cut %d lines"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/packs/edit/edit.lua:877
+#, lua-format
+msgid "Copied %d line"
+msgid_plural "Copied %d lines"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/packs/edit/edit.lua:879
+msgid " (too long for other programs)"
+msgstr ""
+
+#: src/packs/edit/edit.lua:885
+msgid "The clipboard is empty"
+msgstr ""
+
+#: src/packs/edit/edit.lua:977
+msgid "Nothing to find: Ctrl+F"
+msgstr ""
+
+#: src/packs/edit/edit.lua:983
+#, lua-format
+msgid "%q not found"
+msgstr ""
+
+#: src/packs/edit/edit.lua:991
+msgid "[any case]"
+msgstr ""
+
+#: src/packs/edit/edit.lua:991
+msgid "[match case]"
+msgstr ""
+
+#: src/packs/edit/edit.lua:1007
+msgid "Find (Ctrl+T case)"
+msgstr ""
+
+#: src/packs/edit/edit.lua:1034
+msgid "Replace (Ctrl+T case)"
+msgstr ""
+
+#: src/packs/edit/edit.lua:1037
+#, lua-format
+msgid "Replace %q with: "
+msgstr ""
+
+#: src/packs/edit/edit.lua:1048
+msgid "Replace this one? (y)es, (n)o, (a)ll, (q)uit: "
+msgstr ""
+
+#: src/packs/edit/edit.lua:1063
+#, lua-format
+msgid "Replaced %d time"
+msgid_plural "Replaced %d times"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/packs/edit/edit.lua:1075
+msgid "Go to line (or line:column): "
+msgstr ""
+
+#: src/packs/edit/edit.lua:1078
+msgid "A line number, please"
+msgstr ""
+
+#: src/packs/edit/edit.lua:1088
+msgid "No display: cannot print from here"
+msgstr ""
+
+#: src/packs/edit/edit.lua:1091
+msgid "Could not start /bin/lp"
+msgstr ""
+
+#: src/packs/edit/edit.lua:1093
+msgid "It was not printed"
+msgstr ""
+
+#: src/packs/edit/edit.lua:1097
+msgid "No display: cannot ask for a file"
+msgstr ""
+
+#: src/packs/edit/edit.lua:1100
+msgid "Unsaved changes! Press Ctrl+O again to open another file."
+msgstr ""
+
+#: src/packs/edit/edit.lua:1138
+msgid "Unsaved changes! Press Ctrl+Q again to quit."
+msgstr ""
+
+#: src/packs/edit/edit.lua:1415
+msgid "New file. F1 keys, Ctrl+S save, Ctrl+Q quit."
+msgstr ""

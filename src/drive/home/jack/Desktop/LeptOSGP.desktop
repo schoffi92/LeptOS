@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=LeptOS GP
+Exec=applaunch leptgp
+Icon=leptgp

@@ -1,0 +1,29 @@
+# LeptOS: French translation of the "inputbox" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-15 23:26+0100\n"
+"PO-Revision-Date: 2026-12-15 23:26+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/user/programs/inputbox/inputbox.c:91
+msgid "OK"
+msgstr "OK"
+
+#: src/user/programs/inputbox/inputbox.c:92
+msgid "Cancel"
+msgstr "Annuler"
+
+#. TRANSLATORS: the title of the text prompt.
+#: src/user/programs/inputbox/inputbox.c:95
+msgid "Input"
+msgstr "Saisie"

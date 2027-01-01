@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The font dialog (gfx_pick_font, gfx_pick_font_src, Lua gfx.pickfont),
+     installed as /usr/share/forms/fontpick.ui and shown by /bin/formdlg. The
+     list holds the fonts in /usr/share/font; the preview draws the selected
+     one. gfx_pick_font reads `font` (a path), so keep that name. -->
+<ui version="4.0">
+ <class>ChooseFont</class>
+ <widget class="QDialog" name="ChooseFont">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>462</width><height>300</height></rect></property>
+  <property name="windowTitle"><string>Choose Font</string></property>
+  <layout class="QGridLayout" name="gridLayout">
+   <item row="0" column="0">
+    <widget class="QLabel" name="listLabel"><property name="text"><string>Installed fonts</string></property></widget>
+   </item>
+   <item row="0" column="1">
+    <widget class="QLabel" name="previewLabel"><property name="text"><string>Preview</string></property></widget>
+   </item>
+   <item row="1" column="0">
+    <widget class="QListWidget" name="font">
+     <property name="minimumSize"><size><width>224</width><height>164</height></size></property>
+     <property name="dir" stdset="0"><string>/usr/share/font</string></property>
+     <property name="filter" stdset="0"><string>.rfn,.ttf</string></property>
+    </widget>
+   </item>
+   <item row="1" column="1">
+    <widget class="QFrame" name="sample">
+     <property name="minimumSize"><size><width>240</width><height>164</height></size></property>
+     <property name="leptos" stdset="0"><string>preview</string></property>
+     <property name="font" stdset="0"><string>font</string></property>
+     <property name="sample" stdset="0"><string>The quick brown fox
+jumps 0123456789
+ABCabc .,!?</string></property>
+    </widget>
+   </item>
+   <item row="2" column="0" colspan="2">
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="standardButtons"><set>QDialogButtonBox::Cancel|QDialogButtonBox::Ok</set></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

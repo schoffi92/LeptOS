@@ -1,0 +1,106 @@
+# LeptOS: Hungarian translation of the "imageview" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-17 20:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/packs/imageview/main.lua:89
+msgid "Loading..."
+msgstr "Betöltés..."
+
+#: src/packs/imageview/main.lua:94
+msgid "cannot be read"
+msgstr "nem olvasható"
+
+#: src/packs/imageview/main.lua:130 src/packs/imageview/main.lua:202
+msgid "No pictures in this folder"
+msgstr "Ebben a mappában nincs kép"
+
+#: src/packs/imageview/main.lua:193
+#, lua-format
+msgid "Move %s to the Trash?"
+msgstr "Áthelyezed a(z) %s fájlt a Kukába?"
+
+#: src/packs/imageview/main.lua:197
+#, lua-format
+msgid ""
+"%s could not be moved to the Trash:\n"
+"%s"
+msgstr ""
+"A(z) %s nem helyezhető át a Kukába:\n"
+"%s"
+
+#: src/packs/imageview/main.lua:227
+msgid "Fit"
+msgstr "Igazítás"
+
+#: src/packs/imageview/main.lua:230
+msgid "Turn"
+msgstr "Forgatás"
+
+#: src/packs/imageview/main.lua:231
+msgid "Slideshow"
+msgstr "Diavetítés"
+
+#: src/packs/imageview/main.lua:232
+msgid "Delete"
+msgstr "Törlés"
+
+#: src/packs/imageview/main.lua:253
+msgid "(turned)"
+msgstr "(elforgatva)"
+
+#: src/packs/imageview/main.lua:254
+msgid "slideshow"
+msgstr "diavetítés"
+
+#: src/packs/imageview/main.lua:260
+msgid "Left, Right, PgUp, PgDn: previous / next picture"
+msgstr "Balra, Jobbra, PgUp, PgDn: előző / következő kép"
+
+#: src/packs/imageview/main.lua:261
+msgid "Home, End: first / last"
+msgstr "Home, End: első / utolsó"
+
+#: src/packs/imageview/main.lua:262
+msgid "Wheel, + and -: zoom; 0 or F: fit; 1: actual size"
+msgstr "Görgő, + és -: nagyítás; 0 vagy F: igazítás; 1: eredeti méret"
+
+#: src/packs/imageview/main.lua:263
+msgid "Drag, arrows: move a zoomed picture"
+msgstr "Húzás, nyilak: a nagyított kép mozgatása"
+
+#: src/packs/imageview/main.lua:264
+msgid "R, Shift+R: turn right / left; H, V: mirror"
+msgstr "R, Shift+R: forgatás jobbra / balra; H, V: tükrözés"
+
+#: src/packs/imageview/main.lua:265
+msgid "S: slideshow; Del: move to the Trash"
+msgstr "S: diavetítés; Del: áthelyezés a Kukába"
+
+#: src/packs/imageview/main.lua:266
+msgid "Ctrl+C: copy the picture"
+msgstr "Ctrl+C: a kép másolása"
+
+#: src/packs/imageview/main.lua:267
+msgid "Ctrl+O: open; Alt+Enter: properties; Esc: close"
+msgstr "Ctrl+O: megnyitás; Alt+Enter: tulajdonságok; Esc: bezárás"
+
+#: src/packs/imageview/main.lua:385
+msgid "The picture could not be copied: the clipboard holds at most 32 MB."
+msgstr "A képet nem sikerült másolni: a vágólapra legfeljebb 32 MB fér."
+
+#: src/packs/imageview/main.lua:453
+msgid "Image Viewer"
+msgstr "Képnézegető"

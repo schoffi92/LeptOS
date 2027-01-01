@@ -1,0 +1,99 @@
+# LeptOS: Hungarian translation of the "formdlg" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-16 00:07+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/formdlg/formdlg.c:48
+#, c-format
+msgid ""
+"This form cannot be shown.\n"
+"%s, line %d:\n"
+"%s"
+msgstr ""
+"Ez az űrlap nem jeleníthető meg.\n"
+"%s, %d. sor:\n"
+"%s"
+
+#: src/user/apps/formdlg/formdlg.c:49
+#, c-format
+msgid ""
+"This form cannot be shown.\n"
+"%s:\n"
+"%s"
+msgstr ""
+"Ez az űrlap nem jeleníthető meg.\n"
+"%s:\n"
+"%s"
+
+#: src/user/apps/formdlg/formdlg.c:85
+#, c-format
+msgid "Could not save the settings to %s."
+msgstr "A beállítások nem menthetők ide: %s."
+
+#: src/user/lib/mgf/mgf_dialog.c:115 src/user/lib/mgf/mgf_ui.c:1324
+msgid "OK"
+msgstr "OK"
+
+#: src/user/lib/mgf/mgf_dialog.c:120 src/user/lib/mgf/mgf_ui.c:1325
+msgid "Cancel"
+msgstr "Mégse"
+
+#: src/user/lib/mgf/mgf_textedit.c:411
+msgid "Not copied"
+msgstr "Nincs másolva"
+
+#: src/user/lib/mgf/mgf_textedit.c:412
+msgid "The clipboard holds at most 4096 bytes of text."
+msgstr "A vágólapra legfeljebb 4096 bájt szöveg fér."
+
+#: src/user/lib/mgf/mgf_ui.c:717
+msgid "(default)"
+msgstr "(alapértelmezett)"
+
+#: src/user/lib/mgf/mgf_ui.c:898
+msgid "(cannot load this font)"
+msgstr "(ez a betűtípus nem tölthető be)"
+
+#: src/user/lib/mgf/mgf_ui.c:908
+msgid "The quick brown fox"
+msgstr "Árvíztűrő tükörfúrógép"
+
+#. TRANSLATORS: the built-in theme's name.
+#: src/user/lib/mgf/mgf_ui.c:1261
+msgid "Light"
+msgstr "Világos"
+
+#: src/user/lib/mgf/mgf_ui.c:1324
+msgid "Save"
+msgstr "Mentés"
+
+#: src/user/lib/mgf/mgf_ui.c:1324
+msgid "Yes"
+msgstr "Igen"
+
+#: src/user/lib/mgf/mgf_ui.c:1325
+msgid "Close"
+msgstr "Bezárás"
+
+#: src/user/lib/mgf/mgf_ui.c:1325
+msgid "No"
+msgstr "Nem"
+
+#: src/user/lib/mgf/mgf_ui.c:1367
+msgid "the file cannot be read"
+msgstr "a fájl nem olvasható"
+
+#~ msgid "the file is too big"
+#~ msgstr "a fájl túl nagy"

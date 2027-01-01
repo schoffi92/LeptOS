@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "name": "epubreader",
+  "version": "1.0",
+  "title": "EPUB Reader",
+  "title[hu]": "EPUB-olvasó",
+  "title[de]": "EPUB-Leser",
+  "title[fr]": "Lecteur EPUB",
+  "description": "Reads EPUB e-books: chapters, bookmarks, a choice of fonts and hyphenation.",
+  "description[hu]": "EPUB e-könyv-olvasó: fejezetek, könyvjelzők, választható betűtípusok és elválasztás.",
+  "description[de]": "Liest EPUB-E-Books: Kapitel, Lesezeichen, wählbare Schriften und Silbentrennung.",
+  "description[fr]": "Lit les livres numériques EPUB : chapitres, signets, choix des polices et césure.",
+  "company": "LeptOS project",
+  "type": "lua-app",
+  "entry": {
+    "script": "share/epubreader/epubreader.lua",
+    "args": [],
+    "default_args": ["${pack}/share/epubreader/sample.epub"]
+  },
+  "file_types": [".epub"],
+  "lua": {
+    "version": "5.5",
+    "modules": { "gfx": "1.1", "zip": "1.0", "sys": "1.2" }
+  },
+  "files": [
+    { "path": "share/epubreader/epubreader.lua", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/epubreader/settings.ui", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/epubreader/sample.epub", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/epubreader/hyph/LICENSES.txt", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/epubreader/hyph/hyph-en-us.pat.txt", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/epubreader/hyph/hyph-en-us.hyp.txt", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/epubreader/hyph/hyph-hu.pat.txt", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/epubreader/hyph/hyph-de-1996.pat.txt", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

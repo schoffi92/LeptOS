@@ -1,0 +1,207 @@
+# LeptOS: Hungarian translation of the "forms" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-17 22:32+0100\n"
+"PO-Revision-Date: 2026-12-16 00:07+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/forms/appearance.ui:10
+msgid "Appearance"
+msgstr "Megjelenés"
+
+#: src/forms/appearance.ui:14
+msgid "Desktop"
+msgstr "Asztal"
+
+#: src/forms/appearance.ui:17
+msgid "Theme"
+msgstr "Téma"
+
+#: src/forms/appearance.ui:25
+msgid "Background"
+msgstr "Háttér"
+
+#: src/forms/appearance.ui:38
+msgid "Title bars"
+msgstr "Címsorok"
+
+#: src/forms/appearance.ui:41
+msgid "Bar"
+msgstr "Sáv"
+
+#: src/forms/appearance.ui:50
+msgid "Text"
+msgstr "Szöveg"
+
+#: src/forms/appearance.ui:63
+msgid "Language (from the next login)"
+msgstr "Nyelv (a következő bejelentkezéstől)"
+
+#: src/forms/appearance.ui:66
+msgid "Language"
+msgstr "Nyelv"
+
+#: src/forms/appearance.ui:78
+msgid "Font (empty: the built-in font)"
+msgstr "Betűtípus (üres: a beépített)"
+
+#: src/forms/appearance.ui:88
+msgid ""
+"The quick brown fox\n"
+"jumps over the lazy dog 0123"
+msgstr ""
+"Árvíztűrő\n"
+"tükörfúrógép 0123"
+
+#: src/forms/colorpick.ui:10
+msgid "Pick Colour"
+msgstr "Színválasztás"
+
+#: src/forms/colorpick.ui:22
+msgid "R"
+msgstr "R"
+
+#: src/forms/colorpick.ui:32
+msgid "G"
+msgstr "G"
+
+#: src/forms/colorpick.ui:42
+msgid "B"
+msgstr "B"
+
+#: src/forms/display.ui:12
+msgid "Display"
+msgstr "Kijelző"
+
+#: src/forms/display.ui:16
+msgid "Screen"
+msgstr "Képernyő"
+
+#: src/forms/display.ui:19
+msgid "Resolution"
+msgstr "Felbontás"
+
+#
+#: src/forms/display.ui:31
+msgid "Screen lock"
+msgstr "Képernyőzár"
+
+#: src/forms/display.ui:34
+msgid "Lock after idle minutes (0: never)"
+msgstr "Zárolás ennyi tétlen perc után (0: soha)"
+
+#: src/forms/fontpick.ui:10
+msgid "Choose Font"
+msgstr "Betűtípus választása"
+
+#: src/forms/fontpick.ui:13
+msgid "Installed fonts"
+msgstr "Telepített betűtípusok"
+
+#: src/forms/fontpick.ui:16
+msgid "Preview"
+msgstr "Előnézet"
+
+#: src/forms/fontpick.ui:30
+msgid ""
+"The quick brown fox\n"
+"jumps 0123456789\n"
+"ABCabc .,!?"
+msgstr ""
+"Árvíztűrő tükörfúrógép\n"
+"0123456789\n"
+"ÁÉŐáéő .,!?"
+
+#: src/forms/fontstyle.ui:10
+msgid "Font Style"
+msgstr "Betűstílus"
+
+#: src/forms/fontstyle.ui:15
+msgid "Font"
+msgstr "Betűtípus"
+
+#: src/forms/fontstyle.ui:21
+msgid "Size"
+msgstr "Méret"
+
+#: src/forms/fontstyle.ui:31
+msgid "Style"
+msgstr "Stílus"
+
+#: src/forms/fontstyle.ui:36
+msgid "Bold"
+msgstr "Félkövér"
+
+#: src/forms/fontstyle.ui:39
+msgid "Italic"
+msgstr "Dőlt"
+
+#: src/forms/fontstyle.ui:45
+msgid "Use colour"
+msgstr "Szín használata"
+
+#: src/forms/fontstyle.ui:50
+msgid "Colour"
+msgstr "Szín"
+
+#: src/forms/input.ui:11
+msgid "Input"
+msgstr "Bevitel"
+
+#: src/forms/input.ui:15
+msgid "Keyboard"
+msgstr "Billentyűzet"
+
+#: src/forms/input.ui:18
+msgid "Layout"
+msgstr "Kiosztás"
+
+#: src/forms/input.ui:22
+msgid "English (US)"
+msgstr "Angol (USA)"
+
+#: src/forms/input.ui:23
+msgid "English (UK)"
+msgstr "Angol (Egyesült Királyság)"
+
+#: src/forms/input.ui:24
+msgid "German"
+msgstr "Német"
+
+#: src/forms/input.ui:25
+msgid "French"
+msgstr "Francia"
+
+#: src/forms/input.ui:26
+msgid "Hungarian"
+msgstr "Magyar"
+
+#: src/forms/input.ui:34
+msgid "Mouse"
+msgstr "Egér"
+
+#: src/forms/input.ui:37
+msgid "Speed"
+msgstr "Sebesség"
+
+#: src/forms/input.ui:48
+msgid "Primary button"
+msgstr "Elsődleges gomb"
+
+#: src/forms/input.ui:52
+msgid "Left"
+msgstr "Bal"
+
+#: src/forms/input.ui:53
+msgid "Right"
+msgstr "Jobb"

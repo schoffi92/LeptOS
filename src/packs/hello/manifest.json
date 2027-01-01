@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "name": "hello",
+  "version": "1.0",
+  "title": "Hello",
+  "title[hu]": "Helló",
+  "title[de]": "Hallo",
+  "title[fr]": "Bonjour",
+  "description": "A minimal example pack.",
+  "description[hu]": "Egy minimális példacsomag.",
+  "description[de]": "Ein minimales Beispielpaket.",
+  "description[fr]": "Un paquet d'exemple minimal.",
+  "company": "LeptOS project",
+  "type": "native-app",
+  "entry": {
+    "exec": "bin/hello"
+  },
+  "files": [
+    { "path": "bin/hello", "mode": "0755", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

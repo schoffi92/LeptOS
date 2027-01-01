@@ -1,0 +1,8 @@
+# /etc/timesync - setting the clock from the internet (timesync; Settings >
+# Date and Time). Only root may change it; the service reads it every minute.
+enabled=yes
+# Time servers, tried in order until one answers.
+server=pool.ntp.org
+server=time.cloudflare.com
+# Seconds between settings (at least 60).
+interval=3600

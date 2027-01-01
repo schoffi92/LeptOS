@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Mail
+Name[hu]=Levelező
+Name[de]=E-Mail
+Name[fr]=Courrier
+Exec=applaunch mail
+Icon=mail

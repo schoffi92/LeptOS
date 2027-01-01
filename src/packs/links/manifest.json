@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "name": "links",
+  "version": "2.30",
+  "title": "Links",
+  "description": "The Links web browser, in text mode: http and https, tables and frames, in a terminal window.",
+  "description[hu]": "A Links webböngésző szöveges módban: http és https, táblázatok és keretek, terminálablakban.",
+  "description[de]": "Der Webbrowser Links im Textmodus: http und https, Tabellen und Frames, in einem Terminalfenster.",
+  "description[fr]": "Le navigateur web Links en mode texte : http et https, tableaux et cadres, dans une fenêtre de terminal.",
+  "company": "Mikulas Patocka and others (ported to LeptOS)",
+  "type": "native-app",
+  "terminal": true,
+  "entry": {
+    "exec": "bin/links",
+    "args": [],
+    "default_args": ["${pack}/share/links/start.html"]
+  },
+  "file_types": [".html", ".htm"],
+  "files": [
+    { "path": "bin/links", "mode": "0755", "uid": 0, "gid": 0 },
+    { "path": "share/links/start.html", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/links/COPYING", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/applications/Links.desktop", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

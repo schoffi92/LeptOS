@@ -1,0 +1,19 @@
+# /etc/session - the default desktop session: what the login greeter starts
+# for a user who has no ~/.session of their own. One program per line, run as
+# the user who logged in. The desktop is the session leader: when it exits
+# (logout), the greeter stops the rest and shows the login screen again.
+# (/bin/clipd starts as root, to take its name, and becomes that user.)
+/bin/clipd
+/bin/desktop
+/bin/tray
+/bin/notifyd
+# Reminders of events, and calendars and contacts kept as on their servers.
+/bin/pimd
+# The print queue.
+/bin/printd
+# The clock is a pack: if it is removed, the session goes on without it.
+/apps/clock/bin/clock
+# Is there something newer in the Software Center's sources? It looks only if
+# the user chose so there (never, every day, every Monday), and only says so.
+/apps/software/bin/software-check
+#/bin/terminal

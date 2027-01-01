@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Spreadsheet
+Name[hu]=Táblázatkezelő
+Name[de]=Tabellen
+Name[fr]=Tableur
+Exec=applaunch sheet
+Icon=sheet

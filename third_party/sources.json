@@ -1,0 +1,926 @@
+{
+ "awk": [
+  {
+   "urls": [
+    [
+     "https://deb.debian.org/debian/pool/main/o/original-awk/original-awk_2025-12-25.orig.tar.gz",
+     "5eb8bb449848b2860ecff1fba09a0429853f849277c7e8fa2825ba4a553af920"
+    ],
+    [
+     "https://github.com/onetrueawk/awk/archive/refs/tags/20251225.tar.gz",
+     null
+    ]
+   ],
+   "take": [
+    [
+     "*/",
+     "awk/"
+    ]
+   ]
+  }
+ ],
+ "bzip2": [
+  {
+   "urls": [
+    [
+     "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+     "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269"
+    ]
+   ],
+   "take": [
+    [
+     "bzip2-1.0.8/",
+     "bzip2/"
+    ]
+   ]
+  }
+ ],
+ "cacert": [
+  {
+   "urls": [
+    [
+     "https://curl.se/ca/cacert-2026-12-03.pem",
+     "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12"
+    ],
+    [
+     "https://curl.se/ca/cacert.pem",
+     "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12"
+    ]
+   ],
+   "take": [
+    [
+     "cacert-2026-12-03.pem",
+     "cacert/cacert.pem"
+    ]
+   ]
+  }
+ ],
+ "cJSON": [
+  {
+   "urls": [
+    [
+     "https://github.com/DaveGamble/cJSON/archive/refs/tags/v1.7.19.tar.gz",
+     null
+    ]
+   ],
+   "take": [
+    [
+     "*/",
+     "cJSON/"
+    ]
+   ]
+  }
+ ],
+ "curl": [
+  {
+   "urls": [
+    [
+     "https://curl.se/download/curl-8.24.0.tar.xz",
+     "fc2186817a3966cc99567da5d7284bcd5ed0538d654a634f666ebeeeebe4b174"
+    ]
+   ],
+   "take": [
+    [
+     "curl-8.24.0/",
+     "curl/"
+    ]
+   ]
+  }
+ ],
+ "dav1d": [
+  {
+   "urls": [
+    [
+     "https://downloads.videolan.org/pub/videolan/dav1d/1.5.5/dav1d-1.5.5.tar.xz",
+     "ca96b1d0ba3f01f55de7231d775892b64994ba061aaeeaaa4f662a390b3abf9e"
+    ]
+   ],
+   "take": [
+    [
+     "dav1d-1.5.5/",
+     "dav1d/"
+    ]
+   ]
+  }
+ ],
+ "dejavu": [
+  {
+   "urls": [
+    [
+     "http://archive.ubuntu.com/ubuntu/pool/main/f/fonts-dejavu/fonts-dejavu-core_2.37-1_all.deb",
+     "f2b3f7f51e23e0493e8e642c82003fe75cf42bc95fda545cc96b725a69adb515"
+    ]
+   ],
+   "take": [
+    [
+     "usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+     "dejavu/DejaVuSans.ttf"
+    ],
+    [
+     "usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",
+     "dejavu/DejaVuSansMono.ttf"
+    ],
+    [
+     "usr/share/doc/fonts-dejavu-core/copyright",
+     "dejavu/LICENSE"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://github.com/dejavu-fonts/dejavu-fonts/releases/download/version_2_37/dejavu-fonts-ttf-2.37.tar.bz2",
+     "fa9ca4d13871dd122f61258a80d01751d603b4d3ee14095d65453b4e846e17d7"
+    ]
+   ],
+   "take": [
+    [
+     "dejavu-fonts-ttf-2.37/ttf/",
+     "dejavu/"
+    ]
+   ]
+  }
+ ],
+ "doom": [
+  {
+   "urls": [
+    [
+     "https://github.com/ozkl/doomgeneric/archive/e257a09527062bfb986b6e5e0780839b6cbd5b71.tar.gz",
+     null
+    ]
+   ],
+   "take": [
+    [
+     "*/doomgeneric/",
+     "doom/"
+    ],
+    [
+     "*/",
+     "doom/"
+    ]
+   ]
+  }
+ ],
+ "dr_libs": [
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/mackron/dr_libs/aec2dd20667f/dr_mp3.h",
+     "f5c8020eeebb79877184432efdd2651f24869f5bb8f379d45450fd0aed1ee915"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "dr_libs/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/mackron/dr_libs/806ee9ada8ca/dr_flac.h",
+     "b8078eeb5d523502eb7964508cd7ec8450bc79d383bec90aa17fd9e2fefd9c24"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "dr_libs/"
+    ]
+   ]
+  }
+ ],
+ "expat": [
+  {
+   "urls": [
+    [
+     "https://github.com/libexpat/libexpat/releases/download/R_2_11_0/expat-2.11.0.tar.xz",
+     "61e7614b602201c28a189dafee78f5bceaee192bbde46a930752ff09cf5542fa"
+    ]
+   ],
+   "take": [
+    [
+     "expat-2.11.0/",
+     "expat/"
+    ]
+   ]
+  }
+ ],
+ "fatfs": [
+  {
+   "urls": [
+    [
+     "http://elm-chan.org/fsw/ff/arc/ff16.zip",
+     "99f7dc1f7e095356e4a9e3dbe29959090d8b948afe2bbc5441e52fdf4b85449e"
+    ]
+   ],
+   "take": [
+    [
+     "source/",
+     "fatfs/"
+    ],
+    [
+     "",
+     "fatfs/"
+    ]
+   ]
+  }
+ ],
+ "ffmpeg": [
+  {
+   "urls": [
+    [
+     "https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz",
+     "1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433"
+    ]
+   ],
+   "take": [
+    [
+     "ffmpeg-9.1/",
+     "ffmpeg/"
+    ]
+   ]
+  }
+ ],
+ "fonts": [
+  {
+   "urls": [
+    [
+     "https://github.com/liberationfonts/liberation-fonts/files/7261482/liberation-fonts-ttf-2.1.5.tar.gz",
+     "7191c669bf38899f73a2094ed00f7b800553364f90e2637010a69c0e268f25d0"
+    ]
+   ],
+   "take": [
+    [
+     "liberation-fonts-ttf-2.1.5/",
+     "fonts/liberation/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/google/fonts/605c9f29dd5770762bd7ee8ea8ac4ae7664b2b7b/ofl/carlito/Carlito-Regular.ttf",
+     "f6418f708baede9789daef5d458c0f53d2a888af9820e8062934e504fedc6595"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "fonts/carlito/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/google/fonts/605c9f29dd5770762bd7ee8ea8ac4ae7664b2b7b/ofl/carlito/Carlito-Bold.ttf",
+     "bb5d20f79b82599ec72983597437373a80f2d2085fa91fc144fd74e876a594db"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "fonts/carlito/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/google/fonts/605c9f29dd5770762bd7ee8ea8ac4ae7664b2b7b/ofl/carlito/Carlito-Italic.ttf",
+     "0b019225e58d702bfedcbd35c21696769f8ee115cb6343f84c2f240312450d1c"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "fonts/carlito/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/google/fonts/605c9f29dd5770762bd7ee8ea8ac4ae7664b2b7b/ofl/carlito/Carlito-BoldItalic.ttf",
+     "b32928186c119599e03ca6a1ffc680fdcb7fac95772f4b95d989cf6cd3861517"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "fonts/carlito/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/google/fonts/605c9f29dd5770762bd7ee8ea8ac4ae7664b2b7b/ofl/carlito/OFL.txt",
+     "58402f82a7c332a700294988fe7554fbb0a63a8d27ccc1ee3bbc640311990a00"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "fonts/carlito/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/huertatipografica/Caladea/336a529cfad3d103d6527752686f8331d13e820a/fonts/ttf/Caladea-Regular.ttf",
+     "f1e899278b7b4491aba5b6a8253c4b04c050cc59b21865be5c37559a775153cd"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "fonts/caladea/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/huertatipografica/Caladea/336a529cfad3d103d6527752686f8331d13e820a/fonts/ttf/Caladea-Bold.ttf",
+     "ae3cb2dcbc925809dd29d2a44e9802211cab66be541bacbfc9c08c74b27c3742"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "fonts/caladea/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/huertatipografica/Caladea/336a529cfad3d103d6527752686f8331d13e820a/fonts/ttf/Caladea-Italic.ttf",
+     "4359a8e24f748b6447b1ff6d7a174febe70961d29f8bb8634b56dacd740a3deb"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "fonts/caladea/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/huertatipografica/Caladea/336a529cfad3d103d6527752686f8331d13e820a/fonts/ttf/Caladea-BoldItalic.ttf",
+     "ccabaa7b7e2fdf253d2b1a5fa699dd8a3df8d835a9eb285ad82631a677eb76c0"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "fonts/caladea/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/huertatipografica/Caladea/336a529cfad3d103d6527752686f8331d13e820a/OFL.txt",
+     "ccdab61d371d8c8683a128a92cd7d498dbdb1d37689f7cb21f1bf6b16658d213"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "fonts/caladea/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/google/fonts/f583a0d67fdc38fb9d4ee3fa937a9efe6d2f3012/ofl/racingsansone/RacingSansOne-Regular.ttf",
+     "8b5cada83e3e4692f624f1b583a069b34e457e07a4210ceddbb1133b3383673e"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "fonts/racingsansone/"
+    ]
+   ]
+  }
+ ],
+ "freetype": [
+  {
+   "urls": [
+    [
+     "https://download.savannah.gnu.org/releases/freetype/freetype-2.15.0.tar.xz",
+     "93cd47eb719c325107f2d3cf087d06299e944c3b48a40b55537302304dea1dd5"
+    ]
+   ],
+   "take": [
+    [
+     "freetype-2.15.0/",
+     "freetype/"
+    ]
+   ]
+  }
+ ],
+ "glheaders": [
+  {
+   "urls": [
+    [
+     "https://gitlab.freedesktop.org/mesa/mesa/-/raw/mesa-26.3.2/include/GL/gl.h",
+     "f09313b53505928802f07d1b7fa9d40e7abe7728db389ec8fab348778073e4f1"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "glheaders/GL/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://gitlab.freedesktop.org/mesa/mesa/-/raw/mesa-26.3.2/include/GL/glext.h",
+     "86c4c01c82d2090c38551755851c0efda3acf18f2cce812e7a6ca93347110743"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "glheaders/GL/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://gitlab.freedesktop.org/mesa/mesa/-/raw/mesa-26.3.2/include/KHR/khrplatform.h",
+     "7b1e01aaa7ad8f6fc34b5c7bdf79ebf5189bb09e2c4d2e79fc5d350623d11e83"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "glheaders/KHR/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://gitlab.freedesktop.org/mesa/glu/-/raw/glu-9.0.3/include/GL/glu.h",
+     "3a9992ccc9d672cfdd07ea862431d943a992d04836570c638a733bf15ec62c54"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "glheaders/GL/"
+    ]
+   ]
+  }
+ ],
+ "hyph-utf8": [
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/hyphenation/tex-hyphen/5684c0f51c0b81133db2efbe60a408b4155a3ff5/hyph-utf8/tex/generic/hyph-utf8/patterns/txt/hyph-en-us.pat.txt",
+     "0f57318b878b132547ae92db39a6e1d1cf2a05d9008874955d6ecb910007a463"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "hyph-utf8/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/hyphenation/tex-hyphen/5684c0f51c0b81133db2efbe60a408b4155a3ff5/hyph-utf8/tex/generic/hyph-utf8/patterns/txt/hyph-en-us.hyp.txt",
+     "5e785c27e151f878c312991d937b5582615b77737ab30bac413d5967d6aa21da"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "hyph-utf8/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/hyphenation/tex-hyphen/5684c0f51c0b81133db2efbe60a408b4155a3ff5/hyph-utf8/tex/generic/hyph-utf8/patterns/txt/hyph-hu.pat.txt",
+     "7e0f87d5409c19a1aa772caa51bdfbdb8d1ac8850289783a53aae10ff31dbab1"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "hyph-utf8/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/hyphenation/tex-hyphen/5684c0f51c0b81133db2efbe60a408b4155a3ff5/hyph-utf8/tex/generic/hyph-utf8/patterns/txt/hyph-de-1996.pat.txt",
+     "0570839683e4843a6210b188e2a586fe06f2b6b73952ec8106a634209d735adb"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "hyph-utf8/"
+    ]
+   ]
+  }
+ ],
+ "libffi": [
+  {
+   "urls": [
+    [
+     "https://github.com/libffi/libffi/releases/download/v3.8.3/libffi-3.8.3.tar.gz",
+     "ec4eced49619165c5a18a66b00a0a501250e74eb1b0e7b6547c8beabf95a98e2"
+    ]
+   ],
+   "take": [
+    [
+     "libffi-3.8.3/",
+     "libffi/"
+    ]
+   ]
+  }
+ ],
+ "libgit2": [
+  {
+   "urls": [
+    [
+     "https://github.com/libgit2/libgit2/archive/refs/tags/v1.9.7.tar.gz",
+     null
+    ]
+   ],
+   "take": [
+    [
+     "*/",
+     "libgit2/"
+    ]
+   ]
+  }
+ ],
+ "libjpeg": [
+  {
+   "urls": [
+    [
+     "https://www.ijg.org/files/jpegsrc.v9f.tar.gz",
+     "04705c110cb2469caa79fb71fba3d7bf834914706e9641a4589485c1f832565b"
+    ]
+   ],
+   "take": [
+    [
+     "*/",
+     "libjpeg/"
+    ]
+   ]
+  }
+ ],
+ "libogg": [
+  {
+   "urls": [
+    [
+     "https://downloads.xiph.org/releases/ogg/libogg-1.3.6.tar.xz",
+     "5c8253428e181840cd20d41f3ca16557a9cc04bad4a3d04cce84808677fa1061"
+    ]
+   ],
+   "take": [
+    [
+     "libogg-1.3.6/",
+     "libogg/"
+    ]
+   ]
+  }
+ ],
+ "libpng": [
+  {
+   "urls": [
+    [
+     "https://download.sourceforge.net/libpng/libpng-1.6.59.tar.xz",
+     "d80dd2a38a37f803cb9b6ac7b14bd6e74ddc3b654780a8380bdf93523fdb4389"
+    ]
+   ],
+   "take": [
+    [
+     "libpng-1.6.59/",
+     "libpng/"
+    ]
+   ]
+  }
+ ],
+ "libvorbis": [
+  {
+   "urls": [
+    [
+     "https://downloads.xiph.org/releases/vorbis/libvorbis-1.3.7.tar.xz",
+     "b33cc4934322bcbf6efcbacf49e3ca01aadbea4114ec9589d1b1e9d20f72954b"
+    ]
+   ],
+   "take": [
+    [
+     "libvorbis-1.3.7/",
+     "libvorbis/"
+    ]
+   ]
+  }
+ ],
+ "libwebp": [
+  {
+   "urls": [
+    [
+     "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0.tar.gz",
+     "e4ab7009bf0629fd11982d4c2aa83964cf244cffba7347ecd39019a9e38c4564"
+    ]
+   ],
+   "take": [
+    [
+     "libwebp-1.6.0/",
+     "libwebp/"
+    ]
+   ]
+  }
+ ],
+ "links": [
+  {
+   "urls": [
+    [
+     "http://links.twibright.com/download/links-2.30.tar.bz2",
+     "c4631c6b5a11527cdc3cb7872fc23b7f2b25c2b021d596be410dadb40315f166"
+    ]
+   ],
+   "take": [
+    [
+     "links-2.30/",
+     "links/"
+    ]
+   ]
+  }
+ ],
+ "lua": [
+  {
+   "urls": [
+    [
+     "https://www.lua.org/ftp/lua-5.5.1.tar.gz",
+     "1c4b4068d67061f2a2231ad2b5422e77acea1487ea9890f6320af614f4373dce"
+    ]
+   ],
+   "take": [
+    [
+     "lua-5.5.1/src/",
+     "lua/"
+    ]
+   ]
+  }
+ ],
+ "mbedtls": [
+  {
+   "urls": [
+    [
+     "https://github.com/Mbed-TLS/mbedtls/releases/download/mbedtls-4.1.2/mbedtls-4.1.2.tar.bz2",
+     "392215e5e4846df04e2f4c4516079303bd73edde837d8f3e68fb4d4d7ddf0126"
+    ]
+   ],
+   "take": [
+    [
+     "mbedtls-4.1.2/",
+     "mbedtls/"
+    ]
+   ]
+  }
+ ],
+ "miniz": [
+  {
+   "urls": [
+    [
+     "https://github.com/richgel999/miniz/releases/download/3.0.2/miniz-3.0.2.zip",
+     "ada38db0b703a56d3dd6d57bf84a9c5d664921d870d8fea4db153979fb5332c5"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "miniz/"
+    ]
+   ]
+  }
+ ],
+ "monocypher": [
+  {
+   "urls": [
+    [
+     "https://monocypher.org/download/monocypher-4.0.3.tar.gz",
+     "8cc9bc341a66249016db9bd70e9142d8d0aef9945973744b1ac05dbc55d8ee66"
+    ]
+   ],
+   "take": [
+    [
+     "monocypher-4.0.3/",
+     "monocypher/"
+    ]
+   ]
+  }
+ ],
+ "nasm": [
+  {
+   "urls": [
+    [
+     "https://www.nasm.us/pub/nasm/releasebuilds/3.02/nasm-3.02.tar.xz",
+     "87336eba53b4acfe917424ab5d500d2b0054d9f5148d35c2273ccf2cfb712f0d"
+    ]
+   ],
+   "take": [
+    [
+     "nasm-3.02/",
+     "nasm/"
+    ]
+   ]
+  }
+ ],
+ "netsurf": [
+  {
+   "urls": [
+    [
+     "https://download.netsurf-browser.org/netsurf/releases/source-full/netsurf-all-3.11.tar.gz",
+     "4dea880ff3c2f698bfd62c982b259340f9abcd7f67e6c8eb2b32c61f71644b7b"
+    ]
+   ],
+   "take": [
+    [
+     "netsurf-all-3.11/",
+     "netsurf/"
+    ]
+   ]
+  }
+ ],
+ "newlib": [
+  {
+   "urls": [
+    [
+     "https://sourceware.org/pub/newlib/newlib-4.6.0.20260123.tar.gz",
+     "6ff27e3bf022666f43f7802255be680eeff722ac181b1725d21e2e8318604ee3"
+    ]
+   ],
+   "take": [
+    [
+     "newlib-4.6.0.20260123/",
+     "newlib/"
+    ]
+   ]
+  }
+ ],
+ "SDL2": [
+  {
+   "urls": [
+    [
+     "https://github.com/libsdl-org/SDL/releases/download/release-2.32.10/SDL2-2.32.10.tar.gz",
+     "5f5993c530f084535c65a6879e9b26ad441169b3e25d789d83287040a9ca5165"
+    ]
+   ],
+   "take": [
+    [
+     "SDL2-2.32.10/",
+     "SDL2/"
+    ]
+   ]
+  }
+ ],
+ "stb": [
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/nothings/stb/1da9ade1e66195252114f5da497f244704a6c58d/stb_image.h",
+     "dfc2aadda6295f67f677587773f25e5bf8c8ad427ed0db7c518525c91e72e020"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "stb/"
+    ]
+   ]
+  },
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/nothings/stb/9f755b604db3492df2cbeb39bf84b81e3e3932e3/stb_truetype.h",
+     "428cfe93520f2aed5e413a220b0db5bba5b17e2ebe5a64e4a8efa9eeeb67ec5f"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "stb/"
+    ]
+   ]
+  }
+ ],
+ "timgm6mb": [
+  {
+   "urls": [
+    [
+     "https://deb.debian.org/debian/pool/main/t/timgm6mb-soundfont/timgm6mb-soundfont_1.3.orig.tar.gz",
+     "af8f3a00e416dfb262bcaa904a1c84df04a51b72bbc1313aed012bc754bdf99b"
+    ]
+   ],
+   "take": [
+    [
+     "*/",
+     "timgm6mb/"
+    ]
+   ]
+  }
+ ],
+ "tinycc": [
+  {
+   "urls": [
+    [
+     "https://github.com/TinyCC/tinycc/archive/1ee24ceb4be6d75f8056ab3b23564a2250b824ca.tar.gz",
+     null
+    ],
+    [
+     "https://repo.or.cz/tinycc.git/snapshot/1ee24ceb4be6d75f8056ab3b23564a2250b824ca.tar.gz",
+     null
+    ]
+   ],
+   "take": [
+    [
+     "*/",
+     "tinycc/"
+    ]
+   ]
+  }
+ ],
+ "tsf": [
+  {
+   "urls": [
+    [
+     "https://raw.githubusercontent.com/schellingb/TinySoundFont/790a219810cb/tsf.h",
+     "70d55963c98f60ebb81518eaa1f25d46888d5180eb5f5289fd6b74ffc177d197"
+    ]
+   ],
+   "take": [
+    [
+     "",
+     "tsf/"
+    ]
+   ]
+  }
+ ],
+ "xz-embedded": [
+  {
+   "urls": [
+    [
+     "https://github.com/tukaani-project/xz-embedded/archive/52f2742ffcc8e19ad8fed94c03b8b16337b28bd0.tar.gz",
+     null
+    ]
+   ],
+   "take": [
+    [
+     "*/",
+     "xz-embedded/"
+    ]
+   ]
+  }
+ ],
+ "zlib": [
+  {
+   "urls": [
+    [
+     "https://zlib.net/zlib-1.4.tar.gz",
+     "02dd159783677a749c04adbdd02b55b8a2bcc7e054f51b76b549199a916ad584"
+    ],
+    [
+     "https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.gz",
+     "02dd159783677a749c04adbdd02b55b8a2bcc7e054f51b76b549199a916ad584"
+    ],
+    [
+     "https://zlib.net/fossils/zlib-1.4.tar.gz",
+     "02dd159783677a749c04adbdd02b55b8a2bcc7e054f51b76b549199a916ad584"
+    ]
+   ],
+   "take": [
+    [
+     "zlib-1.4/",
+     "zlib/"
+    ]
+   ]
+  }
+ ]
+}

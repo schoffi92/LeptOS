@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Monitor
+Name[hu]=Rendszerfigyelő
+Name[de]=Systemmonitor
+Name[fr]=Moniteur
+Exec=applaunch monitor
+Icon=monitor

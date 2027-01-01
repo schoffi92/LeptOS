@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The Appearance settings (/bin/appearance, the desktop's "Appearance"
+     icon), installed as /usr/share/forms/appearance.ui and shown by
+     /bin/formdlg. Open it in Qt Designer to change it; the field names are
+     the keys /bin/appearance reads, so keep them. -->
+<ui version="4.0">
+ <class>Appearance</class>
+ <widget class="QDialog" name="Appearance">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>420</width><height>480</height></rect></property>
+  <property name="windowTitle"><string>Appearance</string></property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QGroupBox" name="desktopGroup">
+     <property name="title"><string>Desktop</string></property>
+     <layout class="QFormLayout" name="desktopLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="themeLabel"><property name="text"><string>Theme</string></property></widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QComboBox" name="theme">
+        <property name="leptos" stdset="0"><string>themes</string></property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="desktopLabel"><property name="text"><string>Background</string></property></widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QLineEdit" name="desktop">
+        <property name="text"><string>2b5b84</string></property>
+        <property name="leptos" stdset="0"><string>color</string></property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="titleGroup">
+     <property name="title"><string>Title bars</string></property>
+     <layout class="QFormLayout" name="titleLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="titlebarLabel"><property name="text"><string>Bar</string></property></widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QLineEdit" name="titlebar">
+        <property name="text"><string>3a74c0</string></property>
+        <property name="leptos" stdset="0"><string>color</string></property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="titletextLabel"><property name="text"><string>Text</string></property></widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QLineEdit" name="titletext">
+        <property name="text"><string>ffffff</string></property>
+        <property name="leptos" stdset="0"><string>color</string></property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="langGroup">
+     <property name="title"><string>Language (from the next login)</string></property>
+     <layout class="QFormLayout" name="langLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="langLabel"><property name="text"><string>Language</string></property></widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QComboBox" name="lang">
+        <property name="leptos" stdset="0"><string>languages</string></property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="fontGroup">
+     <property name="title"><string>Font (empty: the built-in font)</string></property>
+     <layout class="QVBoxLayout" name="fontLayout">
+      <item>
+       <widget class="QFontComboBox" name="font"/>
+      </item>
+      <item>
+       <widget class="QFrame" name="fontPreview">
+        <property name="minimumSize"><size><width>300</width><height>70</height></size></property>
+        <property name="leptos" stdset="0"><string>preview</string></property>
+        <property name="font" stdset="0"><string>font</string></property>
+        <property name="sample" stdset="0"><string>The quick brown fox
+jumps over the lazy dog 0123</string></property>
+        <property name="size" stdset="0"><number>16</number></property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="standardButtons"><set>QDialogButtonBox::Cancel|QDialogButtonBox::Save</set></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+</ui>

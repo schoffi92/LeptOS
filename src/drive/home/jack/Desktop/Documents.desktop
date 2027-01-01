@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Documents
+Name[hu]=Dokumentumok
+Name[de]=Dokumente
+Name[fr]=Documents
+Exec=applaunch docview
+Icon=docview

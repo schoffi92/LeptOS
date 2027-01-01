@@ -1,0 +1,2 @@
+# The sources of the clock pack's domain, "clock" (mk/locale.mk).
+src/user/programs/clock/clock.c

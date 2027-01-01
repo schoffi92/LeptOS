@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "name": "ticker",
+  "version": "1.0",
+  "title": "Ticker",
+  "description": "The example daemon: a line in its log every few seconds, and one for each start, pause, resume and stop.",
+  "company": "LeptOS project",
+  "type": "native-daemon",
+  "entry": { "exec": "bin/ticker", "args": ["--every", "5"] },
+  "service": { "user": "guest", "enable": true, "restart": "on-failure" },
+  "files": [
+    { "path": "bin/ticker", "mode": "0755", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

@@ -1,0 +1,864 @@
+# LeptOS: Hungarian translation of the "mail" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-30 18:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/mail/accounts.c:259
+msgid ""
+"Google wants an app password here, not your usual one: myaccount.google.com, "
+"Security, 2-Step Verification, App passwords."
+msgstr ""
+"A Google itt alkalmazásjelszót kér, nem a szokásosat: myaccount.google.com, "
+"Biztonság, Kétlépcsős azonosítás, Alkalmazásjelszavak."
+
+#: src/user/apps/mail/accounts.c:261
+msgid ""
+"Fastmail wants an app password here: Settings, Privacy & Security, Manage "
+"app passwords."
+msgstr ""
+"A Fastmail itt alkalmazásjelszót kér: Settings, Privacy & Security, Manage "
+"app passwords."
+
+#: src/user/apps/mail/accounts.c:263
+msgid ""
+"Apple wants an app-specific password here: account.apple.com, Sign-In and "
+"Security."
+msgstr ""
+"Az Apple itt alkalmazásspecifikus jelszót kér: account.apple.com, "
+"Bejelentkezés és biztonság."
+
+#: src/user/apps/mail/accounts.c:265
+msgid ""
+"Yahoo wants an app password here: Account Info, Security, Generate app "
+"password."
+msgstr ""
+"A Yahoo itt alkalmazásjelszót kér: Account Info, Security, Generate app "
+"password."
+
+#: src/user/apps/mail/accounts.c:267
+msgid "IMAP has to be allowed first, in the settings on GMX's pages."
+msgstr "Az IMAP-ot előbb engedélyezni kell a GMX oldalán, a beállításokban."
+
+#: src/user/apps/mail/accounts.c:268
+msgid "The servers' names are in your provider's help, or ask who runs them."
+msgstr ""
+"A kiszolgálók neve a szolgáltató súgójában található, vagy kérdezze meg az "
+"üzemeltetőt."
+
+#: src/user/apps/mail/accounts.c:326
+msgid ""
+"Microsoft's servers no longer take passwords, only a sign-in in a browser, "
+"which Mail does not have. This account cannot be used here."
+msgstr ""
+"A Microsoft kiszolgálói már nem fogadnak el jelszót, csak böngészős "
+"bejelentkezést, ami a Levelezőben nincs. Ez a fiók itt nem használható."
+
+#: src/user/apps/mail/accounts.c:388
+msgid "The servers' names and ports are missing (the Servers tab)."
+msgstr "Hiányzik a kiszolgálók neve vagy portja (Kiszolgálók lap)."
+
+#: src/user/apps/mail/accounts.c:392
+msgid ""
+"Without encryption, only a server on this computer can be used: the password "
+"would be readable on the way."
+msgstr ""
+"Titkosítás nélkül csak ezen a számítógépen futó kiszolgáló használható: a "
+"jelszó útközben olvasható lenne."
+
+#: src/user/apps/mail/accounts.c:401
+msgid "That is not a mail address."
+msgstr "Ez nem e-mail-cím."
+
+#: src/user/apps/mail/accounts.c:405
+msgid "The password is missing."
+msgstr "Hiányzik a jelszó."
+
+#: src/user/apps/mail/accounts.c:434
+msgid "Connecting..."
+msgstr "Kapcsolódás..."
+
+#: src/user/apps/mail/accounts.c:444
+#, c-format
+msgid ""
+"The server did not let us in:\n"
+"%s\n"
+"\n"
+"Keep the account as it is anyway?"
+msgstr ""
+"A kiszolgáló nem engedett be:\n"
+"%s\n"
+"\n"
+"Így is megmaradjon a fiók?"
+
+#: src/user/apps/mail/accounts.c:470
+msgid "Account"
+msgstr "Fiók"
+
+#: src/user/apps/mail/accounts.c:470
+msgid "New Account"
+msgstr "Új fiók"
+
+#: src/user/apps/mail/accounts.c:478
+msgid "&You"
+msgstr "Ö&n"
+
+#: src/user/apps/mail/accounts.c:479
+msgid "Your &name:"
+msgstr "&Név:"
+
+#: src/user/apps/mail/accounts.c:480
+msgid "&Address:"
+msgstr "&Cím:"
+
+#: src/user/apps/mail/accounts.c:481
+msgid "&Password:"
+msgstr "&Jelszó:"
+
+#: src/user/apps/mail/accounts.c:483
+msgid "P&rovider:"
+msgstr "S&zolgáltató:"
+
+#: src/user/apps/mail/accounts.c:484
+msgid "Another one"
+msgstr "Másik"
+
+#: src/user/apps/mail/accounts.c:487
+msgid "&Signature, under what you write:"
+msgstr "&Aláírás a levelek végére:"
+
+#: src/user/apps/mail/accounts.c:491
+msgid "Ser&vers"
+msgstr "&Kiszolgálók"
+
+#: src/user/apps/mail/accounts.c:493
+msgid "Receiving (IMAP)"
+msgstr "Fogadás (IMAP)"
+
+#: src/user/apps/mail/accounts.c:493
+msgid "Sending (SMTP)"
+msgstr "Küldés (SMTP)"
+
+#: src/user/apps/mail/accounts.c:495
+msgid "Server:"
+msgstr "Kiszolgáló:"
+
+#: src/user/apps/mail/accounts.c:496
+msgid "Port:"
+msgstr "Port:"
+
+#: src/user/apps/mail/accounts.c:498
+msgid "Protected by:"
+msgstr "Védelem:"
+
+#: src/user/apps/mail/accounts.c:501
+msgid "Nothing (only on this computer)"
+msgstr "Semmi (csak ezen a gépen)"
+
+#: src/user/apps/mail/accounts.c:505
+msgid "&More"
+msgstr "&Egyéb"
+
+#: src/user/apps/mail/accounts.c:507
+msgid "&User name:"
+msgstr "&Felhasználónév:"
+
+#: src/user/apps/mail/accounts.c:508
+msgid "the address"
+msgstr "a cím"
+
+#: src/user/apps/mail/accounts.c:510
+msgid "For sending, &another one:"
+msgstr "Küldéshez &másik:"
+
+#: src/user/apps/mail/accounts.c:511
+msgid "the same"
+msgstr "ugyanaz"
+
+#: src/user/apps/mail/accounts.c:512
+msgid "Its pass&word:"
+msgstr "Ennek &jelszava:"
+
+#: src/user/apps/mail/accounts.c:514
+msgid "Put a &copy of sent messages into the Sent folder"
+msgstr "Az elküldött levelek &másolata kerüljön az Elküldött mappába"
+
+#: src/user/apps/mail/accounts.c:515
+msgid "Some servers (Gmail) do that by themselves."
+msgstr "Egyes kiszolgálók (Gmail) ezt maguktól megteszik."
+
+#: src/user/apps/mail/accounts.c:521
+msgid "OK"
+msgstr "OK"
+
+#: src/user/apps/mail/accounts.c:524
+msgid "Cancel"
+msgstr "Mégse"
+
+#: src/user/apps/mail/accounts.c:557 src/user/apps/mail/accounts.c:613
+#, c-format
+msgid "The accounts could not be saved: %s"
+msgstr "A fiókokat nem sikerült menteni: %s"
+
+#: src/user/apps/mail/accounts.c:600
+#, c-format
+msgid ""
+"Remove the account %s from Mail? The messages stay on the server; their copy "
+"on this computer goes."
+msgstr ""
+"Törlődjön a(z) %s fiók a Levelezőből? A levelek a kiszolgálón megmaradnak, "
+"az itteni másolatuk törlődik."
+
+#: src/user/apps/mail/accounts.c:621
+msgid "Accounts"
+msgstr "Fiókok"
+
+#: src/user/apps/mail/accounts.c:630
+msgid "&Add..."
+msgstr "&Hozzáadás..."
+
+#: src/user/apps/mail/accounts.c:631
+msgid "&Change..."
+msgstr "&Módosítás..."
+
+#: src/user/apps/mail/accounts.c:632
+msgid "&Remove"
+msgstr "&Törlés"
+
+#: src/user/apps/mail/accounts.c:634
+msgid "Close"
+msgstr "Bezárás"
+
+#: src/user/apps/mail/compose.c:192
+msgid "No more files can be attached."
+msgstr "Több fájl nem csatolható."
+
+#: src/user/apps/mail/compose.c:223 src/user/apps/mail/compose.c:233
+msgid "Throw this message away? (Save Draft keeps it.)"
+msgstr "Eldobja ezt a levelet? (A Piszkozat mentése megőrzi.)"
+
+#: src/user/apps/mail/compose.c:255 src/user/apps/mail/compose.c:260
+#, c-format
+msgid "This is not a mail address: %.200s"
+msgstr "Ez nem e-mail-cím: %.200s"
+
+#: src/user/apps/mail/compose.c:300
+msgid "Choose who sends it: the account it was written with is gone."
+msgstr ""
+"Válassza ki a feladót: a fiók, amellyel az üzenet készült, már nincs meg."
+
+#: src/user/apps/mail/compose.c:307
+msgid "To whom? There is no address."
+msgstr "Kinek? Nincs megadva cím."
+
+#: src/user/apps/mail/compose.c:311
+msgid "Send it without a subject?"
+msgstr "Elküldi tárgy nélkül?"
+
+#: src/user/apps/mail/compose.c:315
+msgid "The server has no folder for drafts."
+msgstr "A kiszolgálón nincs mappa a piszkozatoknak."
+
+#: src/user/apps/mail/compose.c:337 src/user/apps/mail/compose.c:362
+msgid "There is not enough memory."
+msgstr "Nincs elég memória."
+
+#: src/user/apps/mail/compose.c:365
+msgid "Saving the draft..."
+msgstr "A piszkozat mentése..."
+
+#: src/user/apps/mail/compose.c:365
+msgid "Sending..."
+msgstr "Küldés..."
+
+#: src/user/apps/mail/compose.c:383
+#, c-format
+msgid "The draft was not saved: %s"
+msgstr "A piszkozat nem lett mentve: %s"
+
+#: src/user/apps/mail/compose.c:383
+#, c-format
+msgid "The message was not sent: %s"
+msgstr "A levél nem lett elküldve: %s"
+
+#: src/user/apps/mail/compose.c:390
+#, c-format
+msgid "The message was sent, but no copy of it was kept: %s"
+msgstr "A levél elment, de másolat nem maradt róla: %s"
+
+#: src/user/apps/mail/compose.c:391
+msgid "The draft was saved"
+msgstr "A piszkozat mentve"
+
+#: src/user/apps/mail/compose.c:391
+msgid "The message was sent"
+msgstr "A levél elküldve"
+
+#: src/user/apps/mail/compose.c:426
+msgid "An account is needed first: File, Accounts."
+msgstr "Előbb fiók kell: Fájl, Fiókok."
+
+#: src/user/apps/mail/compose.c:430
+msgid "Too many messages are being written."
+msgstr "Túl sok levél van írás alatt."
+
+#: src/user/apps/mail/compose.c:439
+msgid "Send"
+msgstr "Küldés"
+
+#: src/user/apps/mail/compose.c:440
+msgid "Save Draft"
+msgstr "Piszkozat mentése"
+
+#: src/user/apps/mail/compose.c:442
+msgid "Attach..."
+msgstr "Csatolás..."
+
+#: src/user/apps/mail/compose.c:445 src/user/apps/mail/compose.c:581
+#: src/user/apps/mail/mail.c:1400
+msgid "From:"
+msgstr "Feladó:"
+
+#: src/user/apps/mail/compose.c:447
+msgid "&To:"
+msgstr "&Címzett:"
+
+#: src/user/apps/mail/compose.c:448
+msgid "&Cc:"
+msgstr "&Másolat:"
+
+#: src/user/apps/mail/compose.c:449
+msgid "&Bcc:"
+msgstr "&Titkos másolat:"
+
+#: src/user/apps/mail/compose.c:450
+msgid "&Subject:"
+msgstr "Tá&rgy:"
+
+#: src/user/apps/mail/compose.c:454
+msgid "Attached:"
+msgstr "Csatolva:"
+
+#: src/user/apps/mail/compose.c:457
+msgid "Remove"
+msgstr "Eltávolítás"
+
+#: src/user/apps/mail/compose.c:536
+msgid "Draft"
+msgstr "Piszkozat"
+
+#: src/user/apps/mail/compose.c:536 src/user/apps/mail/mail.c:1361
+msgid "Forward"
+msgstr "Továbbítás"
+
+#: src/user/apps/mail/compose.c:536 src/user/apps/mail/compose.c:634
+msgid "New Message"
+msgstr "Új levél"
+
+#: src/user/apps/mail/compose.c:536 src/user/apps/mail/mail.c:1359
+msgid "Reply"
+msgstr "Válasz"
+
+#: src/user/apps/mail/compose.c:536 src/user/apps/mail/mail.c:1360
+msgid "Reply to All"
+msgstr "Válasz mindenkinek"
+
+#. TRANSLATORS: above a quoted message: the date, the writer
+#: src/user/apps/mail/compose.c:575
+#, c-format
+msgid "On %s, %s wrote:"
+msgstr "%s, %s írta:"
+
+#: src/user/apps/mail/compose.c:581 src/user/apps/mail/mail.c:1402
+msgid "Date:"
+msgstr "Dátum:"
+
+#: src/user/apps/mail/compose.c:581 src/user/apps/mail/mail.c:1399
+msgid "Subject:"
+msgstr "Tárgy:"
+
+#: src/user/apps/mail/compose.c:581 src/user/apps/mail/mail.c:1401
+msgid "To:"
+msgstr "Címzett:"
+
+#: src/user/apps/mail/compose.c:583
+msgid "---- Forwarded message ----"
+msgstr "---- Továbbított levél ----"
+
+#: src/user/apps/mail/compose.c:620
+#, c-format
+msgid "%d attached file could not be taken over: it is missing here."
+msgid_plural ""
+"%d attached files could not be taken over: they are missing here."
+msgstr[0] "%d csatolt fájlt nem sikerült átvenni: itt hiányzik."
+msgstr[1] "%d csatolt fájlt nem sikerült átvenni: itt hiányoznak."
+
+#: src/user/apps/mail/compose.c:621
+msgid ""
+"This draft has formatting, which Mail does not write: only its text is here."
+msgstr ""
+"Ez a piszkozat formázott, ilyet a Levelező nem ír: itt csak a szövege van."
+
+#: src/user/apps/mail/mail.c:30
+msgid "Mail"
+msgstr "Levelező"
+
+#: src/user/apps/mail/mail.c:150
+msgid "attachment"
+msgstr "melléklet"
+
+#: src/user/apps/mail/mail.c:195
+#, c-format
+msgid "%s cannot be started."
+msgstr "A(z) %s nem indítható."
+
+#: src/user/apps/mail/mail.c:217
+msgid "All Mail"
+msgstr "Minden levél"
+
+#: src/user/apps/mail/mail.c:217 src/user/apps/mail/mail.c:1363
+msgid "Archive"
+msgstr "Archívum"
+
+#: src/user/apps/mail/mail.c:217
+msgid "Drafts"
+msgstr "Piszkozatok"
+
+#: src/user/apps/mail/mail.c:217
+msgid "Inbox"
+msgstr "Beérkezett"
+
+#: src/user/apps/mail/mail.c:217 src/user/apps/mail/mail.c:1364
+msgid "Junk"
+msgstr "Levélszemét"
+
+#: src/user/apps/mail/mail.c:217
+msgid "Sent"
+msgstr "Elküldött"
+
+#: src/user/apps/mail/mail.c:217
+msgid "Trash"
+msgstr "Kuka"
+
+#: src/user/apps/mail/mail.c:337 src/user/apps/mail/mail.c:637
+msgid "(no subject)"
+msgstr "(nincs tárgy)"
+
+#: src/user/apps/mail/mail.c:340
+#, c-format
+msgid "%u KB"
+msgstr "%u KB"
+
+#: src/user/apps/mail/mail.c:340
+#, c-format
+msgid "%u MB"
+msgstr "%u MB"
+
+#: src/user/apps/mail/mail.c:544
+#, c-format
+msgid "%d message found"
+msgid_plural "%d messages found"
+msgstr[0] "%d találat"
+msgstr[1] "%d találat"
+
+#: src/user/apps/mail/mail.c:545
+#, c-format
+msgid "%d message, %d unread"
+msgid_plural "%d messages, %d unread"
+msgstr[0] "%d levél, %d olvasatlan"
+msgstr[1] "%d levél, %d olvasatlan"
+
+#: src/user/apps/mail/mail.c:546
+#, c-format
+msgid "%s. Not connected: %s"
+msgstr "%s. Nincs kapcsolat: %s"
+
+#: src/user/apps/mail/mail.c:632
+#, c-format
+msgid "%d attachment:"
+msgid_plural "%d attachments:"
+msgstr[0] "%d melléklet:"
+msgstr[1] "%d melléklet:"
+
+#: src/user/apps/mail/mail.c:687
+msgid "The message could not be read."
+msgstr "A levelet nem sikerült beolvasni."
+
+#: src/user/apps/mail/mail.c:726
+msgid "This message is not on this computer, and there is no connection."
+msgstr "Ez a levél nincs meg ezen a számítógépen, és nincs kapcsolat."
+
+#: src/user/apps/mail/mail.c:730
+msgid "Getting the message..."
+msgstr "A levél letöltése..."
+
+#. TRANSLATORS: the window's title: the folder, the account
+#: src/user/apps/mail/mail.c:782
+#, c-format
+msgid "%s - %s - Mail"
+msgstr "%s - %s - Levelező"
+
+#: src/user/apps/mail/mail.c:895
+#, c-format
+msgid "%d message moved to %s"
+msgid_plural "%d messages moved to %s"
+msgstr[0] "%d levél áthelyezve ide: %s"
+msgstr[1] "%d levél áthelyezve ide: %s"
+
+#: src/user/apps/mail/mail.c:909
+msgid "Delete this message for good?"
+msgid_plural "Delete these messages for good?"
+msgstr[0] "Végleg törli ezt a levelet?"
+msgstr[1] "Végleg törli ezeket a leveleket?"
+
+#: src/user/apps/mail/mail.c:926
+msgid "Move to Folder"
+msgstr "Áthelyezés mappába"
+
+#: src/user/apps/mail/mail.c:973 src/user/apps/mail/mail.c:1172
+#, c-format
+msgid "%.300s could not be written: %s"
+msgstr "A(z) %.300s nem írható: %s"
+
+#: src/user/apps/mail/mail.c:974
+#, c-format
+msgid "Saved: %.300s"
+msgstr "Mentve: %.300s"
+
+#: src/user/apps/mail/mail.c:1023
+#, c-format
+msgid "%.300s could not be read."
+msgstr "A(z) %.300s nem olvasható."
+
+#: src/user/apps/mail/mail.c:1054
+msgid "There is no other unread message here"
+msgstr "Nincs itt több olvasatlan levél"
+
+#: src/user/apps/mail/mail.c:1069
+msgid "A message is being sent. Quit anyway? Then it may not arrive."
+msgstr ""
+"Egy üzenet küldése folyamatban van. Mégis kilép? Akkor lehet, hogy nem "
+"érkezik meg."
+
+#: src/user/apps/mail/mail.c:1071
+msgid "There are messages not sent yet. Throw them away?"
+msgstr "Vannak még el nem küldött levelek. Eldobja őket?"
+
+#: src/user/apps/mail/mail.c:1079
+msgid "Finishing on the server..."
+msgstr "Befejezés a kiszolgálón..."
+
+#: src/user/apps/mail/mail.c:1095
+msgid "The accounts are changed in the Mail that was started first."
+msgstr "A fiókok az elsőként indított Levelezőben módosíthatók."
+
+#: src/user/apps/mail/mail.c:1102
+msgid "Find in the message:"
+msgstr "Keresés a levélben:"
+
+#: src/user/apps/mail/mail.c:1118
+msgid "The writer could not be added to the contacts."
+msgstr "A feladót nem sikerült a névjegyekhez adni."
+
+#: src/user/apps/mail/mail.c:1119
+#, c-format
+msgid "%.200s is in the contacts already."
+msgstr "%.200s már szerepel a névjegyek között."
+
+#: src/user/apps/mail/mail.c:1119
+#, c-format
+msgid "%.200s is in the contacts now."
+msgstr "%.200s bekerült a névjegyek közé."
+
+#: src/user/apps/mail/mail.c:1155
+msgid "Checking for mail..."
+msgstr "Új levelek keresése..."
+
+#: src/user/apps/mail/mail.c:1158
+msgid "The new folder's name:"
+msgstr "Az új mappa neve:"
+
+#: src/user/apps/mail/mail.c:1204
+msgid "The server has no archive folder."
+msgstr "A kiszolgálón nincs archívummappa."
+
+#: src/user/apps/mail/mail.c:1204
+msgid "The server has no folder for junk."
+msgstr "A kiszolgálón nincs mappa a levélszemétnek."
+
+#: src/user/apps/mail/mail.c:1251
+#, c-format
+msgid ""
+"Open this address in the browser?\n"
+"%.1000s"
+msgstr ""
+"Megnyitja ezt a címet a böngészőben?\n"
+"%.1000s"
+
+#: src/user/apps/mail/mail.c:1286
+msgid "&Check for Mail"
+msgstr "Új &levelek keresése"
+
+#: src/user/apps/mail/mail.c:1286
+msgid "&New Message"
+msgstr "Új le&vél"
+
+#: src/user/apps/mail/mail.c:1286
+msgid "&Open a File..."
+msgstr "Fájl meg&nyitása..."
+
+#: src/user/apps/mail/mail.c:1286
+msgid "&Save the Message..."
+msgstr "A levél men&tése..."
+
+#: src/user/apps/mail/mail.c:1287
+msgid "&Accounts..."
+msgstr "&Fiókok..."
+
+#: src/user/apps/mail/mail.c:1287
+msgid "&Quit"
+msgstr "&Kilépés"
+
+#: src/user/apps/mail/mail.c:1287
+msgid "New &Folder..."
+msgstr "Új &mappa..."
+
+#: src/user/apps/mail/mail.c:1289 src/user/apps/mail/mail.c:1300
+msgid "&Copy"
+msgstr "&Másolás"
+
+#: src/user/apps/mail/mail.c:1289
+msgid "&Find in the Message..."
+msgstr "&Keresés a levélben..."
+
+#: src/user/apps/mail/mail.c:1289
+msgid "&Search the Folder"
+msgstr "Keresés a m&appában"
+
+#: src/user/apps/mail/mail.c:1289 src/user/apps/mail/mail.c:1300
+msgid "Select &All"
+msgstr "Min&dent kijelöl"
+
+#: src/user/apps/mail/mail.c:1291
+msgid "&Conversations"
+msgstr "&Beszélgetések"
+
+#: src/user/apps/mail/mail.c:1291
+msgid "&Get the Pictures"
+msgstr "&Képek letöltése"
+
+#: src/user/apps/mail/mail.c:1291
+msgid "&Larger"
+msgstr "&Nagyobb"
+
+#: src/user/apps/mail/mail.c:1291
+msgid "&Plain Text"
+msgstr "&Egyszerű szöveg"
+
+#: src/user/apps/mail/mail.c:1292
+msgid "&Source"
+msgstr "&Forrás"
+
+#: src/user/apps/mail/mail.c:1292
+msgid "&Usual Size"
+msgstr "&Szokásos méret"
+
+#: src/user/apps/mail/mail.c:1292
+msgid "S&maller"
+msgstr "K&isebb"
+
+#: src/user/apps/mail/mail.c:1294 src/user/apps/mail/mail.c:1298
+msgid "&Forward"
+msgstr "&Továbbítás"
+
+#: src/user/apps/mail/mail.c:1294
+msgid "&Next Unread"
+msgstr "Következő &olvasatlan"
+
+#: src/user/apps/mail/mail.c:1294 src/user/apps/mail/mail.c:1298
+msgid "&Reply"
+msgstr "&Válasz"
+
+#: src/user/apps/mail/mail.c:1294
+msgid "Add the &Writer to the Contacts"
+msgstr "Feladó hozzáadása a névjegye&khez"
+
+#: src/user/apps/mail/mail.c:1294 src/user/apps/mail/mail.c:1298
+msgid "Reply to &All"
+msgstr "Válasz min&denkinek"
+
+#: src/user/apps/mail/mail.c:1295 src/user/apps/mail/mail.c:1299
+msgid "Fla&g"
+msgstr "&Megjelölés"
+
+#: src/user/apps/mail/mail.c:1295 src/user/apps/mail/mail.c:1298
+msgid "Mar&k as Read"
+msgstr "O&lvasott"
+
+#: src/user/apps/mail/mail.c:1295
+msgid "Mark All as R&ead"
+msgstr "Mi&nd olvasott"
+
+#: src/user/apps/mail/mail.c:1295 src/user/apps/mail/mail.c:1298
+msgid "Mark as &Unread"
+msgstr "Olva&satlan"
+
+#: src/user/apps/mail/mail.c:1296 src/user/apps/mail/mail.c:1299
+msgid "&Delete"
+msgstr "Tö&rlés"
+
+#: src/user/apps/mail/mail.c:1296 src/user/apps/mail/mail.c:1299
+msgid "&Junk"
+msgstr "Levélsz&emét"
+
+#: src/user/apps/mail/mail.c:1296 src/user/apps/mail/mail.c:1299
+msgid "&Move to Folder..."
+msgstr "Át&helyezés mappába..."
+
+#: src/user/apps/mail/mail.c:1296 src/user/apps/mail/mail.c:1299
+msgid "Arch&ive"
+msgstr "&Archiválás"
+
+#: src/user/apps/mail/mail.c:1300
+msgid "Copy the A&ddress"
+msgstr "A &cím másolása"
+
+#: src/user/apps/mail/mail.c:1352
+msgid "&File"
+msgstr "&Fájl"
+
+#: src/user/apps/mail/mail.c:1353
+msgid "&Edit"
+msgstr "S&zerkesztés"
+
+#: src/user/apps/mail/mail.c:1354
+msgid "&View"
+msgstr "&Nézet"
+
+#: src/user/apps/mail/mail.c:1355
+msgid "&Message"
+msgstr "&Levél"
+
+#: src/user/apps/mail/mail.c:1357
+msgid "New"
+msgstr "Új"
+
+#: src/user/apps/mail/mail.c:1365
+msgid "Delete"
+msgstr "Törlés"
+
+#: src/user/apps/mail/mail.c:1375
+msgid "Search this folder"
+msgstr "Keresés a mappában"
+
+#: src/user/apps/mail/mail.c:1380
+msgid "From / To"
+msgstr "Kitől / Kinek"
+
+#: src/user/apps/mail/mail.c:1381
+msgid "Subject"
+msgstr "Tárgy"
+
+#: src/user/apps/mail/mail.c:1382
+msgid "Date"
+msgstr "Dátum"
+
+#: src/user/apps/mail/mail.c:1383
+msgid "Size"
+msgstr "Méret"
+
+#: src/user/apps/mail/mail.c:1405
+msgid ""
+"Pictures on the net are not shown: getting them tells the sender that you "
+"read this."
+msgstr ""
+"A neten lévő képek nem látszanak: letöltésük elárulja a feladónak, hogy "
+"elolvasta a levelet."
+
+#: src/user/apps/mail/mail.c:1408
+msgid "Get Them"
+msgstr "Letöltés"
+
+#: src/user/apps/mail/mail.c:1414
+msgid "Open"
+msgstr "Megnyitás"
+
+#: src/user/apps/mail/mail.c:1415
+msgid "Save..."
+msgstr "Mentés..."
+
+#: src/user/apps/mail/mail.c:1416
+msgid "Save All..."
+msgstr "Mindet menti..."
+
+#: src/user/apps/mail/mail.c:1473
+#, c-format
+msgid "%d new message"
+msgid_plural "%d new messages"
+msgstr[0] "%d új levél"
+msgstr[1] "%d új levél"
+
+#: src/user/apps/mail/mail.c:1495
+msgid "The message could not be fetched."
+msgstr "A levelet nem sikerült letölteni."
+
+#: src/user/apps/mail/mail.c:1499
+#, c-format
+msgid "Not done: %s"
+msgstr "Nem sikerült: %s"
+
+#: src/user/apps/mail/mail.c:1558
+msgid "There is no account yet: File, Accounts."
+msgstr "Még nincs fiók: Fájl, Fiókok."
+
+#: src/user/apps/mail/mail.c:1603
+msgid "Mail is running already."
+msgstr "A Levelező már fut."
+
+#: src/user/apps/mail/people.c:96
+msgid "Contacts"
+msgstr "Névjegyek"
+
+#: src/user/apps/mail/view.c:122
+msgid "Getting the pictures..."
+msgstr "A képek letöltése..."
+
+#: src/user/apps/mail/view.c:308
+msgid "<i>There is no text in this message.</i>"
+msgstr "<i>Ebben a levélben nincs szöveg.</i>"
+
+#: src/user/apps/mail/view.c:386
+#, c-format
+msgid "%d picture did not come"
+msgid_plural "%d pictures did not come"
+msgstr[0] "%d kép nem jött meg"
+msgstr[1] "%d kép nem jött meg"
+
+#: src/user/apps/mail/view.c:628
+msgid "Too long for the clipboard: only the beginning was copied"
+msgstr "Túl hosszú a vágólapnak: csak az eleje lett másolva"
+
+#: src/user/apps/mail/view.c:651
+#, c-format
+msgid "\"%.100s\" was not found"
+msgstr "„%.100s” nem található"
+
+#: src/user/apps/mail/worker.c:374 src/user/apps/mail/worker.c:379
+#, c-format
+msgid "the copy on this computer cannot be written: %s"
+msgstr "a gépen lévő másolat nem írható: %s"
+
+#: src/user/apps/mail/worker.c:394
+msgid "the server has numbered this folder anew; it was read again"
+msgstr "a kiszolgáló újraszámozta ezt a mappát; a Levelező újra beolvasta"

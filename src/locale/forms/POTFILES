@@ -1,0 +1,7 @@
+# The system forms (src/forms); formdlg translates them (mk/locale.mk).
+src/forms/appearance.ui
+src/forms/colorpick.ui
+src/forms/display.ui
+src/forms/fontpick.ui
+src/forms/fontstyle.ui
+src/forms/input.ui

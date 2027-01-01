@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Daemons > Show the log (/bin/svcset). svcset fills {{title}} and {{log}}. -->
+<ui version="4.0">
+ <class>ServiceLog</class>
+ <widget class="QDialog" name="ServiceLog">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>720</width><height>440</height></rect></property>
+  <property name="windowTitle"><string>A daemon's log</string></property>
+  <property name="domain" stdset="0"><string>svcset</string></property>
+  <layout class="QVBoxLayout" name="main">
+   <item>
+    <widget class="QLabel" name="title">
+     <property name="text"><string notr="true">{{title}}</string></property>
+     <property name="wordWrap"><bool>true</bool></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPlainTextEdit" name="log">
+     <property name="plainText"><string notr="true">{{log}}</string></property>
+     <property name="minimumSize"><size><width>680</width><height>340</height></size></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="standardButtons"><set>QDialogButtonBox::Close</set></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+</ui>

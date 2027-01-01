@@ -1,0 +1,236 @@
+# LeptOS: German translation of the "edit" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-17 21:44+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/packs/edit/edit.lua:251
+msgid "Nothing to redo"
+msgstr "Nichts zu wiederholen"
+
+#: src/packs/edit/edit.lua:251
+msgid "Nothing to undo"
+msgstr "Nichts rückgängig zu machen"
+
+#: src/packs/edit/edit.lua:303
+msgid "Cannot open: "
+msgstr "Öffnen nicht möglich: "
+
+#: src/packs/edit/edit.lua:310 src/packs/edit/edit.lua:1089
+msgid "New file"
+msgstr "Neue Datei"
+
+#: src/packs/edit/edit.lua:321
+#, lua-format
+msgid "%q, %d line"
+msgid_plural "%q, %d lines"
+msgstr[0] "%q, %d Zeile"
+msgstr[1] "%q, %d Zeilen"
+
+#: src/packs/edit/edit.lua:327
+msgid "untitled"
+msgstr "unbenannt"
+
+#: src/packs/edit/edit.lua:331
+msgid "No file name"
+msgstr "Kein Dateiname"
+
+#: src/packs/edit/edit.lua:331
+msgid "Not saved"
+msgstr "Nicht gespeichert"
+
+#: src/packs/edit/edit.lua:343
+msgid "Cannot save: "
+msgstr "Speichern nicht möglich: "
+
+#: src/packs/edit/edit.lua:347
+#, lua-format
+msgid "Wrote %d byte to %s"
+msgid_plural "Wrote %d bytes to %s"
+msgstr[0] "%d Byte nach %s geschrieben"
+msgstr[1] "%d Bytes nach %s geschrieben"
+
+#: src/packs/edit/edit.lua:640
+msgid "Text Editor keys"
+msgstr "Tasten des Texteditors"
+
+#: src/packs/edit/edit.lua:642
+msgid ""
+"Arrows, Home, End, PgUp, PgDn   move;  Ctrl: by word, to the start or end"
+msgstr ""
+"Pfeile, Pos1, Ende, Bild↑, Bild↓  bewegen;  Strg: wortweise, an Anfang oder "
+"Ende"
+
+#: src/packs/edit/edit.lua:643
+msgid "Shift + a move                  select;  Ctrl+A  select all"
+msgstr "Umschalt + Bewegung             auswählen;  Strg+A  alles auswählen"
+
+#: src/packs/edit/edit.lua:644
+msgid ""
+"Ctrl+C, Ctrl+X, Ctrl+V          copy, cut, paste (no selection: the line)"
+msgstr ""
+"Strg+C, Strg+X, Strg+V          kopieren, ausschneiden, einfügen (ohne "
+"Auswahl: die Zeile)"
+
+#: src/packs/edit/edit.lua:645
+msgid "Ctrl+Z, Ctrl+Y                  undo, redo"
+msgstr "Strg+Z, Strg+Y                  rückgängig, wiederholen"
+
+#: src/packs/edit/edit.lua:646
+msgid "Tab, Shift+Tab                  indent, unindent"
+msgstr "Tab, Umschalt+Tab               einrücken, ausrücken"
+
+#: src/packs/edit/edit.lua:647
+msgid "Ctrl+F, F3, Shift+F3            find, next, previous"
+msgstr "Strg+F, F3, Umschalt+F3         suchen, weiter, zurück"
+
+#: src/packs/edit/edit.lua:648
+msgid "Ctrl+R                          replace"
+msgstr "Strg+R                          ersetzen"
+
+#: src/packs/edit/edit.lua:649
+msgid "Ctrl+G                          go to a line"
+msgstr "Strg+G                          gehe zu Zeile"
+
+#: src/packs/edit/edit.lua:650
+msgid "Ctrl+L                          line numbers"
+msgstr "Strg+L                          Zeilennummern"
+
+#: src/packs/edit/edit.lua:651
+msgid "Ctrl+S, F12, Ctrl+O             save, save as, open"
+msgstr "Strg+S, F12, Strg+O             speichern, speichern unter, öffnen"
+
+#: src/packs/edit/edit.lua:652
+msgid "Ctrl+P                          print"
+msgstr "Strg+P                          drucken"
+
+#: src/packs/edit/edit.lua:653
+msgid "Ctrl+Q                          quit"
+msgstr "Strg+Q                          beenden"
+
+#: src/packs/edit/edit.lua:655
+msgid "Press any key."
+msgstr "Eine beliebige Taste drücken."
+
+#: src/packs/edit/edit.lua:696
+msgid "[no name]"
+msgstr "[ohne Namen]"
+
+#: src/packs/edit/edit.lua:698
+msgid "Ln"
+msgstr "Z"
+
+#: src/packs/edit/edit.lua:876
+#, lua-format
+msgid "Cut %d line"
+msgid_plural "Cut %d lines"
+msgstr[0] "%d Zeile ausgeschnitten"
+msgstr[1] "%d Zeilen ausgeschnitten"
+
+#: src/packs/edit/edit.lua:877
+#, lua-format
+msgid "Copied %d line"
+msgid_plural "Copied %d lines"
+msgstr[0] "%d Zeile kopiert"
+msgstr[1] "%d Zeilen kopiert"
+
+#: src/packs/edit/edit.lua:879
+msgid " (too long for other programs)"
+msgstr " (zu lang für andere Programme)"
+
+#: src/packs/edit/edit.lua:885
+msgid "The clipboard is empty"
+msgstr "Die Zwischenablage ist leer"
+
+#: src/packs/edit/edit.lua:977
+msgid "Nothing to find: Ctrl+F"
+msgstr "Nichts zu suchen: Strg+F"
+
+#: src/packs/edit/edit.lua:983
+#, lua-format
+msgid "%q not found"
+msgstr "%q nicht gefunden"
+
+#: src/packs/edit/edit.lua:991
+msgid "[any case]"
+msgstr "[Groß/klein egal]"
+
+#: src/packs/edit/edit.lua:991
+msgid "[match case]"
+msgstr "[Groß/klein beachten]"
+
+#: src/packs/edit/edit.lua:1007
+msgid "Find (Ctrl+T case)"
+msgstr "Suchen (Strg+T Groß/klein)"
+
+#: src/packs/edit/edit.lua:1034
+msgid "Replace (Ctrl+T case)"
+msgstr "Ersetzen (Strg+T Groß/klein)"
+
+#: src/packs/edit/edit.lua:1037
+#, lua-format
+msgid "Replace %q with: "
+msgstr "%q ersetzen durch: "
+
+#: src/packs/edit/edit.lua:1048
+msgid "Replace this one? (y)es, (n)o, (a)ll, (q)uit: "
+msgstr "Diese ersetzen? (y) ja, (n) nein, (a) alle, (q) Ende: "
+
+#: src/packs/edit/edit.lua:1063
+#, lua-format
+msgid "Replaced %d time"
+msgid_plural "Replaced %d times"
+msgstr[0] "%d-mal ersetzt"
+msgstr[1] "%d-mal ersetzt"
+
+#: src/packs/edit/edit.lua:1075
+msgid "Go to line (or line:column): "
+msgstr "Gehe zu Zeile (oder Zeile:Spalte): "
+
+#: src/packs/edit/edit.lua:1078
+msgid "A line number, please"
+msgstr "Bitte eine Zeilennummer"
+
+#: src/packs/edit/edit.lua:1088
+msgid "No display: cannot print from here"
+msgstr "Keine Anzeige: Drucken ist von hier nicht möglich"
+
+#: src/packs/edit/edit.lua:1091
+msgid "Could not start /bin/lp"
+msgstr "/bin/lp konnte nicht gestartet werden"
+
+#: src/packs/edit/edit.lua:1093
+msgid "It was not printed"
+msgstr "Es wurde nicht gedruckt"
+
+#: src/packs/edit/edit.lua:1097
+msgid "No display: cannot ask for a file"
+msgstr "Keine Anzeige: kann nicht nach einer Datei fragen"
+
+#: src/packs/edit/edit.lua:1100
+msgid "Unsaved changes! Press Ctrl+O again to open another file."
+msgstr ""
+"Ungespeicherte Änderungen! Erneut Strg+O drücken, um eine andere Datei zu "
+"öffnen."
+
+#: src/packs/edit/edit.lua:1138
+msgid "Unsaved changes! Press Ctrl+Q again to quit."
+msgstr "Ungespeicherte Änderungen! Erneut Strg+Q drücken zum Beenden."
+
+#: src/packs/edit/edit.lua:1415
+msgid "New file. F1 keys, Ctrl+S save, Ctrl+Q quit."
+msgstr "Neue Datei. F1 Tasten, Strg+S speichern, Strg+Q beenden."
+
+#~ msgid "Cannot write: "
+#~ msgstr "Schreiben nicht möglich: "

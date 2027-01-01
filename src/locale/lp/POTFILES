@@ -1,0 +1,2 @@
+# The sources of the "lp" domain (mk/locale.mk).
+src/user/apps/lp/lp.c

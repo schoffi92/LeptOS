@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "name": "leptgp",
+  "version": "1.0",
+  "title": "LeptOS GP",
+  "description": "A 1960s grand prix time trial: an oval, a figure eight and generated tracks, lap times, score tables and a ghost of your best run. A pseudo-3D road, written in Lua.",
+  "description[hu]": "Időfutam a hatvanas évek nagydíjain: ovál, nyolcas és generált pályák, köridők, eredménytáblák és a legjobb menet szelleme. Ál-3D út, Luában írva.",
+  "description[de]": "Zeitfahren im Grand Prix der 1960er: ein Oval, eine Acht und generierte Strecken, Rundenzeiten, Bestenlisten und ein Geist deiner besten Fahrt. Eine Pseudo-3D-Straße, in Lua geschrieben.",
+  "description[fr]": "Un contre-la-montre en Grand Prix des années 60 : un ovale, un huit et des circuits générés, temps au tour, classements et le fantôme de votre meilleure course. Une route en pseudo-3D, écrite en Lua.",
+  "company": "LeptOS project",
+  "game": true,
+  "achievements": "share/leptgp/achievements.json",
+  "type": "lua-app",
+  "entry": {
+    "script": "share/leptgp/leptgp.lua",
+    "args": []
+  },
+  "lua": {
+    "version": "5.5",
+    "modules": { "gfx": "1.3", "audio": "1.0", "sys": "1.0", "game": "1.0" }
+  },
+  "files": [
+    { "path": "share/leptgp/leptgp.lua", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/leptgp/RacingSansOne-Regular.ttf", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/leptgp/OFL.txt", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/leptgp/achievements.json", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/leptgp/badges/first_lap.png", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/leptgp/badges/first_race.png", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/leptgp/badges/clean_race.png", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/leptgp/badges/beat_ghost.png", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/leptgp/badges/grand_tour.png", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/leptgp/badges/centurion.png", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/leptgp/badges/endurance.png", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/leptgp/badges/storm.png", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/leptgp/badges/off_track.png", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/leptgp/music.raw", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

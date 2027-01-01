@@ -1,0 +1,9 @@
+# The sources of the sheet pack's domain, "sheet" (mk/locale.mk).
+src/user/apps/sheet/dialogs.c
+src/user/apps/sheet/edit.c
+src/user/apps/sheet/filter.c
+src/user/apps/sheet/print.c
+src/user/apps/sheet/sheet.c
+src/user/apps/sheet/chart.c
+src/user/apps/sheet/draw.c
+src/user/apps/sheet/grid.c

@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "name": "mdedit",
+  "version": "1.0",
+  "title": "Markdown Editor",
+  "title[hu]": "Markdown-szerkesztő",
+  "title[de]": "Markdown-Editor",
+  "title[fr]": "Éditeur Markdown",
+  "description": "Edit Markdown on the left and see it rendered on the right, with styles you can change.",
+  "description[hu]": "Markdown szerkesztése bal oldalon, a megjelenített változat jobb oldalon, módosítható stílusokkal.",
+  "description[de]": "Markdown links bearbeiten und rechts gerendert sehen, mit anpassbaren Stilen.",
+  "description[fr]": "Modifiez du Markdown à gauche et voyez le rendu à droite, avec des styles modifiables.",
+  "company": "LeptOS project",
+  "type": "native-app",
+  "entry": {
+    "exec": "bin/mdedit",
+    "args": [],
+    "default_args": ["${pack}/share/mdedit/example.md"]
+  },
+  "file_types": [".md", ".markdown"],
+  "files": [
+    { "path": "bin/mdedit", "mode": "0755", "uid": 0, "gid": 0 },
+    { "path": "share/mdedit/example.md", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

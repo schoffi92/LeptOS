@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "name": "luamodver",
+  "version": "1.0",
+  "title": "luamodver",
+  "type": "lua-app",
+  "entry": { "script": "tests/never_test.lua", "args": [] },
+  "lua": { "version": "5.5", "modules": { "cmod": "2.0" } }
+}

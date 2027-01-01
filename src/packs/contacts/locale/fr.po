@@ -1,0 +1,489 @@
+# LeptOS: French translation of the "contacts" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 19:31+0100\n"
+"PO-Revision-Date: 2026-12-30 18:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/user/apps/contacts/contacts.c:130
+msgid ""
+"There is nobody here yet: New makes a contact, File, Import reads a .vcf "
+"file, File, Accounts fetches those of a server."
+msgstr "Il n'y a encore personne : Nouveau crée un contact, Fichier, Importer lit un fichier .vcf, Fichier, Comptes récupère ceux d'un serveur."
+
+#: src/user/apps/contacts/contacts.c:162
+#, c-format
+msgid "%d contact"
+msgid_plural "%d contacts"
+msgstr[0] "%d contact"
+msgstr[1] "%d contacts"
+
+#: src/user/apps/contacts/contacts.c:181
+msgid "All"
+msgstr "Tous"
+
+#: src/user/apps/contacts/contacts.c:205 src/user/apps/contacts/contacts.c:329
+msgid ""
+"There is no address book that can be written. File, New Address Book makes "
+"one."
+msgstr "Aucun carnet d'adresses ne peut être modifié. Fichier, Nouveau carnet d'adresses en crée un."
+
+#: src/user/apps/contacts/contacts.c:219
+msgid "This address book can only be read."
+msgstr "Ce carnet d'adresses est en lecture seule."
+
+#: src/user/apps/contacts/contacts.c:233
+#, c-format
+msgid "Delete %.300s?"
+msgstr "Supprimer %.300s ?"
+
+#: src/user/apps/contacts/contacts.c:238
+msgid "It could not be deleted."
+msgstr "La suppression a échoué."
+
+#: src/user/apps/contacts/contacts.c:258
+msgid "Mail cannot be started."
+msgstr "Courrier ne peut pas être lancé."
+
+#: src/user/apps/contacts/contacts.c:274
+msgid "Choose the address book first, at the top."
+msgstr "Choisissez d'abord le carnet d'adresses, en haut."
+
+#: src/user/apps/contacts/contacts.c:287
+msgid "There is no account yet: File, Accounts."
+msgstr "Il n'y a pas encore de compte : Fichier, Comptes."
+
+#: src/user/apps/contacts/contacts.c:288 src/user/apps/contacts/contacts.c:506
+msgid "Synchronising..."
+msgstr "Synchronisation..."
+
+#: src/user/apps/contacts/contacts.c:328
+#, c-format
+msgid "%.300s has no contacts in it, or could not be read."
+msgstr "%.300s ne contient aucun contact ou n'a pas pu être lu."
+
+#: src/user/apps/contacts/contacts.c:332
+#, c-format
+msgid ""
+"Add %d contact to \"%s\"?\n"
+"\n"
+"%s"
+msgid_plural ""
+"Add %d contacts to \"%s\"?\n"
+"\n"
+"%s"
+msgstr[0] ""
+"Ajouter %d contact à « %s » ?\n"
+"\n"
+"%s"
+msgstr[1] ""
+"Ajouter %d contacts à « %s » ?\n"
+"\n"
+"%s"
+
+#: src/user/apps/contacts/contacts.c:335
+msgid "They could not be saved."
+msgstr "L'enregistrement a échoué."
+
+#: src/user/apps/contacts/contacts.c:360
+msgid "The file could not be written."
+msgstr "Le fichier n'a pas pu être écrit."
+
+#: src/user/apps/contacts/contacts.c:361
+msgid "Exported."
+msgstr "Exporté."
+
+#: src/user/apps/contacts/contacts.c:400
+msgid "Synchronised."
+msgstr "Synchronisé."
+
+#: src/user/apps/contacts/contacts.c:415 src/user/apps/contacts/contacts.c:440
+msgid "&Edit..."
+msgstr "&Modifier..."
+
+#: src/user/apps/contacts/contacts.c:416 src/user/apps/contacts/contacts.c:443
+msgid "&Write a Message"
+msgstr "&Écrire un message"
+
+#: src/user/apps/contacts/contacts.c:417 src/user/apps/contacts/contacts.c:444
+msgid "E&xport..."
+msgstr "E&xporter..."
+
+#: src/user/apps/contacts/contacts.c:419 src/user/apps/contacts/contacts.c:441
+#: src/user/lib/pimui/pimui.c:212
+msgid "&Delete..."
+msgstr "&Supprimer..."
+
+#: src/user/apps/contacts/contacts.c:427
+msgid "New &Address Book..."
+msgstr "&Nouveau carnet d'adresses..."
+
+#: src/user/apps/contacts/contacts.c:428
+msgid "&Change the Address Book..."
+msgstr "&Modifier le carnet d'adresses..."
+
+#: src/user/apps/contacts/contacts.c:430
+msgid "&Import..."
+msgstr "&Importer..."
+
+#: src/user/apps/contacts/contacts.c:431
+msgid "&Export the Address Book..."
+msgstr "&Exporter le carnet d'adresses..."
+
+#: src/user/apps/contacts/contacts.c:433
+msgid "Acc&ounts..."
+msgstr "&Comptes..."
+
+#: src/user/apps/contacts/contacts.c:434
+msgid "&Synchronise"
+msgstr "S&ynchroniser"
+
+#: src/user/apps/contacts/contacts.c:436
+msgid "&Quit"
+msgstr "&Quitter"
+
+#: src/user/apps/contacts/contacts.c:437
+msgid "&File"
+msgstr "&Fichier"
+
+#: src/user/apps/contacts/contacts.c:439
+msgid "&New..."
+msgstr "&Nouveau..."
+
+#: src/user/apps/contacts/contacts.c:446
+msgid "&Find"
+msgstr "&Rechercher"
+
+#: src/user/apps/contacts/contacts.c:447
+msgid "&Contact"
+msgstr "&Contact"
+
+#: src/user/apps/contacts/contacts.c:449
+msgid "New"
+msgstr "Nouveau"
+
+#: src/user/apps/contacts/contacts.c:450
+msgid "Edit"
+msgstr "Modifier"
+
+#: src/user/apps/contacts/contacts.c:451
+msgid "Delete"
+msgstr "Supprimer"
+
+#: src/user/apps/contacts/contacts.c:453
+msgid "Write a Message"
+msgstr "Écrire un message"
+
+#: src/user/apps/contacts/contacts.c:455
+msgid "Synchronise"
+msgstr "Synchroniser"
+
+#: src/user/apps/contacts/contacts.c:459
+msgid "Search"
+msgstr "Rechercher"
+
+#: src/user/apps/contacts/contacts.c:467
+msgid "Name"
+msgstr "Nom"
+
+#: src/user/apps/contacts/contacts.c:468
+msgid "E-mail"
+msgstr "Adresse électronique"
+
+#: src/user/apps/contacts/contacts.c:469
+msgid "Phone"
+msgstr "Téléphone"
+
+#: src/user/apps/contacts/contacts.c:495 src/user/lib/pimui/pimui.c:118
+msgid "Contacts"
+msgstr "Contacts"
+
+#: src/user/apps/contacts/edit.c:33 src/user/apps/contacts/edit.c:35
+msgid "Home"
+msgstr "Domicile"
+
+#: src/user/apps/contacts/edit.c:33 src/user/apps/contacts/edit.c:35
+msgid "Other"
+msgstr "Autre"
+
+#: src/user/apps/contacts/edit.c:33 src/user/apps/contacts/edit.c:35
+msgid "Work"
+msgstr "Travail"
+
+#: src/user/apps/contacts/edit.c:35
+msgid "Fax"
+msgstr "Fax"
+
+#: src/user/apps/contacts/edit.c:35
+msgid "Mobile"
+msgstr "Mobile"
+
+#: src/user/apps/contacts/edit.c:251
+msgid "Company"
+msgstr "Société"
+
+#: src/user/apps/contacts/edit.c:252
+msgid "Position"
+msgstr "Fonction"
+
+#: src/user/apps/contacts/edit.c:253
+msgid "Nickname"
+msgstr "Surnom"
+
+#: src/user/apps/contacts/edit.c:258
+#, c-format
+msgid "E-mail, %s"
+msgstr "Courriel, %s"
+
+#: src/user/apps/contacts/edit.c:258
+#, c-format
+msgid "Phone, %s"
+msgstr "Tél., %s"
+
+#: src/user/apps/contacts/edit.c:273
+msgid "Address"
+msgstr "Adresse"
+
+#: src/user/apps/contacts/edit.c:273
+msgid "Address, work"
+msgstr "Adresse, travail"
+
+#: src/user/apps/contacts/edit.c:276
+msgid "Birthday"
+msgstr "Anniversaire"
+
+#: src/user/apps/contacts/edit.c:277
+msgid "Web"
+msgstr "Web"
+
+#: src/user/apps/contacts/edit.c:309
+msgid "A name, a company, an e-mail address or a phone number is needed."
+msgstr "Il faut un nom, une société, une adresse électronique ou un numéro de téléphone."
+
+#: src/user/apps/contacts/edit.c:310
+msgid "The birthday is not a date."
+msgstr "L'anniversaire n'est pas une date."
+
+#: src/user/apps/contacts/edit.c:361
+msgid "Contact"
+msgstr "Contact"
+
+#: src/user/apps/contacts/edit.c:361
+msgid "New Contact"
+msgstr "Nouveau contact"
+
+#: src/user/apps/contacts/edit.c:372
+msgid "&First name:"
+msgstr "&Prénom :"
+
+#: src/user/apps/contacts/edit.c:373
+msgid "&Last name:"
+msgstr "No&m :"
+
+#: src/user/apps/contacts/edit.c:374
+msgid "&Company:"
+msgstr "&Société :"
+
+#: src/user/apps/contacts/edit.c:375
+msgid "&Position:"
+msgstr "F&onction :"
+
+#: src/user/apps/contacts/edit.c:378
+msgid "&E-mail:"
+msgstr "&Courriel :"
+
+#: src/user/apps/contacts/edit.c:379
+msgid "P&hone:"
+msgstr "&Téléphone :"
+
+#: src/user/apps/contacts/edit.c:381
+msgid "&Street:"
+msgstr "&Rue :"
+
+#: src/user/apps/contacts/edit.c:382
+msgid "&Zip code:"
+msgstr "Code posta&l :"
+
+#: src/user/apps/contacts/edit.c:383
+msgid "C&ity:"
+msgstr "&Ville :"
+
+#: src/user/apps/contacts/edit.c:384
+msgid "&Region:"
+msgstr "Ré&gion :"
+
+#: src/user/apps/contacts/edit.c:385
+msgid "Co&untry:"
+msgstr "Pa&ys :"
+
+#: src/user/apps/contacts/edit.c:386
+msgid "&Birthday:"
+msgstr "&Anniversaire :"
+
+#: src/user/apps/contacts/edit.c:390
+msgid "&Web:"
+msgstr "&Web :"
+
+#: src/user/apps/contacts/edit.c:392
+msgid "&Address book:"
+msgstr "Carnet d'adr&esses :"
+
+#: src/user/apps/contacts/edit.c:400
+msgid "&Notes:"
+msgstr "&Notes :"
+
+#: src/user/apps/contacts/edit.c:407 src/user/lib/pimui/pimui.c:461
+msgid "OK"
+msgstr "OK"
+
+#: src/user/apps/contacts/edit.c:434
+msgid "It could not be saved."
+msgstr "L'enregistrement a échoué."
+
+#: src/user/lib/pimui/pimui.c:118 src/user/lib/pimui/pimui.c:196
+msgid "Calendar"
+msgstr "Agenda"
+
+#: src/user/lib/pimui/pimui.c:196
+msgid "Address Book"
+msgstr "Carnet d'adresses"
+
+#: src/user/lib/pimui/pimui.c:202
+msgid "&Name:"
+msgstr "&Nom :"
+
+#: src/user/lib/pimui/pimui.c:205
+msgid "&Colour:"
+msgstr "&Couleur :"
+
+#: src/user/lib/pimui/pimui.c:235
+#, c-format
+msgid "Delete \"%s\" from this computer? It stays on the server."
+msgstr "Supprimer « %s » de cet ordinateur ? Le contenu reste sur le serveur."
+
+#: src/user/lib/pimui/pimui.c:235
+#, c-format
+msgid "Delete \"%s\" with everything in it?"
+msgstr "Supprimer « %s » et tout son contenu ?"
+
+#: src/user/lib/pimui/pimui.c:310
+msgid "Another one"
+msgstr "Un autre"
+
+#: src/user/lib/pimui/pimui.c:310
+msgid ""
+"The address is in your provider's help: often it is enough to give its first "
+"part, https://cloud.example.org."
+msgstr "L'adresse est dans l'aide de votre fournisseur : souvent le début suffit, https://cloud.example.org."
+
+#: src/user/lib/pimui/pimui.c:311
+msgid ""
+"Make an app password on Fastmail's pages (Settings, Privacy & Security)."
+msgstr "Créez un mot de passe d'application sur le site de Fastmail (Settings, Privacy & Security)."
+
+#: src/user/lib/pimui/pimui.c:312
+msgid "Make an app-specific password at account.apple.com."
+msgstr "Créez un mot de passe pour application sur account.apple.com."
+
+#: src/user/lib/pimui/pimui.c:313 src/user/lib/pimui/pimui.c:314
+msgid "The name and password are those of the mailbox."
+msgstr "Le nom et le mot de passe sont ceux de la boîte aux lettres."
+
+#: src/user/lib/pimui/pimui.c:315
+msgid ""
+"Google lets only programs in that sign in on its own pages, which LeptOS "
+"cannot do."
+msgstr "Google n'accepte que les programmes qui se connectent sur ses propres pages, ce que LeptOS ne sait pas faire."
+
+#: src/user/lib/pimui/pimui.c:357
+msgid "The address and the name are needed."
+msgstr "L'adresse et le nom sont nécessaires."
+
+#: src/user/lib/pimui/pimui.c:362
+msgid ""
+"The address must begin with https://: over http:// everybody on the way "
+"could read the password."
+msgstr "L'adresse doit commencer par https:// : en http://, n'importe qui en chemin pourrait lire le mot de passe."
+
+#: src/user/lib/pimui/pimui.c:380
+msgid "Connecting..."
+msgstr "Connexion..."
+
+#: src/user/lib/pimui/pimui.c:388
+#, c-format
+msgid ""
+"Nothing was found there:\n"
+"%s"
+msgstr ""
+"Rien n'a été trouvé à cet endroit :\n"
+"%s"
+
+#: src/user/lib/pimui/pimui.c:438
+msgid "Account"
+msgstr "Compte"
+
+#: src/user/lib/pimui/pimui.c:438
+msgid "New Account"
+msgstr "Nouveau compte"
+
+#: src/user/lib/pimui/pimui.c:446
+msgid "&Provider:"
+msgstr "&Fournisseur :"
+
+#: src/user/lib/pimui/pimui.c:449
+msgid "&Address:"
+msgstr "&Adresse :"
+
+#: src/user/lib/pimui/pimui.c:451
+msgid "&User name:"
+msgstr "&Nom d'utilisateur :"
+
+#: src/user/lib/pimui/pimui.c:454
+msgid "Pass&word:"
+msgstr "&Mot de passe :"
+
+#: src/user/lib/pimui/pimui.c:464
+msgid "Cancel"
+msgstr "Annuler"
+
+#: src/user/lib/pimui/pimui.c:540
+msgid ""
+"Remove this account? Its calendars and address books go from this computer "
+"and stay on the server; what was not sent yet is lost."
+msgstr "Retirer ce compte ? Ses agendas et carnets d'adresses quittent cet ordinateur et restent sur le serveur ; ce qui n'a pas encore été envoyé est perdu."
+
+#: src/user/lib/pimui/pimui.c:569
+msgid "Accounts"
+msgstr "Comptes"
+
+#: src/user/lib/pimui/pimui.c:573
+msgid ""
+"Calendars and address books on servers (CalDAV, CardDAV). An account is for "
+"Calendar and Contacts together."
+msgstr "Agendas et carnets d'adresses sur des serveurs (CalDAV, CardDAV). Un compte sert à la fois à Agenda et à Contacts."
+
+#: src/user/lib/pimui/pimui.c:579
+msgid "&Add..."
+msgstr "&Ajouter..."
+
+#: src/user/lib/pimui/pimui.c:580
+msgid "&Change..."
+msgstr "&Modifier..."
+
+#: src/user/lib/pimui/pimui.c:581
+msgid "&Remove"
+msgstr "&Retirer"
+
+#: src/user/lib/pimui/pimui.c:583
+msgid "Close"
+msgstr "Fermer"

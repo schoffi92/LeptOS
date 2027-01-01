@@ -1,0 +1,59 @@
+# LeptOS: French translation of the "terminal" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-16 00:38+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/user/programs/terminal/terminal.c:590
+#, c-format
+msgid " %d line back "
+msgid_plural " %d lines back "
+msgstr[0] " %d ligne en arrière "
+msgstr[1] " %d lignes en arrière "
+
+#: src/user/programs/terminal/terminal.c:711
+#, c-format
+msgid "%s ended with code %ld"
+msgstr "%s terminé avec le code %ld"
+
+#: src/user/programs/terminal/terminal.c:856
+#, c-format
+msgid "Not copied: more than %d bytes"
+msgstr "Non copié : plus de %d octets"
+
+#: src/user/programs/terminal/terminal.c:859
+msgid "Not copied: no clipboard"
+msgstr "Non copié : pas de presse-papiers"
+
+#: src/user/programs/terminal/terminal.c:1010
+msgid "That font does not fit the terminal's cell."
+msgstr "Cette police ne tient pas dans la cellule du terminal."
+
+#: src/user/programs/terminal/terminal.c:1135
+msgid "Terminal"
+msgstr "Terminal"
+
+#: src/user/programs/terminal/terminal.c:1158
+msgid "No pseudo-terminal service."
+msgstr "Pas de service de pseudo-terminal."
+
+#: src/user/programs/terminal/terminal.c:1167
+#, c-format
+msgid "Cannot start %.40s (%ld)."
+msgstr "Impossible de lancer %.40s (%ld)."
+
+#: src/user/programs/terminal/terminal.c:1187
+msgid ""
+"The program in this window has changes that are not saved. Close it anyway?"
+msgstr "Le programme de cette fenêtre a des modifications non enregistrées. La fermer quand même ?"

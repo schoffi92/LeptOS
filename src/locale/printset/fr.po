@@ -1,0 +1,178 @@
+# LeptOS: French translation of the "printset" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 22:03+0100\n"
+"PO-Revision-Date: 2026-12-30 18:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/user/apps/printset/printset.c:47 src/user/apps/printset/printset.c:482
+msgid "&Cancel the Job"
+msgstr "Annu&ler le travail"
+
+#: src/user/apps/printset/printset.c:47
+msgid "Take O&ff the List"
+msgstr "Retirer de la li&ste"
+
+#: src/user/apps/printset/printset.c:55
+#, c-format
+msgid "%s (the usual one)"
+msgstr "%s (l'habituelle)"
+
+#: src/user/apps/printset/printset.c:61
+msgid "No printer yet. Add... looks for those on your network."
+msgstr "Pas encore d'imprimante. Ajouter... cherche celles de votre réseau."
+
+#: src/user/apps/printset/printset.c:74
+msgid "Sending"
+msgstr "Envoi"
+
+#: src/user/apps/printset/printset.c:75
+msgid "Printing"
+msgstr "Impression"
+
+#: src/user/apps/printset/printset.c:76
+msgid "Done"
+msgstr "Terminé"
+
+#: src/user/apps/printset/printset.c:77
+msgid "Failed"
+msgstr "Échoué"
+
+#: src/user/apps/printset/printset.c:78
+msgid "Cancelled"
+msgstr "Annulé"
+
+#: src/user/apps/printset/printset.c:79
+msgid "Waiting"
+msgstr "En attente"
+
+#: src/user/apps/printset/printset.c:176
+msgid "Looking for printers..."
+msgstr "Recherche d'imprimantes..."
+
+#: src/user/apps/printset/printset.c:200
+msgid ""
+"Choose a printer, or type its address: 192.168.1.20 or ipp://name/ipp/print."
+msgstr "Choisissez une imprimante ou tapez son adresse : 192.168.1.20 ou ipp://nom/ipp/print."
+
+#: src/user/apps/printset/printset.c:208 src/user/apps/printset/printset.c:399
+msgid "Asking the printer..."
+msgstr "Interrogation de l'imprimante..."
+
+#: src/user/apps/printset/printset.c:227
+msgid ""
+"No printer answered. Is it on, and in the same network? Its address can be "
+"typed."
+msgstr "Aucune imprimante n'a répondu. Est-elle allumée et sur le même réseau ? Son adresse peut être tapée."
+
+#: src/user/apps/printset/printset.c:245 src/user/apps/printset/printset.c:460
+#: src/user/apps/printset/printset.c:476
+msgid "Printer"
+msgstr "Imprimante"
+
+#: src/user/apps/printset/printset.c:272
+msgid "Add a Printer"
+msgstr "Ajouter une imprimante"
+
+#: src/user/apps/printset/printset.c:275
+msgid "&Printers on this network:"
+msgstr "&Imprimantes de ce réseau :"
+
+#: src/user/apps/printset/printset.c:284
+msgid "&Address:"
+msgstr "&Adresse :"
+
+#: src/user/apps/printset/printset.c:288
+msgid "&Look Again"
+msgstr "&Chercher encore"
+
+#: src/user/apps/printset/printset.c:291
+msgid "Add"
+msgstr "Ajouter"
+
+#: src/user/apps/printset/printset.c:327
+msgid "The printer's name:"
+msgstr "Le nom de l'imprimante :"
+
+#: src/user/apps/printset/printset.c:332
+msgid "Another printer has this name."
+msgstr "Une autre imprimante porte ce nom."
+
+#: src/user/apps/printset/printset.c:346
+#, c-format
+msgid "Remove \"%s\" from the list?"
+msgstr "Retirer « %s » de la liste ?"
+
+#: src/user/apps/printset/printset.c:380
+msgid "The quick brown fox jumps over the lazy dog."
+msgstr "Portez ce vieux whisky au juge blond qui fume, là-bas, près du garçon."
+
+#: src/user/apps/printset/printset.c:412
+msgid "Test page"
+msgstr "Page de test"
+
+#: src/user/apps/printset/printset.c:419
+msgid "The test page is on its way."
+msgstr "La page de test est en route."
+
+#: src/user/apps/printset/printset.c:461
+msgid "Model"
+msgstr "Modèle"
+
+#: src/user/apps/printset/printset.c:462
+msgid "Address"
+msgstr "Adresse"
+
+#: src/user/apps/printset/printset.c:467
+msgid "&Add..."
+msgstr "&Ajouter..."
+
+#: src/user/apps/printset/printset.c:468
+msgid "Make It the &Usual One"
+msgstr "En faire l'&habituelle"
+
+#: src/user/apps/printset/printset.c:469
+msgid "&Rename..."
+msgstr "&Renommer..."
+
+#: src/user/apps/printset/printset.c:470
+msgid "Re&move"
+msgstr "&Enlever"
+
+#: src/user/apps/printset/printset.c:471
+msgid "&Test Page"
+msgstr "Page de &test"
+
+#: src/user/apps/printset/printset.c:472
+msgid "&Jobs:"
+msgstr "Tra&vaux :"
+
+#: src/user/apps/printset/printset.c:475
+msgid "Document"
+msgstr "Document"
+
+#: src/user/apps/printset/printset.c:477
+msgid "State"
+msgstr "État"
+
+#: src/user/apps/printset/printset.c:478
+msgid "Time"
+msgstr "Heure"
+
+#: src/user/apps/printset/printset.c:484
+msgid "Close"
+msgstr "Fermer"
+
+#: src/user/apps/printset/printset.c:551
+msgid "Printers"
+msgstr "Imprimantes"

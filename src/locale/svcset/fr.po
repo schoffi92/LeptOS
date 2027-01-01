@@ -1,0 +1,142 @@
+# LeptOS: French translation of the "svcset" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-23 04:06+0100\n"
+"PO-Revision-Date: 2026-12-23 04:30+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/user/apps/svcset/log.ui:7
+msgid "A daemon's log"
+msgstr "Le journal d'un démon"
+
+#: src/user/apps/svcset/svcset.c:36
+msgid "failed"
+msgstr "en échec"
+
+#: src/user/apps/svcset/svcset.c:36
+msgid "paused"
+msgstr "en pause"
+
+#: src/user/apps/svcset/svcset.c:36
+msgid "running"
+msgstr "en marche"
+
+#: src/user/apps/svcset/svcset.c:36
+msgid "starting"
+msgstr "démarre"
+
+#: src/user/apps/svcset/svcset.c:36
+msgid "stopped"
+msgstr "arrêté"
+
+#: src/user/apps/svcset/svcset.c:36
+msgid "stopping"
+msgstr "s'arrête"
+
+#: src/user/apps/svcset/svcset.c:72
+msgid "not at boot"
+msgstr "pas au démarrage"
+
+#: src/user/apps/svcset/svcset.c:72
+msgid "starts at boot"
+msgstr "démarre avec le système"
+
+#: src/user/apps/svcset/svcset.c:161 src/user/apps/svcset/svcset.c:179
+#, c-format
+msgid "Could not run sudo: %s."
+msgstr "Impossible de lancer sudo : %s."
+
+#: src/user/apps/svcset/svcset.c:163 src/user/apps/svcset/svcset.c:181
+msgid "sudo refused."
+msgstr "sudo a refusé."
+
+#: src/user/apps/svcset/svcset.c:165
+msgid "The change was not made."
+msgstr "La modification n'a pas été faite."
+
+#: src/user/apps/svcset/svcset.c:188
+#, c-format
+msgid "The last lines of %s's log (/var/log/daemons/%s.log):"
+msgstr "Les dernières lignes du journal de %s (/var/log/daemons/%s.log) :"
+
+#: src/user/apps/svcset/svcset.c:214
+msgid "The daemon manager (svcd) is not running."
+msgstr "Le gestionnaire de démons (svcd) ne tourne pas."
+
+#: src/user/apps/svcset/svcset.c:215
+msgid ""
+"There are no daemons. A daemon pack brings its own when it is installed; "
+"others are files in /etc/daemons."
+msgstr "Il n'y a aucun démon. Un paquet démon apporte le sien à l'installation ; les autres sont des fichiers dans /etc/daemons."
+
+#: src/user/apps/svcset/svcset.c:217
+msgid ""
+"These are the system's daemons. Only an administrator may start, stop or "
+"change them."
+msgstr "Voici les démons du système. Seul un administrateur peut les démarrer, les arrêter ou les modifier."
+
+#: src/user/apps/svcset/svcset.c:218
+msgid "Choose a daemon. Each change asks for your password."
+msgstr "Choisissez un démon. Chaque modification demande votre mot de passe."
+
+#: src/user/apps/svcset/svcset.c:241
+msgid "Choose a daemon in the list first."
+msgstr "Choisissez d'abord un démon dans la liste."
+
+#: src/user/apps/svcset/svcset.c:245
+msgid "Only an administrator may do this."
+msgstr "Seul un administrateur peut faire cela."
+
+#: src/user/apps/svcset/svcset.c:255
+msgid "Only a running daemon can be paused."
+msgstr "Seul un démon en marche peut être mis en pause."
+
+#: src/user/apps/svcset/svcset.c:258
+msgid "It is not paused."
+msgstr "Il n'est pas en pause."
+
+#: src/user/apps/svcset/svcset.ui:10
+msgid "Daemons"
+msgstr "Démons"
+
+#: src/user/apps/svcset/svcset.ui:30
+msgid "Start"
+msgstr "Démarrer"
+
+#: src/user/apps/svcset/svcset.ui:31
+msgid "Stop"
+msgstr "Arrêter"
+
+#: src/user/apps/svcset/svcset.ui:32
+msgid "Restart"
+msgstr "Redémarrer"
+
+#: src/user/apps/svcset/svcset.ui:33
+msgid "Pause"
+msgstr "Pause"
+
+#: src/user/apps/svcset/svcset.ui:34
+msgid "Resume"
+msgstr "Reprendre"
+
+#: src/user/apps/svcset/svcset.ui:35
+msgid "Start at boot: on/off"
+msgstr "Au démarrage : oui/non"
+
+#: src/user/apps/svcset/svcset.ui:36
+msgid "Show the log..."
+msgstr "Afficher le journal..."
+
+#: src/user/apps/svcset/svcset.ui:37
+msgid "Refresh"
+msgstr "Actualiser"

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The Daemons panel (/bin/svcset; Settings > Daemons), compiled into the
+     program (tools/ui2c.sh). Keep the field names: svcset reads svc and the
+     buttons startSvc, stopSvc, restartSvc, pauseSvc, resumeSvc, bootSvc,
+     logSvc, refresh. It fills {{items}} (one row per daemon) and {{info}}. -->
+<ui version="4.0">
+ <class>Daemons</class>
+ <widget class="QDialog" name="Daemons">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>660</width><height>420</height></rect></property>
+  <property name="windowTitle"><string>Daemons</string></property>
+  <property name="domain" stdset="0"><string>svcset</string></property>
+  <layout class="QVBoxLayout" name="main">
+   <item>
+    <widget class="QLabel" name="info">
+     <property name="text"><string notr="true">{{info}}</string></property>
+     <property name="wordWrap"><bool>true</bool></property>
+     <property name="minimumSize"><size><width>620</width><height>46</height></size></property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="middle">
+     <item>
+      <widget class="QListWidget" name="svc">
+       <property name="minimumSize"><size><width>440</width><height>260</height></size></property>
+       <item><property name="text"><string notr="true">{{items}}</string></property></item>
+      </widget>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="actions">
+       <item><widget class="QPushButton" name="startSvc"><property name="text"><string>Start</string></property></widget></item>
+       <item><widget class="QPushButton" name="stopSvc"><property name="text"><string>Stop</string></property></widget></item>
+       <item><widget class="QPushButton" name="restartSvc"><property name="text"><string>Restart</string></property></widget></item>
+       <item><widget class="QPushButton" name="pauseSvc"><property name="text"><string>Pause</string></property></widget></item>
+       <item><widget class="QPushButton" name="resumeSvc"><property name="text"><string>Resume</string></property></widget></item>
+       <item><widget class="QPushButton" name="bootSvc"><property name="text"><string>Start at boot: on/off</string></property></widget></item>
+       <item><widget class="QPushButton" name="logSvc"><property name="text"><string>Show the log...</string></property></widget></item>
+       <item><widget class="QPushButton" name="refresh"><property name="text"><string>Refresh</string></property></widget></item>
+       <item><spacer name="actionsSpacer"><property name="orientation"><enum>Qt::Vertical</enum></property></spacer></item>
+      </layout>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="standardButtons"><set>QDialogButtonBox::Close</set></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+</ui>

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Terminal
+Name[hu]=Terminál
+Name[de]=Terminal
+Name[fr]=Terminal
+Exec=terminal
+Icon=terminal
+

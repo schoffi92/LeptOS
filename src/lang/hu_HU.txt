@@ -1,0 +1,22 @@
+# Hungarian.
+name=Magyar
+
+# How numbers, sizes, dates and times are written (lib/intlfmt.c,
+# docs/localization.md). A value is the whole rest of its line; \s is a
+# space (thousands=\s). Patterns: %Y year, %m month 01-12, %d day,
+# %H hour 00-23, %I 01-12, %M minute, %S second, %p am/pm, %B/%b month's
+# name, %A/%a weekday's; %-d etc. without the leading zero.
+decimal=,
+thousands=\s
+size_units=B,KiB,MiB,GiB,TiB
+date=%Y. %m. %d.
+date_long=%Y. %B %-d., %A
+time=%H:%M:%S
+time_short=%H:%M
+am=de.
+pm=du.
+first_weekday=1
+months=január,február,március,április,május,június,július,augusztus,szeptember,október,november,december
+months_short=jan.,febr.,márc.,ápr.,máj.,jún.,júl.,aug.,szept.,okt.,nov.,dec.
+days=vasárnap,hétfő,kedd,szerda,csütörtök,péntek,szombat
+days_short=V,H,K,Sze,Cs,P,Szo

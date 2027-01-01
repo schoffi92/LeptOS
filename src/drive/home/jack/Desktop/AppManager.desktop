@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=App Manager
+Name[hu]=Alkalmazások
+Name[de]=Anwendungen
+Name[fr]=Applications
+Exec=appman
+Icon=appman

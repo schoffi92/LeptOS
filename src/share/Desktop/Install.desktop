@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Install LeptOS
+Name[hu]=LeptOS telepítése
+Name[de]=LeptOS installieren
+Name[fr]=Installer LeptOS
+Exec=installer
+Icon=install
+X-LeptOS-DiscOnly=true

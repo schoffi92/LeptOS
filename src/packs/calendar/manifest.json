@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "name": "calendar",
+  "version": "1.0",
+  "title": "Calendar",
+  "title[hu]": "Naptár",
+  "title[de]": "Kalender",
+  "title[fr]": "Agenda",
+  "description": "Appointments by month, week, day or as a list: events that repeat, reminders, CalDAV accounts.",
+  "description[hu]": "Események havi, heti, napi nézetben vagy listában: ismétlődő események, emlékeztetők, CalDAV-fiókok.",
+  "description[de]": "Termine nach Monat, Woche, Tag oder als Liste: wiederkehrende Termine, Erinnerungen, CalDAV-Konten.",
+  "description[fr]": "Rendez-vous par mois, semaine, jour ou en liste : événements répétés, rappels, comptes CalDAV.",
+  "company": "LeptOS project",
+  "type": "native-app",
+  "entry": {
+    "exec": "bin/calendar",
+    "args": []
+  },
+  "file_types": [".ics"],
+  "files": [
+    { "path": "bin/calendar", "mode": "0755", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

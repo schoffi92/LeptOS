@@ -1,0 +1,21 @@
+# Text files use LF everywhere: the build runs in WSL (make, ld, GRUB's
+# grub.cfg parser), where a CR at the end of a line becomes part of it.
+* text=auto eol=lf
+
+# cmd.exe needs CRLF in batch files.
+*.bat text eol=crlf
+
+*.iso binary
+*.img binary
+
+# Third-party code is stored exactly as released: no line-ending changes.
+third_party/** -text
+
+# Vendored exactly as released: NASM's tarball has a few CRLF files (the
+# .xml editor files, two tests, a .bat), kept byte for byte.
+third_party/nasm/** -text
+
+# What we wrote there ourselves: as everywhere else.
+third_party/fetch.py text eol=lf
+third_party/sources.json text eol=lf
+third_party/files.sha256 text eol=lf

@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1,SomaFM Groove Salad
+https://ice1.somafm.com/groovesalad-128-mp3
+#EXTINF:-1,SomaFM Drone Zone
+https://ice1.somafm.com/dronezone-128-mp3
+#EXTINF:-1,SomaFM Secret Agent
+https://ice1.somafm.com/secretagent-128-mp3
+#EXTINF:-1,Radio Paradise
+https://stream.radioparadise.com/mp3-128
+#EXTINF:-1,FIP
+https://icecast.radiofrance.fr/fip-midfi.mp3
+#EXTINF:-1,FIP Jazz
+https://icecast.radiofrance.fr/fipjazz-midfi.mp3

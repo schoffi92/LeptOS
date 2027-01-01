@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "name": "mail",
+  "version": "1.0",
+  "title": "Mail",
+  "title[hu]": "Levelező",
+  "title[de]": "E-Mail",
+  "title[fr]": "Courrier",
+  "description": "Read and write electronic mail: IMAP and SMTP accounts, folders, conversations, attachments.",
+  "description[hu]": "E-mailek olvasása és írása: IMAP- és SMTP-fiókok, mappák, beszélgetések, mellékletek.",
+  "description[de]": "E-Mails lesen und schreiben: IMAP- und SMTP-Konten, Ordner, Unterhaltungen, Anhänge.",
+  "description[fr]": "Lire et écrire du courrier électronique : comptes IMAP et SMTP, dossiers, conversations, pièces jointes.",
+  "company": "LeptOS project",
+  "type": "native-app",
+  "entry": {
+    "exec": "bin/mail",
+    "args": []
+  },
+  "file_types": [".eml"],
+  "files": [
+    { "path": "bin/mail", "mode": "0755", "uid": 0, "gid": 0 },
+    { "path": "share/font/LiberationMono-Bold.ttf", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/font/LiberationMono-BoldItalic.ttf", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/font/LiberationMono-Italic.ttf", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/font/LiberationMono-Regular.ttf", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/font/LiberationSans-Bold.ttf", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/font/LiberationSans-BoldItalic.ttf", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/font/LiberationSans-Italic.ttf", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/font/LiberationSans-Regular.ttf", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/font/LiberationSerif-Bold.ttf", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/font/LiberationSerif-BoldItalic.ttf", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/font/LiberationSerif-Italic.ttf", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/font/LiberationSerif-Regular.ttf", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/licenses/liberation.txt", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

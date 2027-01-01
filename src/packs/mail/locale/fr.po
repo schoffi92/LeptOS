@@ -1,0 +1,868 @@
+# LeptOS: French translation of the "mail" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-30 18:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/user/apps/mail/accounts.c:259
+msgid ""
+"Google wants an app password here, not your usual one: myaccount.google.com, "
+"Security, 2-Step Verification, App passwords."
+msgstr ""
+"Google demande ici un mot de passe d'application, pas l'habituel : "
+"myaccount.google.com, Sécurité, Validation en deux étapes, Mots de passe des "
+"applications."
+
+#: src/user/apps/mail/accounts.c:261
+msgid ""
+"Fastmail wants an app password here: Settings, Privacy & Security, Manage "
+"app passwords."
+msgstr ""
+"Fastmail demande ici un mot de passe d'application : Settings, Privacy & "
+"Security, Manage app passwords."
+
+#: src/user/apps/mail/accounts.c:263
+msgid ""
+"Apple wants an app-specific password here: account.apple.com, Sign-In and "
+"Security."
+msgstr ""
+"Apple demande ici un mot de passe pour application : account.apple.com, "
+"Connexion et sécurité."
+
+#: src/user/apps/mail/accounts.c:265
+msgid ""
+"Yahoo wants an app password here: Account Info, Security, Generate app "
+"password."
+msgstr ""
+"Yahoo demande ici un mot de passe d'application : Infos du compte, Sécurité, "
+"Générer un mot de passe."
+
+#: src/user/apps/mail/accounts.c:267
+msgid "IMAP has to be allowed first, in the settings on GMX's pages."
+msgstr "IMAP doit d'abord être autorisé dans les réglages, sur le site de GMX."
+
+#: src/user/apps/mail/accounts.c:268
+msgid "The servers' names are in your provider's help, or ask who runs them."
+msgstr ""
+"Les noms des serveurs sont dans l'aide de votre fournisseur, ou demandez à "
+"qui les gère."
+
+#: src/user/apps/mail/accounts.c:326
+msgid ""
+"Microsoft's servers no longer take passwords, only a sign-in in a browser, "
+"which Mail does not have. This account cannot be used here."
+msgstr ""
+"Les serveurs de Microsoft n'acceptent plus de mot de passe, seulement une "
+"connexion dans un navigateur, que Courrier n'a pas. Ce compte ne peut pas "
+"servir ici."
+
+#: src/user/apps/mail/accounts.c:388
+msgid "The servers' names and ports are missing (the Servers tab)."
+msgstr "Il manque les noms et les ports des serveurs (onglet Serveurs)."
+
+#: src/user/apps/mail/accounts.c:392
+msgid ""
+"Without encryption, only a server on this computer can be used: the password "
+"would be readable on the way."
+msgstr ""
+"Sans chiffrement, seul un serveur sur cet ordinateur peut servir : le mot de "
+"passe serait lisible en chemin."
+
+#: src/user/apps/mail/accounts.c:401
+msgid "That is not a mail address."
+msgstr "Ce n'est pas une adresse électronique."
+
+#: src/user/apps/mail/accounts.c:405
+msgid "The password is missing."
+msgstr "Il manque le mot de passe."
+
+#: src/user/apps/mail/accounts.c:434
+msgid "Connecting..."
+msgstr "Connexion..."
+
+#: src/user/apps/mail/accounts.c:444
+#, c-format
+msgid ""
+"The server did not let us in:\n"
+"%s\n"
+"\n"
+"Keep the account as it is anyway?"
+msgstr ""
+"Le serveur ne nous a pas laissé entrer :\n"
+"%s\n"
+"\n"
+"Garder quand même le compte ainsi ?"
+
+#: src/user/apps/mail/accounts.c:470
+msgid "Account"
+msgstr "Compte"
+
+#: src/user/apps/mail/accounts.c:470
+msgid "New Account"
+msgstr "Nouveau compte"
+
+#: src/user/apps/mail/accounts.c:478
+msgid "&You"
+msgstr "&Vous"
+
+#: src/user/apps/mail/accounts.c:479
+msgid "Your &name:"
+msgstr "&Nom :"
+
+#: src/user/apps/mail/accounts.c:480
+msgid "&Address:"
+msgstr "&Adresse :"
+
+#: src/user/apps/mail/accounts.c:481
+msgid "&Password:"
+msgstr "&Mot de passe :"
+
+#: src/user/apps/mail/accounts.c:483
+msgid "P&rovider:"
+msgstr "&Fournisseur :"
+
+#: src/user/apps/mail/accounts.c:484
+msgid "Another one"
+msgstr "Un autre"
+
+#: src/user/apps/mail/accounts.c:487
+msgid "&Signature, under what you write:"
+msgstr "&Signature, sous vos messages :"
+
+#: src/user/apps/mail/accounts.c:491
+msgid "Ser&vers"
+msgstr "Serve&urs"
+
+#: src/user/apps/mail/accounts.c:493
+msgid "Receiving (IMAP)"
+msgstr "Réception (IMAP)"
+
+#: src/user/apps/mail/accounts.c:493
+msgid "Sending (SMTP)"
+msgstr "Envoi (SMTP)"
+
+#: src/user/apps/mail/accounts.c:495
+msgid "Server:"
+msgstr "Serveur :"
+
+#: src/user/apps/mail/accounts.c:496
+msgid "Port:"
+msgstr "Port :"
+
+#: src/user/apps/mail/accounts.c:498
+msgid "Protected by:"
+msgstr "Protection :"
+
+#: src/user/apps/mail/accounts.c:501
+msgid "Nothing (only on this computer)"
+msgstr "Aucune (seulement sur cet ordinateur)"
+
+#: src/user/apps/mail/accounts.c:505
+msgid "&More"
+msgstr "&Plus"
+
+#: src/user/apps/mail/accounts.c:507
+msgid "&User name:"
+msgstr "Nom d'&utilisateur :"
+
+#: src/user/apps/mail/accounts.c:508
+msgid "the address"
+msgstr "l'adresse"
+
+#: src/user/apps/mail/accounts.c:510
+msgid "For sending, &another one:"
+msgstr "Pour l'envoi, un &autre :"
+
+#: src/user/apps/mail/accounts.c:511
+msgid "the same"
+msgstr "le même"
+
+#: src/user/apps/mail/accounts.c:512
+msgid "Its pass&word:"
+msgstr "Son &mot de passe :"
+
+#: src/user/apps/mail/accounts.c:514
+msgid "Put a &copy of sent messages into the Sent folder"
+msgstr "Mettre une &copie des messages envoyés dans le dossier Envoyés"
+
+#: src/user/apps/mail/accounts.c:515
+msgid "Some servers (Gmail) do that by themselves."
+msgstr "Certains serveurs (Gmail) le font d'eux-mêmes."
+
+#: src/user/apps/mail/accounts.c:521
+msgid "OK"
+msgstr "OK"
+
+#: src/user/apps/mail/accounts.c:524
+msgid "Cancel"
+msgstr "Annuler"
+
+#: src/user/apps/mail/accounts.c:557 src/user/apps/mail/accounts.c:613
+#, c-format
+msgid "The accounts could not be saved: %s"
+msgstr "Les comptes n'ont pas pu être enregistrés : %s"
+
+#: src/user/apps/mail/accounts.c:600
+#, c-format
+msgid ""
+"Remove the account %s from Mail? The messages stay on the server; their copy "
+"on this computer goes."
+msgstr ""
+"Retirer le compte %s de Courrier ? Les messages restent sur le serveur ; "
+"leur copie sur cet ordinateur est supprimée."
+
+#: src/user/apps/mail/accounts.c:621
+msgid "Accounts"
+msgstr "Comptes"
+
+#: src/user/apps/mail/accounts.c:630
+msgid "&Add..."
+msgstr "&Ajouter..."
+
+#: src/user/apps/mail/accounts.c:631
+msgid "&Change..."
+msgstr "&Modifier..."
+
+#: src/user/apps/mail/accounts.c:632
+msgid "&Remove"
+msgstr "&Retirer"
+
+#: src/user/apps/mail/accounts.c:634
+msgid "Close"
+msgstr "Fermer"
+
+#: src/user/apps/mail/compose.c:192
+msgid "No more files can be attached."
+msgstr "Aucun autre fichier ne peut être joint."
+
+#: src/user/apps/mail/compose.c:223 src/user/apps/mail/compose.c:233
+msgid "Throw this message away? (Save Draft keeps it.)"
+msgstr "Abandonner ce message ? (Enregistrer le brouillon le garde.)"
+
+#: src/user/apps/mail/compose.c:255 src/user/apps/mail/compose.c:260
+#, c-format
+msgid "This is not a mail address: %.200s"
+msgstr "Ce n'est pas une adresse électronique : %.200s"
+
+#: src/user/apps/mail/compose.c:300
+msgid "Choose who sends it: the account it was written with is gone."
+msgstr ""
+"Choisissez l’expéditeur : le compte avec lequel ce message a été écrit "
+"n’existe plus."
+
+#: src/user/apps/mail/compose.c:307
+msgid "To whom? There is no address."
+msgstr "À qui ? Il n'y a pas d'adresse."
+
+#: src/user/apps/mail/compose.c:311
+msgid "Send it without a subject?"
+msgstr "L'envoyer sans objet ?"
+
+#: src/user/apps/mail/compose.c:315
+msgid "The server has no folder for drafts."
+msgstr "Le serveur n'a pas de dossier de brouillons."
+
+#: src/user/apps/mail/compose.c:337 src/user/apps/mail/compose.c:362
+msgid "There is not enough memory."
+msgstr "Il n'y a pas assez de mémoire."
+
+#: src/user/apps/mail/compose.c:365
+msgid "Saving the draft..."
+msgstr "Enregistrement du brouillon..."
+
+#: src/user/apps/mail/compose.c:365
+msgid "Sending..."
+msgstr "Envoi..."
+
+#: src/user/apps/mail/compose.c:383
+#, c-format
+msgid "The draft was not saved: %s"
+msgstr "Le brouillon n'a pas été enregistré : %s"
+
+#: src/user/apps/mail/compose.c:383
+#, c-format
+msgid "The message was not sent: %s"
+msgstr "Le message n'a pas été envoyé : %s"
+
+#: src/user/apps/mail/compose.c:390
+#, c-format
+msgid "The message was sent, but no copy of it was kept: %s"
+msgstr "Le message est parti, mais aucune copie n'a été gardée : %s"
+
+#: src/user/apps/mail/compose.c:391
+msgid "The draft was saved"
+msgstr "Le brouillon a été enregistré"
+
+#: src/user/apps/mail/compose.c:391
+msgid "The message was sent"
+msgstr "Le message a été envoyé"
+
+#: src/user/apps/mail/compose.c:426
+msgid "An account is needed first: File, Accounts."
+msgstr "Il faut d'abord un compte : Fichier, Comptes."
+
+#: src/user/apps/mail/compose.c:430
+msgid "Too many messages are being written."
+msgstr "Trop de messages sont en cours d'écriture."
+
+#: src/user/apps/mail/compose.c:439
+msgid "Send"
+msgstr "Envoyer"
+
+#: src/user/apps/mail/compose.c:440
+msgid "Save Draft"
+msgstr "Enregistrer le brouillon"
+
+#: src/user/apps/mail/compose.c:442
+msgid "Attach..."
+msgstr "Joindre..."
+
+#: src/user/apps/mail/compose.c:445 src/user/apps/mail/compose.c:581
+#: src/user/apps/mail/mail.c:1400
+msgid "From:"
+msgstr "De :"
+
+#: src/user/apps/mail/compose.c:447
+msgid "&To:"
+msgstr "&À :"
+
+#: src/user/apps/mail/compose.c:448
+msgid "&Cc:"
+msgstr "&Cc :"
+
+#: src/user/apps/mail/compose.c:449
+msgid "&Bcc:"
+msgstr "C&ci :"
+
+#: src/user/apps/mail/compose.c:450
+msgid "&Subject:"
+msgstr "&Objet :"
+
+#: src/user/apps/mail/compose.c:454
+msgid "Attached:"
+msgstr "Joints :"
+
+#: src/user/apps/mail/compose.c:457
+msgid "Remove"
+msgstr "Retirer"
+
+#: src/user/apps/mail/compose.c:536
+msgid "Draft"
+msgstr "Brouillon"
+
+#: src/user/apps/mail/compose.c:536 src/user/apps/mail/mail.c:1361
+msgid "Forward"
+msgstr "Transférer"
+
+#: src/user/apps/mail/compose.c:536 src/user/apps/mail/compose.c:634
+msgid "New Message"
+msgstr "Nouveau message"
+
+#: src/user/apps/mail/compose.c:536 src/user/apps/mail/mail.c:1359
+msgid "Reply"
+msgstr "Répondre"
+
+#: src/user/apps/mail/compose.c:536 src/user/apps/mail/mail.c:1360
+msgid "Reply to All"
+msgstr "Répondre à tous"
+
+#. TRANSLATORS: above a quoted message: the date, the writer
+#: src/user/apps/mail/compose.c:575
+#, c-format
+msgid "On %s, %s wrote:"
+msgstr "Le %s, %s a écrit :"
+
+#: src/user/apps/mail/compose.c:581 src/user/apps/mail/mail.c:1402
+msgid "Date:"
+msgstr "Date :"
+
+#: src/user/apps/mail/compose.c:581 src/user/apps/mail/mail.c:1399
+msgid "Subject:"
+msgstr "Objet :"
+
+#: src/user/apps/mail/compose.c:581 src/user/apps/mail/mail.c:1401
+msgid "To:"
+msgstr "À :"
+
+#: src/user/apps/mail/compose.c:583
+msgid "---- Forwarded message ----"
+msgstr "---- Message transféré ----"
+
+#: src/user/apps/mail/compose.c:620
+#, c-format
+msgid "%d attached file could not be taken over: it is missing here."
+msgid_plural ""
+"%d attached files could not be taken over: they are missing here."
+msgstr[0] "%d pièce jointe n’a pas pu être reprise : elle manque ici."
+msgstr[1] "%d pièces jointes n’ont pas pu être reprises : elles manquent ici."
+
+#: src/user/apps/mail/compose.c:621
+msgid ""
+"This draft has formatting, which Mail does not write: only its text is here."
+msgstr ""
+"Ce brouillon est mis en forme, ce que Courrier n’écrit pas : seul son texte "
+"est repris ici."
+
+#: src/user/apps/mail/mail.c:30
+msgid "Mail"
+msgstr "Courrier"
+
+#: src/user/apps/mail/mail.c:150
+msgid "attachment"
+msgstr "piece-jointe"
+
+#: src/user/apps/mail/mail.c:195
+#, c-format
+msgid "%s cannot be started."
+msgstr "%s ne peut pas être lancé."
+
+#: src/user/apps/mail/mail.c:217
+msgid "All Mail"
+msgstr "Tous les messages"
+
+#: src/user/apps/mail/mail.c:217 src/user/apps/mail/mail.c:1363
+msgid "Archive"
+msgstr "Archives"
+
+#: src/user/apps/mail/mail.c:217
+msgid "Drafts"
+msgstr "Brouillons"
+
+#: src/user/apps/mail/mail.c:217
+msgid "Inbox"
+msgstr "Réception"
+
+#: src/user/apps/mail/mail.c:217 src/user/apps/mail/mail.c:1364
+msgid "Junk"
+msgstr "Indésirables"
+
+#: src/user/apps/mail/mail.c:217
+msgid "Sent"
+msgstr "Envoyés"
+
+#: src/user/apps/mail/mail.c:217
+msgid "Trash"
+msgstr "Corbeille"
+
+#: src/user/apps/mail/mail.c:337 src/user/apps/mail/mail.c:637
+msgid "(no subject)"
+msgstr "(sans objet)"
+
+#: src/user/apps/mail/mail.c:340
+#, c-format
+msgid "%u KB"
+msgstr "%u Ko"
+
+#: src/user/apps/mail/mail.c:340
+#, c-format
+msgid "%u MB"
+msgstr "%u Mo"
+
+#: src/user/apps/mail/mail.c:544
+#, c-format
+msgid "%d message found"
+msgid_plural "%d messages found"
+msgstr[0] "%d message trouvé"
+msgstr[1] "%d messages trouvés"
+
+#: src/user/apps/mail/mail.c:545
+#, c-format
+msgid "%d message, %d unread"
+msgid_plural "%d messages, %d unread"
+msgstr[0] "%d message, %d non lus"
+msgstr[1] "%d messages, %d non lus"
+
+#: src/user/apps/mail/mail.c:546
+#, c-format
+msgid "%s. Not connected: %s"
+msgstr "%s. Non connecté : %s"
+
+#: src/user/apps/mail/mail.c:632
+#, c-format
+msgid "%d attachment:"
+msgid_plural "%d attachments:"
+msgstr[0] "%d pièce jointe :"
+msgstr[1] "%d pièces jointes :"
+
+#: src/user/apps/mail/mail.c:687
+msgid "The message could not be read."
+msgstr "Le message n'a pas pu être lu."
+
+#: src/user/apps/mail/mail.c:726
+msgid "This message is not on this computer, and there is no connection."
+msgstr "Ce message n'est pas sur cet ordinateur, et il n'y a pas de connexion."
+
+#: src/user/apps/mail/mail.c:730
+msgid "Getting the message..."
+msgstr "Réception du message..."
+
+#. TRANSLATORS: the window's title: the folder, the account
+#: src/user/apps/mail/mail.c:782
+#, c-format
+msgid "%s - %s - Mail"
+msgstr "%s - %s - Courrier"
+
+#: src/user/apps/mail/mail.c:895
+#, c-format
+msgid "%d message moved to %s"
+msgid_plural "%d messages moved to %s"
+msgstr[0] "%d message déplacé vers %s"
+msgstr[1] "%d messages déplacés vers %s"
+
+#: src/user/apps/mail/mail.c:909
+msgid "Delete this message for good?"
+msgid_plural "Delete these messages for good?"
+msgstr[0] "Supprimer définitivement ce message ?"
+msgstr[1] "Supprimer définitivement ces messages ?"
+
+#: src/user/apps/mail/mail.c:926
+msgid "Move to Folder"
+msgstr "Déplacer vers un dossier"
+
+#: src/user/apps/mail/mail.c:973 src/user/apps/mail/mail.c:1172
+#, c-format
+msgid "%.300s could not be written: %s"
+msgstr "%.300s n'a pas pu être écrit : %s"
+
+#: src/user/apps/mail/mail.c:974
+#, c-format
+msgid "Saved: %.300s"
+msgstr "Enregistré : %.300s"
+
+#: src/user/apps/mail/mail.c:1023
+#, c-format
+msgid "%.300s could not be read."
+msgstr "%.300s n'a pas pu être lu."
+
+#: src/user/apps/mail/mail.c:1054
+msgid "There is no other unread message here"
+msgstr "Il n'y a pas d'autre message non lu ici"
+
+#: src/user/apps/mail/mail.c:1069
+msgid "A message is being sent. Quit anyway? Then it may not arrive."
+msgstr ""
+"Un message est en cours d’envoi. Quitter quand même ? Il risque de ne pas "
+"arriver."
+
+#: src/user/apps/mail/mail.c:1071
+msgid "There are messages not sent yet. Throw them away?"
+msgstr "Des messages ne sont pas encore envoyés. Les abandonner ?"
+
+#: src/user/apps/mail/mail.c:1079
+msgid "Finishing on the server..."
+msgstr "Finalisation sur le serveur..."
+
+#: src/user/apps/mail/mail.c:1095
+msgid "The accounts are changed in the Mail that was started first."
+msgstr "Les comptes se modifient dans le premier Courrier ouvert."
+
+#: src/user/apps/mail/mail.c:1102
+msgid "Find in the message:"
+msgstr "Chercher dans le message :"
+
+#: src/user/apps/mail/mail.c:1118
+msgid "The writer could not be added to the contacts."
+msgstr "L'expéditeur n'a pas pu être ajouté aux contacts."
+
+#: src/user/apps/mail/mail.c:1119
+#, c-format
+msgid "%.200s is in the contacts already."
+msgstr "%.200s est déjà dans les contacts."
+
+#: src/user/apps/mail/mail.c:1119
+#, c-format
+msgid "%.200s is in the contacts now."
+msgstr "%.200s est maintenant dans les contacts."
+
+#: src/user/apps/mail/mail.c:1155
+msgid "Checking for mail..."
+msgstr "Relève du courrier..."
+
+#: src/user/apps/mail/mail.c:1158
+msgid "The new folder's name:"
+msgstr "Nom du nouveau dossier :"
+
+#: src/user/apps/mail/mail.c:1204
+msgid "The server has no archive folder."
+msgstr "Le serveur n'a pas de dossier d'archives."
+
+#: src/user/apps/mail/mail.c:1204
+msgid "The server has no folder for junk."
+msgstr "Le serveur n'a pas de dossier d'indésirables."
+
+#: src/user/apps/mail/mail.c:1251
+#, c-format
+msgid ""
+"Open this address in the browser?\n"
+"%.1000s"
+msgstr ""
+"Ouvrir cette adresse dans le navigateur ?\n"
+"%.1000s"
+
+#: src/user/apps/mail/mail.c:1286
+msgid "&Check for Mail"
+msgstr "&Relever le courrier"
+
+#: src/user/apps/mail/mail.c:1286
+msgid "&New Message"
+msgstr "&Nouveau message"
+
+#: src/user/apps/mail/mail.c:1286
+msgid "&Open a File..."
+msgstr "&Ouvrir un fichier..."
+
+#: src/user/apps/mail/mail.c:1286
+msgid "&Save the Message..."
+msgstr "&Enregistrer le message..."
+
+#: src/user/apps/mail/mail.c:1287
+msgid "&Accounts..."
+msgstr "&Comptes..."
+
+#: src/user/apps/mail/mail.c:1287
+msgid "&Quit"
+msgstr "&Quitter"
+
+#: src/user/apps/mail/mail.c:1287
+msgid "New &Folder..."
+msgstr "Nouveau &dossier..."
+
+#: src/user/apps/mail/mail.c:1289 src/user/apps/mail/mail.c:1300
+msgid "&Copy"
+msgstr "&Copier"
+
+#: src/user/apps/mail/mail.c:1289
+msgid "&Find in the Message..."
+msgstr "C&hercher dans le message..."
+
+#: src/user/apps/mail/mail.c:1289
+msgid "&Search the Folder"
+msgstr "Chercher dans le &dossier"
+
+#: src/user/apps/mail/mail.c:1289 src/user/apps/mail/mail.c:1300
+msgid "Select &All"
+msgstr "&Tout sélectionner"
+
+#: src/user/apps/mail/mail.c:1291
+msgid "&Conversations"
+msgstr "&Conversations"
+
+#: src/user/apps/mail/mail.c:1291
+msgid "&Get the Pictures"
+msgstr "Récupérer les &images"
+
+#: src/user/apps/mail/mail.c:1291
+msgid "&Larger"
+msgstr "Plus &grand"
+
+#: src/user/apps/mail/mail.c:1291
+msgid "&Plain Text"
+msgstr "&Texte brut"
+
+#: src/user/apps/mail/mail.c:1292
+msgid "&Source"
+msgstr "&Source"
+
+#: src/user/apps/mail/mail.c:1292
+msgid "&Usual Size"
+msgstr "Taille &normale"
+
+#: src/user/apps/mail/mail.c:1292
+msgid "S&maller"
+msgstr "Plus &petit"
+
+#: src/user/apps/mail/mail.c:1294 src/user/apps/mail/mail.c:1298
+msgid "&Forward"
+msgstr "&Transférer"
+
+#: src/user/apps/mail/mail.c:1294
+msgid "&Next Unread"
+msgstr "Non lu &suivant"
+
+#: src/user/apps/mail/mail.c:1294 src/user/apps/mail/mail.c:1298
+msgid "&Reply"
+msgstr "&Répondre"
+
+#: src/user/apps/mail/mail.c:1294
+msgid "Add the &Writer to the Contacts"
+msgstr "Ajouter l'e&xpéditeur aux contacts"
+
+#: src/user/apps/mail/mail.c:1294 src/user/apps/mail/mail.c:1298
+msgid "Reply to &All"
+msgstr "Répondre à to&us"
+
+#: src/user/apps/mail/mail.c:1295 src/user/apps/mail/mail.c:1299
+msgid "Fla&g"
+msgstr "Mar&quer"
+
+#: src/user/apps/mail/mail.c:1295 src/user/apps/mail/mail.c:1298
+msgid "Mar&k as Read"
+msgstr "Marquer comme &lu"
+
+#: src/user/apps/mail/mail.c:1295
+msgid "Mark All as R&ead"
+msgstr "T&out marquer comme lu"
+
+#: src/user/apps/mail/mail.c:1295 src/user/apps/mail/mail.c:1298
+msgid "Mark as &Unread"
+msgstr "Marquer comme &non lu"
+
+#: src/user/apps/mail/mail.c:1296 src/user/apps/mail/mail.c:1299
+msgid "&Delete"
+msgstr "Su&pprimer"
+
+#: src/user/apps/mail/mail.c:1296 src/user/apps/mail/mail.c:1299
+msgid "&Junk"
+msgstr "&Indésirable"
+
+#: src/user/apps/mail/mail.c:1296 src/user/apps/mail/mail.c:1299
+msgid "&Move to Folder..."
+msgstr "&Déplacer vers un dossier..."
+
+#: src/user/apps/mail/mail.c:1296 src/user/apps/mail/mail.c:1299
+msgid "Arch&ive"
+msgstr "&Archiver"
+
+#: src/user/apps/mail/mail.c:1300
+msgid "Copy the A&ddress"
+msgstr "Copier l'&adresse"
+
+#: src/user/apps/mail/mail.c:1352
+msgid "&File"
+msgstr "&Fichier"
+
+#: src/user/apps/mail/mail.c:1353
+msgid "&Edit"
+msgstr "&Édition"
+
+#: src/user/apps/mail/mail.c:1354
+msgid "&View"
+msgstr "&Affichage"
+
+#: src/user/apps/mail/mail.c:1355
+msgid "&Message"
+msgstr "&Message"
+
+#: src/user/apps/mail/mail.c:1357
+msgid "New"
+msgstr "Nouveau"
+
+#: src/user/apps/mail/mail.c:1365
+msgid "Delete"
+msgstr "Supprimer"
+
+#: src/user/apps/mail/mail.c:1375
+msgid "Search this folder"
+msgstr "Chercher dans ce dossier"
+
+#: src/user/apps/mail/mail.c:1380
+msgid "From / To"
+msgstr "De / À"
+
+#: src/user/apps/mail/mail.c:1381
+msgid "Subject"
+msgstr "Objet"
+
+#: src/user/apps/mail/mail.c:1382
+msgid "Date"
+msgstr "Date"
+
+#: src/user/apps/mail/mail.c:1383
+msgid "Size"
+msgstr "Taille"
+
+#: src/user/apps/mail/mail.c:1405
+msgid ""
+"Pictures on the net are not shown: getting them tells the sender that you "
+"read this."
+msgstr ""
+"Les images sur le net ne sont pas affichées : les récupérer dit à "
+"l'expéditeur que vous lisez ceci."
+
+#: src/user/apps/mail/mail.c:1408
+msgid "Get Them"
+msgstr "Récupérer"
+
+#: src/user/apps/mail/mail.c:1414
+msgid "Open"
+msgstr "Ouvrir"
+
+#: src/user/apps/mail/mail.c:1415
+msgid "Save..."
+msgstr "Enregistrer..."
+
+#: src/user/apps/mail/mail.c:1416
+msgid "Save All..."
+msgstr "Tout enregistrer..."
+
+#: src/user/apps/mail/mail.c:1473
+#, c-format
+msgid "%d new message"
+msgid_plural "%d new messages"
+msgstr[0] "%d nouveau message"
+msgstr[1] "%d nouveaux messages"
+
+#: src/user/apps/mail/mail.c:1495
+msgid "The message could not be fetched."
+msgstr "Le message n'a pas pu être récupéré."
+
+#: src/user/apps/mail/mail.c:1499
+#, c-format
+msgid "Not done: %s"
+msgstr "Non effectué : %s"
+
+#: src/user/apps/mail/mail.c:1558
+msgid "There is no account yet: File, Accounts."
+msgstr "Il n'y a pas encore de compte : Fichier, Comptes."
+
+#: src/user/apps/mail/mail.c:1603
+msgid "Mail is running already."
+msgstr "Courrier est déjà lancé."
+
+#: src/user/apps/mail/people.c:96
+msgid "Contacts"
+msgstr "Contacts"
+
+#: src/user/apps/mail/view.c:122
+msgid "Getting the pictures..."
+msgstr "Réception des images..."
+
+#: src/user/apps/mail/view.c:308
+msgid "<i>There is no text in this message.</i>"
+msgstr "<i>Il n'y a pas de texte dans ce message.</i>"
+
+#: src/user/apps/mail/view.c:386
+#, c-format
+msgid "%d picture did not come"
+msgid_plural "%d pictures did not come"
+msgstr[0] "%d image n'est pas arrivée"
+msgstr[1] "%d images ne sont pas arrivées"
+
+#: src/user/apps/mail/view.c:628
+msgid "Too long for the clipboard: only the beginning was copied"
+msgstr "Trop long pour le presse-papiers : seul le début a été copié"
+
+#: src/user/apps/mail/view.c:651
+#, c-format
+msgid "\"%.100s\" was not found"
+msgstr "« %.100s » est introuvable"
+
+#: src/user/apps/mail/worker.c:374 src/user/apps/mail/worker.c:379
+#, c-format
+msgid "the copy on this computer cannot be written: %s"
+msgstr "la copie sur cet ordinateur ne peut pas être écrite : %s"
+
+#: src/user/apps/mail/worker.c:394
+msgid "the server has numbered this folder anew; it was read again"
+msgstr "le serveur a renuméroté ce dossier ; il a été relu"

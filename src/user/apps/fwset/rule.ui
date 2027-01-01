@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Firewall > Add or Edit a rule (/bin/fwset). Keep the field names: fwset
+     reads action, direction, proto, address, port, icmpType, who, app and
+     whoName; it fills {{apps}} (the installed apps, one item each). -->
+<ui version="4.0">
+ <class>FirewallRule</class>
+ <widget class="QDialog" name="FirewallRule">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>520</width><height>480</height></rect></property>
+  <property name="windowTitle"><string>A firewall rule</string></property>
+  <property name="domain" stdset="0"><string>fwset</string></property>
+  <layout class="QVBoxLayout" name="main">
+   <item>
+    <layout class="QFormLayout" name="form">
+     <item row="0" column="0">
+      <widget class="QLabel" name="actionLabel"><property name="text"><string>What to do</string></property></widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QComboBox" name="action">
+       <item><property name="text"><string>Allow</string></property></item>
+       <item><property name="text"><string>Drop (silently)</string></property></item>
+       <item><property name="text"><string>Reject (refuse)</string></property></item>
+      </widget>
+     </item>
+     <item row="1" column="0">
+      <widget class="QLabel" name="directionLabel"><property name="text"><string>Connections</string></property></widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QComboBox" name="direction">
+       <item><property name="text"><string>Coming in, from outside</string></property></item>
+       <item><property name="text"><string>Going out, from this computer</string></property></item>
+      </widget>
+     </item>
+     <item row="2" column="0">
+      <widget class="QLabel" name="protoLabel"><property name="text"><string>Protocol</string></property></widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QComboBox" name="proto">
+       <item><property name="text"><string>Any</string></property></item>
+       <item><property name="text"><string notr="true">TCP</string></property></item>
+       <item><property name="text"><string notr="true">UDP</string></property></item>
+       <item><property name="text"><string notr="true">ICMP</string></property></item>
+      </widget>
+     </item>
+     <item row="3" column="0">
+      <widget class="QLabel" name="addressLabel"><property name="text"><string>The other computer</string></property></widget>
+     </item>
+     <item row="3" column="1">
+      <widget class="QLineEdit" name="address">
+       <property name="placeholderText"><string>empty: any (or 192.168.1.0/24)</string></property>
+       <property name="maxLength"><number>18</number></property>
+      </widget>
+     </item>
+     <item row="4" column="0">
+      <widget class="QLabel" name="portLabel"><property name="text"><string>Port (TCP, UDP)</string></property></widget>
+     </item>
+     <item row="4" column="1">
+      <widget class="QLineEdit" name="port">
+       <property name="placeholderText"><string>empty: any (or 22, or 5000-5100)</string></property>
+       <property name="maxLength"><number>11</number></property>
+      </widget>
+     </item>
+     <item row="5" column="0">
+      <widget class="QLabel" name="icmpLabel"><property name="text"><string>ICMP message</string></property></widget>
+     </item>
+     <item row="5" column="1">
+      <widget class="QComboBox" name="icmpType">
+       <item><property name="text"><string>Any</string></property></item>
+       <item><property name="text"><string>Echo request (ping)</string></property></item>
+       <item><property name="text"><string>Echo reply</string></property></item>
+       <item><property name="text"><string>Unreachable</string></property></item>
+       <item><property name="text"><string>Time exceeded</string></property></item>
+      </widget>
+     </item>
+     <item row="6" column="0">
+      <widget class="QLabel" name="whoLabel"><property name="text"><string>Whose connections</string></property></widget>
+     </item>
+     <item row="6" column="1">
+      <widget class="QComboBox" name="who">
+       <item><property name="text"><string>Any program's</string></property></item>
+       <item><property name="text"><string>An app's</string></property></item>
+       <item><property name="text"><string>A program file's</string></property></item>
+       <item><property name="text"><string>A user's</string></property></item>
+      </widget>
+     </item>
+     <item row="7" column="0">
+      <widget class="QLabel" name="appLabel"><property name="text"><string>The app</string></property></widget>
+     </item>
+     <item row="7" column="1">
+      <widget class="QComboBox" name="app">
+       <item><property name="text"><string notr="true">{{apps}}</string></property></item>
+      </widget>
+     </item>
+     <item row="8" column="0">
+      <widget class="QLabel" name="whoNameLabel"><property name="text"><string>The file, or the user</string></property></widget>
+     </item>
+     <item row="8" column="1">
+      <widget class="QLineEdit" name="whoName">
+       <property name="placeholderText"><string>/bin/git, or a user's name</string></property>
+       <property name="maxLength"><number>127</number></property>
+      </widget>
+     </item>
+     <item row="9" column="0" colspan="2">
+      <widget class="QLabel" name="hint">
+       <property name="text"><string>The port is the service's: this computer's for connections coming in, the other one's for connections going out. Only the start of a connection meets the rules; the rest of it follows. Whose: the program that starts a connection going out, or listens for one coming in.</string></property>
+       <property name="wordWrap"><bool>true</bool></property>
+       <property name="minimumSize"><size><width>0</width><height>100</height></size></property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="standardButtons"><set>QDialogButtonBox::Cancel|QDialogButtonBox::Ok</set></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+</ui>

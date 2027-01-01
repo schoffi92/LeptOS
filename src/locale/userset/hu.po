@@ -1,0 +1,180 @@
+# LeptOS: Hungarian translation of the "userset" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-18 07:19+0100\n"
+"PO-Revision-Date: 2026-12-18 04:30+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/userset/adduser.ui:7
+msgid "Add a user"
+msgstr "Felhasználó hozzáadása"
+
+#: src/user/apps/userset/adduser.ui:12
+msgid ""
+"A new account: its name logs in, its full name is shown on the login screen."
+msgstr "Új fiók: a nevével lehet bejelentkezni, a teljes neve a bejelentkező képernyőn látszik."
+
+#: src/user/apps/userset/adduser.ui:20
+msgid "Name"
+msgstr "Név"
+
+#: src/user/apps/userset/adduser.ui:25
+msgid "e.g. anna"
+msgstr "például anna"
+
+#: src/user/apps/userset/adduser.ui:29
+msgid "Full name"
+msgstr "Teljes név"
+
+#: src/user/apps/userset/adduser.ui:37
+msgid "Password"
+msgstr "Jelszó"
+
+#: src/user/apps/userset/adduser.ui:46 src/user/apps/userset/setpw.ui:29
+msgid "The same again"
+msgstr "Még egyszer"
+
+#: src/user/apps/userset/adduser.ui:56
+msgid "An administrator (may change the system with sudo)"
+msgstr "Rendszergazda (a sudo-val módosíthatja a rendszert)"
+
+#: src/user/apps/userset/removeuser.ui:7
+msgid "Remove a user"
+msgstr "Felhasználó eltávolítása"
+
+#: src/user/apps/userset/removeuser.ui:21
+msgid "Delete their home folder too ({{home}})"
+msgstr "A saját mappája is törlődjön ({{home}})"
+
+#: src/user/apps/userset/setpw.ui:7
+msgid "Set a password"
+msgstr "Jelszó beállítása"
+
+#: src/user/apps/userset/setpw.ui:20
+msgid "New password"
+msgstr "Új jelszó"
+
+#: src/user/apps/userset/userset.c:63
+msgid "administrator, you"
+msgstr "rendszergazda, Ön"
+
+#: src/user/apps/userset/userset.c:65
+msgid "administrator"
+msgstr "rendszergazda"
+
+#: src/user/apps/userset/userset.c:67
+msgid "you"
+msgstr "Ön"
+
+#: src/user/apps/userset/userset.c:105
+#, c-format
+msgid "Could not run sudo: %s."
+msgstr "A sudo nem futtatható: %s."
+
+#: src/user/apps/userset/userset.c:107
+msgid "The change was not made."
+msgstr "A változtatás nem történt meg."
+
+#: src/user/apps/userset/userset.c:135 src/user/apps/userset/userset.c:166
+msgid "A password is 1 to 63 characters."
+msgstr "A jelszó 1–63 karakter hosszú lehet."
+
+#: src/user/apps/userset/userset.c:137 src/user/apps/userset/userset.c:167
+msgid "The two passwords are not the same."
+msgstr "A két jelszó nem egyezik."
+
+#: src/user/apps/userset/userset.c:163
+msgid ""
+"A name is 1 to 31 small letters (a-z), digits, _ and -, starting with a "
+"letter."
+msgstr "A név 1–31 kisbetű (a-z), számjegy, _ és - lehet, betűvel kezdve."
+
+#: src/user/apps/userset/userset.c:164
+msgid "That name is taken."
+msgstr "Ez a név már foglalt."
+
+#: src/user/apps/userset/userset.c:165
+msgid "The full name is too long, or has a ':' in it."
+msgstr "A teljes név túl hosszú, vagy kettőspont (:) van benne."
+
+#: src/user/apps/userset/userset.c:193
+msgid "You cannot remove your own account while you use it."
+msgstr "A saját fiókját nem távolíthatja el, amíg használja."
+
+#: src/user/apps/userset/userset.c:200
+#, c-format
+msgid "Remove %s? They will not be able to log in any more."
+msgstr "Eltávolítja: %s? Többé nem tud majd bejelentkezni."
+
+#: src/user/apps/userset/userset.c:216
+msgid "Your new password. Then the system asks for your current one."
+msgstr "Az új jelszava. Utána a rendszer a mostanit kéri."
+
+#: src/user/apps/userset/userset.c:229
+msgid "Your password is changed."
+msgstr "A jelszava megváltozott."
+
+#: src/user/apps/userset/userset.c:231
+msgid "Wrong password: it is not changed."
+msgstr "Hibás jelszó: nem változott."
+
+#: src/user/apps/userset/userset.c:232
+msgid "Your account has no password to change: an administrator sets it."
+msgstr "A fiókjának nincs megváltoztatható jelszava: egy rendszergazda állítja be."
+
+#: src/user/apps/userset/userset.c:233
+msgid "The password could not be changed."
+msgstr "A jelszót nem sikerült megváltoztatni."
+
+#: src/user/apps/userset/userset.c:243
+#, c-format
+msgid "A new password for %s."
+msgstr "Új jelszó neki: %s."
+
+#: src/user/apps/userset/userset.c:275
+msgid ""
+"You are an administrator: you may change the accounts. Each change asks for "
+"your password."
+msgstr "Ön rendszergazda: módosíthatja a fiókokat. Minden változtatás a jelszavát kéri."
+
+#: src/user/apps/userset/userset.c:276
+msgid ""
+"Only an administrator may change the accounts; you may set your own password."
+msgstr "Csak rendszergazda módosíthatja a fiókokat; a saját jelszavát Ön is beállíthatja."
+
+#: src/user/apps/userset/userset.c:294
+msgid "Choose a user in the list first."
+msgstr "Előbb válasszon egy felhasználót a listából."
+
+#: src/user/apps/userset/userset.ui:10
+msgid "Users"
+msgstr "Felhasználók"
+
+#: src/user/apps/userset/userset.ui:30
+msgid "Add..."
+msgstr "Hozzáadás..."
+
+#: src/user/apps/userset/userset.ui:31
+msgid "Remove..."
+msgstr "Eltávolítás..."
+
+#: src/user/apps/userset/userset.ui:32
+msgid "Set password..."
+msgstr "Jelszó beállítása..."
+
+#: src/user/apps/userset/userset.ui:33
+msgid "Make administrator"
+msgstr "Legyen rendszergazda"
+
+#: src/user/apps/userset/userset.ui:34
+msgid "Not an administrator"
+msgstr "Ne legyen rendszergazda"

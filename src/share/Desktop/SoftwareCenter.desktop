@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Software Center
+Name[de]=Software Center
+Name[fr]=Logithèque
+Name[hu]=Szoftverközpont
+Exec=applaunch software
+Icon=software

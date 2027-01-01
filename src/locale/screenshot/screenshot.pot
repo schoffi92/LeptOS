@@ -1,0 +1,78 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the LeptOS package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-28 06:58+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/screenshot/screenshot.c:62
+msgid "only the desktop's user may take screenshots"
+msgstr ""
+
+#: src/user/apps/screenshot/screenshot.c:63
+msgid "not while the password prompt is up"
+msgstr ""
+
+#: src/user/apps/screenshot/screenshot.c:64
+msgid "no display"
+msgstr ""
+
+#: src/user/apps/screenshot/screenshot.c:70
+msgid "out of memory"
+msgstr ""
+
+#: src/user/apps/screenshot/screenshot.c:79
+msgid "the display refused"
+msgstr ""
+
+#: src/user/apps/screenshot/screenshot.c:94
+msgid "the screen kept changing size"
+msgstr ""
+
+#: src/user/apps/screenshot/screenshot.c:290
+msgid ""
+"usage: screenshot [-w] [-a | -c] [-d SECONDS] [-q] [FILE]\n"
+"  -w  the active window, not the whole screen\n"
+"  -a  ask where to save it\n"
+"  -c  copy it to the clipboard instead of saving it\n"
+"  -d  wait SECONDS first\n"
+"  -q  no sound and no note in the strip\n"
+"  FILE  default: ~/Pictures/Screenshot-<date>-<time>.png\n"
+msgstr ""
+
+#: src/user/apps/screenshot/screenshot.c:331
+msgid "The screenshot is too big for the clipboard."
+msgstr ""
+
+#: src/user/apps/screenshot/screenshot.c:332
+msgid "The screenshot could not be put on the clipboard."
+msgstr ""
+
+#: src/user/apps/screenshot/screenshot.c:339
+msgid "Screenshot copied"
+msgstr ""
+
+#: src/user/apps/screenshot/screenshot.c:356
+msgid "no folder to save it in (~/Pictures)"
+msgstr ""
+
+#: src/user/apps/screenshot/screenshot.c:365
+#, c-format
+msgid "Cannot save the screenshot as %s: %s"
+msgstr ""
+
+#: src/user/apps/screenshot/screenshot.c:374
+msgid "Screenshot saved"
+msgstr ""

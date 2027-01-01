@@ -1,0 +1,107 @@
+# LeptOS: French translation of the "syspatcher" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 16:21+0100\n"
+"PO-Revision-Date: 2026-12-18 04:30+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/syspatcher/syspatcher.c:71
+msgid "can be upgraded"
+msgstr "peut être mis à niveau"
+
+#: src/user/apps/syspatcher/syspatcher.c:73
+msgid "an upgrade was cut off: start it again"
+msgstr "une mise à niveau a été interrompue : relancez-la"
+
+#: src/user/apps/syspatcher/syspatcher.c:75
+msgid "newer than this disc"
+msgstr "plus récent que ce disque"
+
+#: src/user/apps/syspatcher/syspatcher.c:77
+msgid "has no boot partition: install it anew"
+msgstr "pas de partition de démarrage : réinstallez-le"
+
+#: src/user/apps/syspatcher/syspatcher.c:78
+msgid "in use"
+msgstr "en cours d'utilisation"
+
+#: src/user/apps/syspatcher/syspatcher.c:108
+#, c-format
+msgid ""
+"Choose the system to upgrade to %s. Its programs, kernel and apps are "
+"replaced; users, their files and changed settings stay."
+msgstr ""
+"Choisissez le système à mettre à niveau vers %s. Programmes, noyau et "
+"applications sont remplacés ; utilisateurs, fichiers et réglages modifiés "
+"restent."
+
+#: src/user/apps/syspatcher/syspatcher.c:110
+msgid "No LeptOS was found on this computer's disks."
+msgstr "Aucun LeptOS trouvé sur les disques de cet ordinateur."
+
+#: src/user/apps/syspatcher/syspatcher.c:145
+msgid "The upgrade is done. Take the disc or stick out, then restart."
+msgstr ""
+"La mise à niveau est terminée. Retirez le disque ou la clé, puis redémarrez."
+
+#: src/user/apps/syspatcher/syspatcher.c:147
+msgid ""
+"The upgrade did not finish. The window says why. Your files are as they "
+"were; start the upgrade again when it is put right."
+msgstr ""
+"La mise à niveau n'est pas terminée. La fenêtre indique pourquoi. Vos "
+"fichiers sont intacts ; relancez-la une fois le problème corrigé."
+
+#: src/user/apps/syspatcher/syspatcher.c:183
+#, c-format
+msgid ""
+"Upgrade %s on %s to %s?\n"
+"\n"
+"There is no way back but a copy of the disk. Do not turn the computer off "
+"until it is done."
+msgstr ""
+"Mettre à niveau %s sur %s vers %s ?\n"
+"\n"
+"Seule une copie du disque permet de revenir en arrière. N'éteignez pas "
+"l'ordinateur avant la fin."
+
+#: src/user/apps/syspatcher/syspatcher.c:283
+msgid "System Patcher"
+msgstr "System Patcher"
+
+#: src/user/apps/syspatcher/syspatcher.c:290
+msgid "Disk"
+msgstr "Disque"
+
+#: src/user/apps/syspatcher/syspatcher.c:291
+msgid "System"
+msgstr "Système"
+
+#: src/user/apps/syspatcher/syspatcher.c:292
+msgid "State"
+msgstr "État"
+
+#: src/user/apps/syspatcher/syspatcher.c:308
+msgid "&Log in"
+msgstr "&Connexion"
+
+#: src/user/apps/syspatcher/syspatcher.c:309
+msgid "&Shut down"
+msgstr "&Éteindre"
+
+#: src/user/apps/syspatcher/syspatcher.c:310
+msgid "&Restart"
+msgstr "&Redémarrer"
+
+#: src/user/apps/syspatcher/syspatcher.c:311
+msgid "&Upgrade"
+msgstr "&Mettre à niveau"

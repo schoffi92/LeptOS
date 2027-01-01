@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "name": "tlibbad",
+  "version": "1.0",
+  "type": "library",
+  "title": "Test library (bad)",
+  "description": "libpacktest's library pack that would replace the system's libz.so.1.",
+  "company": "LeptOS project",
+  "files": [
+    { "path": "lib/libz.so.1", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

@@ -1,0 +1,52 @@
+# The tests pack's Polish catalog: intltest's strings (src/user/apps/intltest), three plural forms.
+msgid ""
+msgstr ""
+"Project-Id-Version: intltest\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-15 23:28+0100\n"
+"PO-Revision-Date: 2026-12-15 00:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Polish\n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
+"|| n%100>=20) ? 1 : 2);\n"
+
+#: src/user/apps/intltest/intltest.c:36
+#, c-format
+msgid "%lu file"
+msgid_plural "%lu files"
+msgstr[0] "%lu plik"
+msgstr[1] "%lu pliki"
+msgstr[2] "%lu plików"
+
+#: src/user/apps/intltest/intltest.c:47 src/user/apps/intltest/intltest.c:55
+#: src/user/apps/intltest/intltest.c:69 src/user/apps/intltest/intltest.c:73
+#: src/user/apps/intltest/intltest.c:81 src/user/apps/intltest/intltest.c:91
+msgid "Open"
+msgstr "Otwórz"
+
+#: src/user/apps/intltest/intltest.c:48
+msgid "Not translated"
+msgstr ""
+
+#: src/user/apps/intltest/intltest.c:49
+msgctxt "door"
+msgid "Open"
+msgstr ""
+
+#: src/user/apps/intltest/intltest.c:50
+msgctxt "nothing"
+msgid "Open"
+msgstr ""
+
+#: src/user/apps/intltest/intltest.c:53
+#, c-format
+msgctxt "selection"
+msgid "%lu item"
+msgid_plural "%lu items"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""

@@ -1,0 +1,111 @@
+# LeptOS: French translation of the "tray" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 17:45+0100\n"
+"PO-Revision-Date: 2026-12-16 00:07+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/user/programs/tray/tray.c:112 src/user/programs/tray/tray.c:505
+msgid "no sound"
+msgstr "pas de son"
+
+#. TRANSLATORS: the tray's volume item, short: "vol mute", "vol 80%".
+#: src/user/programs/tray/tray.c:115
+msgid "vol mute"
+msgstr "son coupé"
+
+#: src/user/programs/tray/tray.c:117
+#, c-format
+msgid "vol %u%%"
+msgstr "son %u%%"
+
+#: src/user/programs/tray/tray.c:290
+#, c-format
+msgid ""
+"%s tried %d ports of this computer in a few seconds. The firewall blocked "
+"them."
+msgstr ""
+"%s a essayé %d ports de cet ordinateur en quelques secondes. Le pare-feu les "
+"a bloqués."
+
+#: src/user/programs/tray/tray.c:292
+msgid "A port scan"
+msgstr "Un balayage de ports"
+
+#: src/user/programs/tray/tray.c:292
+msgid "Firewall"
+msgstr "Pare-feu"
+
+#: src/user/programs/tray/tray.c:302
+#, c-format
+msgid "fw %u"
+msgstr "pf %u"
+
+#. TRANSLATORS: the tray's firewall item, short: connections
+#. blocked in the last minutes ("32+": at least that many).
+#: src/user/programs/tray/tray.c:302
+#, c-format
+msgid "fw %u+"
+msgstr "pf %u+"
+
+#. TRANSLATORS: the tray's sign that a program (%s, its name) hears
+#. the microphone. Short.
+#: src/user/programs/tray/tray.c:346
+#, c-format
+msgid "mic: %s"
+msgstr "micro : %s"
+
+#. TRANSLATORS: the same for several programs: how many.
+#: src/user/programs/tray/tray.c:349
+#, c-format
+msgid "mic: %u"
+msgstr "micro : %u"
+
+#. TRANSLATORS: the tray's sign that the microphone is on, but no
+#. program hears it: it is played on the speakers. Short.
+#: src/user/programs/tray/tray.c:353
+msgid "mic: on"
+msgstr "micro : actif"
+
+#. TRANSLATORS: the tray's sign that a program (%s, its name) hears
+#. what is played: a recorder, an effect. Short.
+#: src/user/programs/tray/tray.c:357
+#, c-format
+msgid "hears: %s"
+msgstr "écoute : %s"
+
+#. TRANSLATORS: the same for several programs: how many.
+#: src/user/programs/tray/tray.c:360
+#, c-format
+msgid "hears: %u"
+msgstr "écoute : %u"
+
+#: src/user/programs/tray/tray.c:501 src/user/programs/tray/tray.c:540
+msgid "Volume"
+msgstr "Volume"
+
+#: src/user/programs/tray/tray.c:510
+msgid "mute"
+msgstr "muet"
+
+#: src/user/programs/tray/tray.c:523
+msgid "Mute"
+msgstr "Couper"
+
+#: src/user/programs/tray/tray.c:523
+msgid "Unmute"
+msgstr "Rétablir"
+
+#: src/user/programs/tray/tray.c:531
+msgid "Mixer..."
+msgstr "Mixeur..."

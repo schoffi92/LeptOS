@@ -1,0 +1,184 @@
+# LeptOS: Hungarian translation of the "settings" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 22:03+0100\n"
+"PO-Revision-Date: 2026-12-18 04:30+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/settings/settings.c:49
+msgid "Appearance"
+msgstr "Megjelenés"
+
+#: src/user/apps/settings/settings.c:50
+msgid "The theme, colours and font of the desktop, and the language."
+msgstr "Az asztal témája, színei és betűtípusa, valamint a nyelv."
+
+#: src/user/apps/settings/settings.c:51
+msgid "Display"
+msgstr "Kijelző"
+
+#: src/user/apps/settings/settings.c:52
+msgid ""
+"The screen's resolution, and how soon the screen locks when you are away."
+msgstr ""
+"A képernyő felbontása, és hogy távollétében mennyi idő múlva zárolódik."
+
+#: src/user/apps/settings/settings.c:53
+msgid "Keyboard and Mouse"
+msgstr "Billentyűzet és egér"
+
+#: src/user/apps/settings/settings.c:54
+msgid "The keyboard layout, the mouse's speed and its primary button."
+msgstr "A billentyűzetkiosztás, az egér sebessége és elsődleges gombja."
+
+#: src/user/apps/settings/settings.c:55
+msgid "Game Controllers"
+msgstr "Játékvezérlők"
+
+#: src/user/apps/settings/settings.c:56
+msgid ""
+"Game pads: a live test, dead zones, calibration, the buttons' layout, rumble."
+msgstr ""
+"Játékvezérlők: élő teszt, holtzónák, kalibrálás, a gombok kiosztása, rezgés."
+
+#: src/user/apps/settings/settings.c:57
+msgid "Sound"
+msgstr "Hang"
+
+#: src/user/apps/settings/settings.c:58
+msgid "The volume of the whole system and of each app."
+msgstr "Az egész rendszer és az egyes alkalmazások hangereje."
+
+#: src/user/apps/settings/settings.c:59
+msgid "Sound Links"
+msgstr "Hangkapcsolatok"
+
+#: src/user/apps/settings/settings.c:60
+msgid ""
+"Which sound goes where: programs, effects, the microphone and the speakers."
+msgstr ""
+"Melyik hang hová megy: programok, effektek, a mikrofon és a hangszórók."
+
+#: src/user/apps/settings/settings.c:61
+msgid "Network"
+msgstr "Hálózat"
+
+#: src/user/apps/settings/settings.c:62
+msgid "The network connection: its address, and DHCP or a fixed address."
+msgstr "A hálózati kapcsolat: a címe, és DHCP vagy rögzített cím."
+
+#: src/user/apps/settings/settings.c:63
+msgid "Date and Time"
+msgstr "Dátum és idő"
+
+#: src/user/apps/settings/settings.c:64
+msgid "The time zone, the clock's format, and setting the time."
+msgstr "Az időzóna, az óra formátuma és az idő beállítása."
+
+#: src/user/apps/settings/settings.c:65
+msgid "Printers"
+msgstr "Nyomtatók"
+
+#: src/user/apps/settings/settings.c:66
+msgid "The printers on your network, the usual one, a test page, and the jobs."
+msgstr "A hálózat nyomtatói, a szokásos, tesztoldal és a feladatok."
+
+#: src/user/apps/settings/settings.c:67
+msgid "Users"
+msgstr "Felhasználók"
+
+#: src/user/apps/settings/settings.c:68
+msgid "The people who use this computer: their accounts and passwords."
+msgstr "A számítógép használói: fiókjaik és jelszavaik."
+
+#: src/user/apps/settings/settings.c:69
+msgid "Disks"
+msgstr "Lemezek"
+
+#: src/user/apps/settings/settings.c:70
+msgid "Disks and partitions: new partitions, formatting, mounting."
+msgstr "Lemezek és partíciók: új partíciók, formázás, csatolás."
+
+#: src/user/apps/settings/settings.c:71
+msgid "Daemons"
+msgstr "Démonok"
+
+#: src/user/apps/settings/settings.c:72
+msgid ""
+"The system's daemons: start, stop, pause them, whether they start at boot, "
+"their logs."
+msgstr ""
+"A rendszer démonjai: indítás, leállítás, szüneteltetés, indulás a "
+"rendszerrel, naplók."
+
+#: src/user/apps/settings/settings.c:73
+msgid "Firewall"
+msgstr "Tűzfal"
+
+#: src/user/apps/settings/settings.c:74
+msgid ""
+"Which connections may come in and go out: on or off, the rules, recent "
+"blocks."
+msgstr ""
+"Mely kapcsolatok jöhetnek be és mehetnek ki: be- és kikapcsolás, a "
+"szabályok, a legutóbbi tiltások."
+
+#: src/user/apps/settings/settings.c:75
+msgid "Apps"
+msgstr "Alkalmazások"
+
+#: src/user/apps/settings/settings.c:76
+msgid "The installed apps: start, install and remove them."
+msgstr "A telepített alkalmazások: indítás, telepítés és eltávolítás."
+
+#: src/user/apps/settings/settings.c:77
+msgid "System Update"
+msgstr "Rendszerfrissítés"
+
+#: src/user/apps/settings/settings.c:78
+msgid ""
+"System patches: apply one, undo the last, and the keys they are signed with."
+msgstr ""
+"Rendszerjavítások: alkalmazás, az utolsó visszavonása, és az aláíró kulcsok."
+
+#: src/user/apps/settings/settings.c:79
+msgid "Hardware Report"
+msgstr "Hardverjelentés"
+
+#: src/user/apps/settings/settings.c:80
+msgid ""
+"A report on this computer's hardware, onto a USB stick: for when LeptOS does "
+"not work well on it."
+msgstr ""
+"Jelentés a számítógép hardveréről egy USB-kulcsra: arra az esetre, ha a "
+"LeptOS nem működik jól rajta."
+
+#: src/user/apps/settings/settings.c:143
+msgid "(no settings panels)"
+msgstr "(nincsenek beállításpanelek)"
+
+#: src/user/apps/settings/settings.c:156
+#, c-format
+msgid "Could not start %s: %s."
+msgstr "A(z) %s nem indítható: %s."
+
+#: src/user/apps/settings/settings.c:172
+msgid "Settings: too many panels for its window."
+msgstr "Beállítások: túl sok panel az ablakhoz."
+
+#: src/user/apps/settings/settings.ui:14
+msgid "Settings"
+msgstr "Beállítások"
+
+#: src/user/apps/settings/settings.ui:112
+msgid "Open"
+msgstr "Megnyitás"

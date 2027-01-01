@@ -1,0 +1,11 @@
+{
+    "name": "LeptOS",
+    "version": 1,
+    "pi": 3.14,
+    "huge": 1e300,
+    "negative_zero": -0,
+    "big_integer": 9007199254740993,
+    "mascot": "rat é 🐀",
+    "features": ["desktop", "ratfs", "posix"],
+    "drive": { "block_size": 4096, "directories": true, "permissions": null }
+}

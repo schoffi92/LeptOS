@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "name": "sdldemo",
+  "version": "1.0",
+  "title": "SDL Demo",
+  "title[hu]": "SDL-bemutató",
+  "title[de]": "SDL-Demo",
+  "title[fr]": "Démo SDL",
+  "description": "Balls bouncing in a resizable window, with a beep on each bounce: a small SDL 2 program (libSDL2.so).",
+  "description[hu]": "Pattogó labdák átméretezhető ablakban, minden pattanásnál egy sípszóval: egy kis SDL 2 program (libSDL2.so).",
+  "description[de]": "Hüpfende Bälle in einem größenveränderbaren Fenster, mit einem Piep bei jedem Aufprall: ein kleines SDL-2-Programm (libSDL2.so).",
+  "description[fr]": "Des balles qui rebondissent dans une fenêtre redimensionnable, avec un bip à chaque rebond : un petit programme SDL 2 (libSDL2.so).",
+  "company": "LeptOS project",
+  "type": "native-app",
+  "entry": {
+    "exec": "bin/sdldemo",
+    "args": []
+  },
+  "files": [
+    { "path": "bin/sdldemo", "mode": "0755", "uid": 0, "gid": 0 },
+    { "path": "share/applications/SDLDemo.desktop", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

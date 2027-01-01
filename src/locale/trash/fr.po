@@ -1,0 +1,39 @@
+# LeptOS: French translation of the "trash" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-16 00:38+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/user/programs/trash/trash.c:133
+#, c-format
+msgid "Trash  (%d item)"
+msgid_plural "Trash  (%d items)"
+msgstr[0] "Corbeille  (%d élément)"
+msgstr[1] "Corbeille  (%d éléments)"
+
+#: src/user/programs/trash/trash.c:142
+msgid "(empty)"
+msgstr "(vide)"
+
+#: src/user/programs/trash/trash.c:164
+msgid "Empty the trash for good? Press E again"
+msgstr "Vider la corbeille pour de bon ? Appuyez encore sur E"
+
+#: src/user/programs/trash/trash.c:168
+msgid "E: empty all   Del: delete item"
+msgstr "E : tout vider   Del : supprimer l'élément"
+
+#: src/user/programs/trash/trash.c:177
+msgid "Trash"
+msgstr "Corbeille"

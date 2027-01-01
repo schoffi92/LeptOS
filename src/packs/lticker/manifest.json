@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "name": "lticker",
+  "version": "1.0",
+  "title": "Lua Ticker",
+  "description": "The example Lua daemon: a line in its log every few seconds, and one for each start, pause, resume and stop.",
+  "company": "LeptOS project",
+  "type": "lua-daemon",
+  "entry": { "script": "share/lticker/lticker.lua", "args": ["5"] },
+  "lua": {
+    "version": "5.5",
+    "modules": { "daemon": "1.0" }
+  },
+  "service": { "user": "guest", "enable": true, "restart": "on-failure" },
+  "files": [
+    { "path": "share/lticker/lticker.lua", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

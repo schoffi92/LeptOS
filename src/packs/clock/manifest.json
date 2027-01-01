@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "name": "clock",
+  "version": "1.0",
+  "title": "Clock",
+  "title[hu]": "Óra",
+  "title[de]": "Uhr",
+  "title[fr]": "Horloge",
+  "description": "A desktop clock: the time, the date and how long the system has been up.",
+  "description[hu]": "Asztali óra: az idő, a dátum és hogy mióta fut a rendszer.",
+  "description[de]": "Eine Desktop-Uhr: Uhrzeit, Datum und wie lange das System schon läuft.",
+  "description[fr]": "Une horloge de bureau : l'heure, la date et depuis quand le système tourne.",
+  "company": "LeptOS project",
+  "type": "native-app",
+  "entry": {
+    "exec": "bin/clock",
+    "args": []
+  },
+  "files": [
+    { "path": "bin/clock", "mode": "0755", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

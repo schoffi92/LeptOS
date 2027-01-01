@@ -1,0 +1,6 @@
+# The sources of the calendar pack's domain, "calendar" (mk/locale.mk).
+src/user/apps/calendar/calendar.c
+src/user/apps/calendar/edit.c
+src/user/apps/calendar/views.c
+src/user/lib/pimui/pimui.c
+src/user/apps/pimd/pimd.c

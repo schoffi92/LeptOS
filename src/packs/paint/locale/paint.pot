@@ -1,0 +1,178 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the LeptOS package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/programs/winpaint/winpaint.c:65
+msgid "Brush"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:66
+msgid "Eraser"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:67
+msgid "Fill"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:68
+msgid "Rect"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:69
+msgid "Circle"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:70
+msgid "Path"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:88
+msgid "Open"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:88
+msgid "Save"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:89
+msgid "Close"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:92
+msgid "Copy"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:92
+msgid "Paste"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:93
+msgid "Clear"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:93
+msgid "Ink"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:99
+msgid "Custom..."
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:104
+msgid "File"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:105
+msgid "Edit"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:106
+msgid "Image"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:750
+msgid "picture"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:752
+#: src/user/programs/winpaint/winpaint.c:774
+msgid "dialog error"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:752
+msgid "save cancelled"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:755
+#, c-format
+msgid "save failed %d"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:756
+msgid "Could not save the image to that file."
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:757
+msgid "saved"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:766
+msgid "The picture has changes that are not saved. Go on without saving them?"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:774
+msgid "load cancelled"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:777
+#, c-format
+msgid "load failed %d"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:778
+msgid "Could not open that image file."
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:779
+msgid "loaded"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:779
+msgid "too large: only a part was loaded"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:798
+msgid "copied"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:798
+msgid "not copied"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:809
+msgid "no picture to paste"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:855
+msgid "pasted"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:855
+msgid "pasted, made smaller to fit"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:959
+msgid "Canvas size (W x H):"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:965
+msgid "resized"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:975
+msgid "cleared"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:977
+msgid "ink set"
+msgstr ""
+
+#: src/user/programs/winpaint/winpaint.c:1088
+#, c-format
+msgid "Paint %lu"
+msgstr ""

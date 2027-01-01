@@ -1,0 +1,128 @@
+# LeptOS: Hungarian translation of the "mdedit" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-16 01:04+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/mdedit/mdedit.c:520
+msgid "Heading 1..."
+msgstr "1. címsor..."
+
+#: src/user/apps/mdedit/mdedit.c:521
+msgid "Heading 2..."
+msgstr "2. címsor..."
+
+#: src/user/apps/mdedit/mdedit.c:522
+msgid "Heading 3..."
+msgstr "3. címsor..."
+
+#: src/user/apps/mdedit/mdedit.c:523
+msgid "Heading 4-6..."
+msgstr "4-6. címsor..."
+
+#: src/user/apps/mdedit/mdedit.c:524
+msgid "Paragraph..."
+msgstr "Bekezdés..."
+
+#: src/user/apps/mdedit/mdedit.c:525
+msgid "List item..."
+msgstr "Listaelem..."
+
+#: src/user/apps/mdedit/mdedit.c:526
+msgid "Numbered..."
+msgstr "Számozott..."
+
+#: src/user/apps/mdedit/mdedit.c:527
+msgid "Quote..."
+msgstr "Idézet..."
+
+#: src/user/apps/mdedit/mdedit.c:528
+msgid "Code / table..."
+msgstr "Kód / táblázat..."
+
+#: src/user/apps/mdedit/mdedit.c:529
+msgid "Reset to defaults"
+msgstr "Alapértékek visszaállítása"
+
+#: src/user/apps/mdedit/mdedit.c:750 src/user/apps/mdedit/mdedit.c:865
+msgid "untitled"
+msgstr "névtelen"
+
+#: src/user/apps/mdedit/mdedit.c:854 src/user/apps/mdedit/mdedit.c:1023
+msgid "Could not open that file."
+msgstr "A fájl nem nyitható meg."
+
+#: src/user/apps/mdedit/mdedit.c:867
+msgid "Could not save to that location."
+msgstr "Erre a helyre nem lehet menteni."
+
+#: src/user/apps/mdedit/mdedit.c:876
+msgid "Could not save. Try Save As."
+msgstr "A mentés nem sikerült. Próbálja a Mentés másként parancsot."
+
+#: src/user/apps/mdedit/mdedit.c:883
+msgid "The document has unsaved changes. Close it anyway?"
+msgstr "A dokumentumban nem mentett változások vannak. Mégis bezárja?"
+
+#: src/user/apps/mdedit/mdedit.c:963
+msgid "Markdown Editor"
+msgstr "Markdown-szerkesztő"
+
+#: src/user/apps/mdedit/mdedit.c:983
+msgid "New"
+msgstr "Új"
+
+#: src/user/apps/mdedit/mdedit.c:984
+msgid "Open..."
+msgstr "Megnyitás..."
+
+#: src/user/apps/mdedit/mdedit.c:985
+msgid "Save"
+msgstr "Mentés"
+
+#: src/user/apps/mdedit/mdedit.c:986
+msgid "Save As..."
+msgstr "Mentés másként..."
+
+#: src/user/apps/mdedit/mdedit.c:988
+msgid "Quit"
+msgstr "Kilépés"
+
+#: src/user/apps/mdedit/mdedit.c:989
+msgid "File"
+msgstr "Fájl"
+
+#: src/user/apps/mdedit/mdedit.c:992
+msgid "Editor"
+msgstr "Szerkesztő"
+
+#: src/user/apps/mdedit/mdedit.c:993
+msgid "Preview"
+msgstr "Előnézet"
+
+#: src/user/apps/mdedit/mdedit.c:999
+msgid "Refresh"
+msgstr "Frissítés"
+
+#: src/user/apps/mdedit/mdedit.c:1000
+msgid "View"
+msgstr "Nézet"
+
+#: src/user/apps/mdedit/mdedit.c:1003
+msgid "Live preview"
+msgstr "Élő előnézet"
+
+#: src/user/apps/mdedit/mdedit.c:1011
+msgid "Settings"
+msgstr "Beállítások"

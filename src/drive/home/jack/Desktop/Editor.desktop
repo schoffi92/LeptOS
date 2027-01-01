@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Editor
+Name[hu]=Szerkesztő
+Name[de]=Editor
+Name[fr]=Éditeur
+Exec=applaunch edit
+Icon=edit

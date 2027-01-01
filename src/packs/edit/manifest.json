@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "name": "edit",
+  "version": "2.0",
+  "title": "Text Editor",
+  "title[hu]": "Szövegszerkesztő",
+  "title[de]": "Texteditor",
+  "title[fr]": "Éditeur de texte",
+  "description": "A text editor in the terminal: selection, the clipboard, undo and redo, find and replace, go to line, line numbers, and colours for Lua, C, shell, Markdown and JSON. Written in Lua.",
+  "description[hu]": "Szövegszerkesztő a terminálban: kijelölés, vágólap, visszavonás és újra, keresés és csere, ugrás sorra, sorszámok, színezés Lua, C, shell, Markdown és JSON fájlokhoz. Luában írva.",
+  "description[de]": "Ein Texteditor im Terminal: Auswahl, Zwischenablage, Rückgängig und Wiederholen, Suchen und Ersetzen, Gehe zu Zeile, Zeilennummern und Farben für Lua, C, Shell, Markdown und JSON. In Lua geschrieben.",
+  "description[fr]": "Un éditeur de texte dans le terminal : sélection, presse-papiers, annuler et rétablir, rechercher et remplacer, aller à la ligne, numéros de ligne, couleurs pour Lua, C, shell, Markdown et JSON. Écrit en Lua.",
+  "company": "LeptOS project",
+  "type": "lua-app",
+  "terminal": true,
+  "entry": {
+    "script": "share/edit/edit.lua",
+    "args": []
+  },
+  "file_types": [".txt", ".md", ".lua", ".c", ".h", ".json", ".xml", ".ui", ".css", ".conf", ".ini", ".cfg", ".log", ".csv", ".sh", ".desktop", ".py", ".js", ".mk", ".yml", ".yaml", ".toml", ".po", ".pot"],
+  "lua": {
+    "version": "5.5",
+    "modules": { "term": "1.1", "gfx": "1.1", "sys": "1.4" }
+  },
+  "files": [
+    { "path": "share/edit/edit.lua", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

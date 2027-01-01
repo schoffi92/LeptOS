@@ -1,0 +1,210 @@
+# LeptOS: French translation of the "installer" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 16:21+0100\n"
+"PO-Revision-Date: 2026-12-16 00:07+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/user/programs/installer/installer.c:255
+msgid "No disks found."
+msgstr "Aucun disque trouvé."
+
+#: src/user/programs/installer/installer.c:255
+msgid "Pick the disk to install on."
+msgstr "Choisissez le disque où installer."
+
+#: src/user/programs/installer/installer.c:264
+msgid "Installed. Remove the ISO or USB stick, then restart."
+msgstr "Installé. Retirez l'ISO ou la clé USB, puis redémarrez."
+
+#: src/user/programs/installer/installer.c:265
+msgid "The installation did not finish (see above)."
+msgstr "L'installation n'est pas terminée (voir ci-dessus)."
+
+#: src/user/programs/installer/installer.c:285
+msgid "No sudo service or terminal service."
+msgstr "Pas de service sudo ni de service terminal."
+
+#: src/user/programs/installer/installer.c:300
+msgid "Asking for your password..."
+msgstr "Demande de votre mot de passe..."
+
+#: src/user/programs/installer/installer.c:307
+msgid "The sudo service failed."
+msgstr "Le service sudo a échoué."
+
+#: src/user/programs/installer/installer.c:308
+msgid "Only members of wheel may install."
+msgstr "Seuls les membres de wheel peuvent installer."
+
+#: src/user/programs/installer/installer.c:309
+msgid "Wrong password."
+msgstr "Mot de passe incorrect."
+
+#: src/user/programs/installer/installer.c:310
+msgid "Cancelled."
+msgstr "Annulé."
+
+#: src/user/programs/installer/installer.c:311
+msgid "leptinstall could not be started."
+msgstr "Impossible de lancer leptinstall."
+
+#: src/user/programs/installer/installer.c:331
+msgid "Reading the disks..."
+msgstr "Lecture des disques..."
+
+#: src/user/programs/installer/installer.c:332
+msgid "Installing. Do not switch the computer off."
+msgstr "Installation en cours. N'éteignez pas l'ordinateur."
+
+#: src/user/programs/installer/installer.c:393
+msgid "The computer's name:"
+msgstr "Nom de l'ordinateur :"
+
+#: src/user/programs/installer/installer.c:399
+msgid ""
+"The computer's name can have letters, digits and hyphens, at most 63, and no "
+"hyphen at either end."
+msgstr ""
+"Le nom de l'ordinateur peut contenir des lettres, des chiffres et des traits "
+"d'union, 63 au plus, sans trait d'union au début ni à la fin."
+
+#: src/user/programs/installer/installer.c:414
+#, c-format
+msgid ""
+"Install LeptOS on %s? Its boot partition is written anew; the files on the "
+"disk are kept."
+msgstr ""
+"Installer LeptOS sur %s ? Sa partition de démarrage est réécrite ; les "
+"fichiers du disque sont conservés."
+
+#: src/user/programs/installer/installer.c:422
+msgid "In use: restart with \"LeptOS from RAM, disks untouched\"."
+msgstr "Utilisé : redémarrez avec « LeptOS from RAM, disks untouched »."
+
+#: src/user/programs/installer/installer.c:428
+#, c-format
+msgid "Type %lu to erase %s:"
+msgstr "Tapez %lu pour effacer %s :"
+
+#: src/user/programs/installer/installer.c:440
+#, c-format
+msgid "That is not %s's size: nothing was done."
+msgstr "Ce n'est pas la taille de %s : rien n'a été fait."
+
+#: src/user/programs/installer/installer.c:491
+msgid "Apps to install (click to leave one out):"
+msgstr "Applications à installer (cliquez pour en exclure une) :"
+
+#: src/user/programs/installer/installer.c:534
+#, c-format
+msgid "%d of %d apps, %s"
+msgstr "%d applications sur %d, %s"
+
+#: src/user/programs/installer/installer.c:541
+#: src/user/programs/installer/installer.c:550
+msgid "ERASED: everything on it is lost, then LeptOS is copied onto it."
+msgstr "EFFACÉ : tout son contenu est perdu, puis LeptOS y est copié."
+
+#: src/user/programs/installer/installer.c:543
+msgid "LeptOS is on it (MBR, BIOS only): it is updated; files stay."
+msgstr ""
+"LeptOS y est (MBR, BIOS seulement) : il est mis à jour ; les fichiers "
+"restent."
+
+#: src/user/programs/installer/installer.c:545
+msgid "LeptOS is on it: its boot partition and GRUB are written; files stay."
+msgstr ""
+"LeptOS y est : sa partition de démarrage et GRUB sont écrits ; les fichiers "
+"restent."
+
+#: src/user/programs/installer/installer.c:547
+msgid ""
+"The running system uses it: restart \"from RAM, disks untouched\" first."
+msgstr ""
+"Le système en cours l'utilise : redémarrez d'abord « from RAM, disks "
+"untouched »."
+
+#: src/user/programs/installer/installer.c:549
+msgid "It is blank: it is laid out and LeptOS copied onto it."
+msgstr "Il est vierge : il est partitionné et LeptOS y est copié."
+
+#: src/user/programs/installer/installer.c:558
+#: src/user/programs/installer/installer.c:710
+msgid "Install LeptOS"
+msgstr "Installer LeptOS"
+
+#: src/user/programs/installer/installer.c:559
+msgid "Copies this system to a disk, so the computer starts it alone."
+msgstr "Copie ce système sur un disque, pour que l'ordinateur le démarre seul."
+
+#: src/user/programs/installer/installer.c:565
+msgid "Reading the disks needs your password (sudo)."
+msgstr "La lecture des disques demande votre mot de passe (sudo)."
+
+#: src/user/programs/installer/installer.c:566
+msgid "Booted from the ISO, a blank disk is laid out already;"
+msgstr "Démarré depuis l'ISO, un disque vierge est déjà partitionné ;"
+
+#: src/user/programs/installer/installer.c:567
+msgid "installing then adds what starts it (GRUB)."
+msgstr "l'installation ajoute ensuite ce qui le démarre (GRUB)."
+
+#: src/user/programs/installer/installer.c:568
+msgid "The disk starts with UEFI or with a BIOS (legacy, CSM)."
+msgstr "Le disque démarre avec l’UEFI ou avec un BIOS (legacy, CSM)."
+
+#: src/user/programs/installer/installer.c:569
+msgid "With UEFI, turn Secure Boot off in the firmware setup:"
+msgstr ""
+"Avec l’UEFI, désactivez Secure Boot dans la configuration du firmware :"
+
+#: src/user/programs/installer/installer.c:570
+msgid "LeptOS is not signed, and the firmware would refuse it."
+msgstr "LeptOS n’est pas signé, et le firmware le refuserait."
+
+#: src/user/programs/installer/installer.c:583
+msgid " (in use)"
+msgstr " (utilisé)"
+
+#: src/user/programs/installer/installer.c:592
+msgid "Erase it and install fresh (files, apps and accounts on it are lost)"
+msgstr "Effacer et réinstaller (fichiers, applications et comptes seront perdus)"
+
+#: src/user/programs/installer/installer.c:604
+msgid "Computer name:"
+msgstr "Nom de l'ordinateur :"
+
+#: src/user/programs/installer/installer.c:614
+msgid "click to change"
+msgstr "cliquez pour modifier"
+
+#: src/user/programs/installer/installer.c:619
+msgid "stays as it is on that disk"
+msgstr "reste tel quel sur ce disque"
+
+#: src/user/programs/installer/installer.c:634
+msgid "The first start then asks for your name and a password."
+msgstr "Le premier démarrage demande ensuite votre nom et un mot de passe."
+
+#: src/user/programs/installer/installer.c:643
+msgid "Find disks"
+msgstr "Chercher les disques"
+
+#: src/user/programs/installer/installer.c:645
+msgid "Install"
+msgstr "Installer"
+
+#: src/user/programs/installer/installer.c:647
+msgid "Close"
+msgstr "Fermer"

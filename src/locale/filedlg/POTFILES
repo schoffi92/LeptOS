@@ -1,0 +1,2 @@
+# The sources of the "filedlg" domain (mk/locale.mk).
+src/user/programs/filedlg/filedlg.c

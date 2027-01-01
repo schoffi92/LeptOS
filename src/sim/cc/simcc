@@ -1,0 +1,138 @@
+#!/bin/sh
+# simcc - compile a Lua C module for the LeptOS simulator on this PC
+# (leptos-cc --sim; docs/simulator.md, "Modules in C").
+#
+#   leptos-cc --sim -shared -o build/sim/linux/fast.so csrc/fast.c
+#   leptos-cc --sim -c -o build/a.o csrc/a.c     an object, for the above
+#
+# With this machine's gcc (or MinGW-w64's, for the Windows simulator),
+# against its own C library's headers and Lua's. Then every name that is
+# LeptOS's in the simulator gets its name there (fopen: lx_fopen;
+# rename.txt), so the module opens the simulated machine's files, not the
+# PC's. What the module takes from the simulator's Lua (exports.txt) goes
+# through a table, filled in when it is loaded (src/sim/lua/simdl.c).
+#
+# This folder is made by mkcc.sh, one for each host (the file "host").
+set -e
+
+HERE=$(cd "$(dirname "$0")" && pwd)
+host=$(cat "$HERE/host")
+BASE="-std=gnu11 -O2 -fPIC -fno-strict-aliasing -D__LeptOS__ -D__LEPTOS_SIM__ -D__NO_INLINE__ \
+ -U_FORTIFY_SOURCE -D_FORTIFY_SOURCE=0"
+if [ "$host" = windows ]; then
+    CC=${SIM_CC:-x86_64-w64-mingw32-gcc} OBJCOPY=x86_64-w64-mingw32-objcopy NM=x86_64-w64-mingw32-nm
+    BASE="$BASE -DNO_OLDNAMES -D_WIN32_WINNT=0x0A00 -D__USE_MINGW_ANSI_STDIO=1 \
+ -fno-builtin-printf -fno-builtin-fprintf -fno-builtin-vprintf -fno-builtin-vfprintf -fno-builtin-puts \
+ -fno-builtin-putchar -fno-builtin-fputs -fno-builtin-fputc -fno-builtin-fwrite"
+else
+    CC=${SIM_CC:-gcc} OBJCOPY=objcopy NM=nm
+fi
+command -v "$CC" > /dev/null || { echo "leptos-cc --sim: no $CC on this machine$(
+    [ "$host" = windows ] && echo " (the Windows simulator's modules need MinGW-w64: apt install gcc-mingw-w64-x86-64)")" >&2; exit 1; }
+
+quote() { printf " '%s'" "$(printf '%s' "$1" | sed "s/'/'\\\\''/g")"; }
+fail() { echo "leptos-cc --sim: $1" >&2; exit 2; }
+
+out= shared=0 compile=0 cflags= inputs= n=0
+while [ $# -gt 0 ]; do
+    case $1 in
+        -o) [ $# -ge 2 ] || fail "-o needs a name"; out=$2; shift ;;
+        -o*) out=${1#-o} ;;
+        -c) compile=1 ;;
+        -shared) shared=1 ;;
+        -MT|-MF|-MQ|-I|-D|-U|-include|-imacros|-isystem|-iquote|-idirafter|-x)
+            [ $# -ge 2 ] || fail "$1 needs a value"
+            cflags="$cflags$(quote "$1")$(quote "$2")"; shift ;;
+        -Wl,*|-rdynamic|-pthread|-lm|-lpthread|-ldl|-lrt|-lc|-llua) ;;
+        -Xlinker|-L) shift ;;
+        -L*) ;;
+        -l*) fail "the simulator's Lua gives a module Lua and the C library only, not $1" ;;
+        *.c|*.o|*.a) [ -f "$1" ] || fail "no such file: $1"
+             inputs="$inputs$(quote "$1")"; n=$((n + 1)) ;;
+        *.so|*.so.*) fail "a module cannot use a library of its own here: $1" ;;
+        -*) cflags="$cflags$(quote "$1")" ;;
+        *) fail "what is '$1'? (a .c, .o or .a file, or an option)" ;;
+    esac
+    shift
+done
+[ $n -gt 0 ] || fail "no source file"
+[ $compile = 1 ] || [ $shared = 1 ] || fail "only Lua modules: -shared (or -c)"
+
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+
+# compile <source> <object>
+compile() {
+    if ! eval "\"\$CC\" $BASE -isystem \"\$HERE/include\" $cflags -c \"\$1\" -o \"\$2\"" 2> "$tmp/err"; then
+        cat "$tmp/err" >&2
+        ! grep -q 'fatal error: .*: No such file' "$tmp/err" ||
+            echo "leptos-cc --sim: a module has Lua's and the C library's headers here, not LeptOS's other libraries'" >&2
+        exit 1
+    fi
+    cat "$tmp/err" >&2
+    "$OBJCOPY" --redefine-syms="$HERE/rename.txt" "$2"
+}
+
+if [ $compile = 1 ]; then
+    [ -z "$out" ] || [ $n -eq 1 ] || fail "-c -o takes one source file"
+    eval "set -- $inputs"
+    for s in "$@"; do
+        compile "$s" "${out:-$(basename "${s%.c}").o}"
+    done
+    exit 0
+fi
+[ -n "$out" ] || fail "-shared needs -o name.so"
+
+eval "set -- $inputs"
+i=0
+objects=
+for s in "$@"; do
+    i=$((i + 1))
+    case $s in
+        *.c) compile "$s" "$tmp/$i.o"; objects="$objects$(quote "$tmp/$i.o")" ;;
+        *.a) "$OBJCOPY" --redefine-syms="$HERE/rename.txt" "$s" "$tmp/$i.a"; objects="$objects$(quote "$tmp/$i.a")" ;;
+        *)   objects="$objects$(quote "$s")" ;;
+    esac
+done
+
+# The table (simdl.h): a jump for each function taken, and a place for each
+# variable, under the names the objects ask for.
+eval "\"\$NM\" -g $objects" 2> /dev/null | awk -v elf="$([ "$host" = windows ] || echo 1)" -v exports="$HERE/exports.txt" '
+    BEGIN { while ((getline line < exports) > 0) { split(line, a, " "); kind[a[1]] = a[2] } }
+    NF == 2 && $1 == "U" { want[$2] = 1 }
+    NF == 3 { have[$3] = 1 }
+    function label(s) { print "\t.globl " s; if (elf) print "\t.hidden " s; print s ":" }
+    END {
+        print "\t.text"
+        for (s in want) if ((s in kind) && !(s in have)) {
+            list[++n] = s
+            if (kind[s] == "T") { label(s); print "\tjmp *simdl_slot_" n "(%rip)" }
+        }
+        print (elf ? "\t.section .data.rel,\"aw\"" : "\t.data")
+        print "\t.balign 8"
+        for (i = 1; i <= n; i++) {
+            if (kind[list[i]] == "D") label(list[i])
+            print "simdl_slot_" i ": .quad 0"
+        }
+        print "\t.globl leptos_sim_imports\nleptos_sim_imports:\n\t.quad 1"
+        for (i = 1; i <= n; i++)
+            print "\t.quad simdl_name_" i ", simdl_slot_" i ", " (kind[list[i]] == "D" ? 1 : 0)
+        print "\t.quad 0, 0, 0"
+        for (i = 1; i <= n; i++) print "simdl_name_" i ": .asciz \"" list[i] "\""
+        if (elf) print "\t.section .note.GNU-stack,\"\",@progbits"
+    }' > "$tmp/imports.s"
+"$CC" -c -o "$tmp/imports.o" "$tmp/imports.s"
+
+if [ "$host" = windows ]; then
+    link="-shared -static"
+else
+    link="-shared -Wl,-z,defs -Wl,-z,now -Wl,-z,relro"
+fi
+if ! eval "\"\$CC\" $link -o \"\$out\" $objects \"\$tmp/imports.o\" -lm -lpthread" 2> "$tmp/err"; then
+    cat "$tmp/err" >&2
+    rm -f "$out"
+    ! grep -q 'undefined reference' "$tmp/err" ||
+        echo "leptos-cc --sim: a module can call Lua and the C library here, not LeptOS's other libraries" >&2
+    exit 1
+fi
+cat "$tmp/err" >&2

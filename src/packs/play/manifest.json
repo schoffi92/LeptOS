@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "name": "play",
+  "version": "1.0",
+  "title": "play (audio player)",
+  "title[hu]": "play (hanglejátszó)",
+  "title[de]": "play (Audioplayer)",
+  "title[fr]": "play (lecteur audio)",
+  "description": "Plays sound files (WAV, MP3, FLAC, Ogg Vorbis) from the terminal.",
+  "description[hu]": "Hangfájlokat játszik le (WAV, MP3, FLAC, Ogg Vorbis) a terminálból.",
+  "description[de]": "Spielt Audiodateien (WAV, MP3, FLAC, Ogg Vorbis) im Terminal ab.",
+  "description[fr]": "Lit des fichiers audio (WAV, MP3, FLAC, Ogg Vorbis) depuis le terminal.",
+  "company": "LeptOS project",
+  "type": "native-app",
+  "terminal": true,
+  "entry": {
+    "exec": "bin/play",
+    "args": []
+  },
+  "file_types": [".wav", ".mp3", ".flac", ".ogg", ".oga"],
+  "files": [
+    { "path": "bin/play", "mode": "0755", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

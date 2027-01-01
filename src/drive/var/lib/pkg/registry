@@ -1,0 +1,33 @@
+# Installed application packs -- managed by regd and pkg.
+# <name> <version> <type> <mountpoint> <packfile>
+# The packs that come with the system: GRUB loads each one from the ISO as
+# a boot module (/proc/boot/<name>.lapp; mk/iso.mk makes the module lines
+# from this list). pkg install puts a pack in /var/lib/pkg instead.
+doom 1.9 native-app /apps/doom /proc/boot/doom.lapp
+greet 1.0 native-app /apps/greet /proc/boot/greet.lapp
+mdedit 1.0 native-app /apps/mdedit /proc/boot/mdedit.lapp
+docview 1.0 native-app /apps/docview /proc/boot/docview.lapp
+sheet 1.0 native-app /apps/sheet /proc/boot/sheet.lapp
+mail 1.0 native-app /apps/mail /proc/boot/mail.lapp
+calendar 1.0 native-app /apps/calendar /proc/boot/calendar.lapp
+contacts 1.0 native-app /apps/contacts /proc/boot/contacts.lapp
+calc 1.0 lua-app /apps/calc /proc/boot/calc.lapp
+epubreader 1.0 lua-app /apps/epubreader /proc/boot/epubreader.lapp
+edit 2.0 lua-app /apps/edit /proc/boot/edit.lapp
+leptgp 1.0 lua-app /apps/leptgp /proc/boot/leptgp.lapp
+jukebox 1.1 lua-app /apps/jukebox /proc/boot/jukebox.lapp
+imageview 1.0 lua-app /apps/imageview /proc/boot/imageview.lapp
+archives 1.0 lua-app /apps/archives /proc/boot/archives.lapp
+clock 1.0 native-app /apps/clock /proc/boot/clock.lapp
+paint 1.0 native-app /apps/paint /proc/boot/paint.lapp
+monitor 1.0 native-app /apps/monitor /proc/boot/monitor.lapp
+sysmon 1.0 native-app /apps/sysmon /proc/boot/sysmon.lapp
+play 1.0 native-app /apps/play /proc/boot/play.lapp
+tests 1.0 native-app /apps/tests /proc/boot/tests.lapp
+links 2.30 native-app /apps/links /proc/boot/links.lapp
+netsurf 3.11 native-app /apps/netsurf /proc/boot/netsurf.lapp
+sdldemo 1.0 native-app /apps/sdldemo /proc/boot/sdldemo.lapp
+gears 1.0 native-app /apps/gears /proc/boot/gears.lapp
+ffplay 9.1 native-app /apps/ffplay /proc/boot/ffplay.lapp
+devkit 1.0 native-app /apps/devkit /proc/boot/devkit.lapp
+software 1.0 native-app /apps/software /proc/boot/software.lapp

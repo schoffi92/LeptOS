@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Archives
+Name[hu]=Archívumok
+Name[de]=Archive
+Name[fr]=Archives
+Exec=applaunch archives
+Icon=archives

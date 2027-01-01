@@ -1,0 +1,100 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the LeptOS package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 16:21+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/syspatcher/syspatcher.c:71
+msgid "can be upgraded"
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:73
+msgid "an upgrade was cut off: start it again"
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:75
+msgid "newer than this disc"
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:77
+msgid "has no boot partition: install it anew"
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:78
+msgid "in use"
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:108
+#, c-format
+msgid ""
+"Choose the system to upgrade to %s. Its programs, kernel and apps are "
+"replaced; users, their files and changed settings stay."
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:110
+msgid "No LeptOS was found on this computer's disks."
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:145
+msgid "The upgrade is done. Take the disc or stick out, then restart."
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:147
+msgid ""
+"The upgrade did not finish. The window says why. Your files are as they "
+"were; start the upgrade again when it is put right."
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:183
+#, c-format
+msgid ""
+"Upgrade %s on %s to %s?\n"
+"\n"
+"There is no way back but a copy of the disk. Do not turn the computer off "
+"until it is done."
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:283
+msgid "System Patcher"
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:290
+msgid "Disk"
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:291
+msgid "System"
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:292
+msgid "State"
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:308
+msgid "&Log in"
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:309
+msgid "&Shut down"
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:310
+msgid "&Restart"
+msgstr ""
+
+#: src/user/apps/syspatcher/syspatcher.c:311
+msgid "&Upgrade"
+msgstr ""

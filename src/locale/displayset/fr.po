@@ -1,0 +1,77 @@
+# LeptOS: French translation of the "displayset" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-17 22:32+0100\n"
+"PO-Revision-Date: 2026-12-16 00:38+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#
+#: src/user/programs/displayset/displayset.c:110
+msgid ""
+"One resolution only: no driver for this graphics card (in VirtualBox, choose "
+"VMSVGA)."
+msgstr ""
+"Une seule résolution : pas de pilote pour cette carte graphique (dans "
+"VirtualBox, choisissez VMSVGA)."
+
+#: src/user/programs/displayset/displayset.c:112
+#, c-format
+msgid "The screen changes at once; keep it within %d seconds."
+msgstr "L'écran change tout de suite ; confirmez sous %d secondes."
+
+#: src/user/programs/displayset/displayset.c:141
+msgid "Keep this resolution?"
+msgstr "Garder cette résolution ?"
+
+#: src/user/programs/displayset/displayset.c:142
+#, c-format
+msgid "Going back in %d second."
+msgid_plural "Going back in %d seconds."
+msgstr[0] "Retour dans %d seconde."
+msgstr[1] "Retour dans %d secondes."
+
+#: src/user/programs/displayset/displayset.c:145
+msgid "Keep"
+msgstr "Garder"
+
+#: src/user/programs/displayset/displayset.c:146
+msgid "Go back"
+msgstr "Revenir"
+
+#: src/user/programs/displayset/displayset.c:160
+msgid "Display"
+msgstr "Affichage"
+
+#: src/user/programs/displayset/displayset.c:200
+msgid "The display server did not answer."
+msgstr "Le serveur d'affichage n'a pas répondu."
+
+#: src/user/programs/displayset/displayset.c:221
+#, c-format
+msgid "The Display form (%s) is missing or too big."
+msgstr "Le formulaire Affichage (%s) manque ou est trop gros."
+
+#: src/user/programs/displayset/displayset.c:257
+msgid "Only the logged-in user may change the resolution."
+msgstr "Seul l'utilisateur connecté peut changer la résolution."
+
+#: src/user/programs/displayset/displayset.c:258
+msgid "The display could not switch to that resolution."
+msgstr "L'affichage n'a pas pu passer à cette résolution."
+
+#
+#: src/user/programs/displayset/displayset.c:269
+msgid "Could not save the settings: the resolution lasts until you log out."
+msgstr ""
+"Impossible d'enregistrer les réglages : la résolution dure jusqu'à la "
+"déconnexion."

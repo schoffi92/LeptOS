@@ -1,0 +1,459 @@
+# LeptOS: French translation of the "leptgp" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 17:45+0100\n"
+"PO-Revision-Date: 2026-12-16 01:04+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/packs/leptgp/leptgp.lua:190
+msgid "Figure Eight  \"8\""
+msgstr "Le Huit  « 8 »"
+
+#: src/packs/leptgp/leptgp.lua:190
+msgid "The Oval  \"0\""
+msgstr "L'Ovale  « 0 »"
+
+#: src/packs/leptgp/leptgp.lua:191
+msgid "Generated"
+msgstr "Générée"
+
+#: src/packs/leptgp/leptgp.lua:196
+msgid "Many"
+msgstr "Beaucoup"
+
+#: src/packs/leptgp/leptgp.lua:196
+msgid "Off"
+msgstr "Aucun"
+
+#: src/packs/leptgp/leptgp.lua:196
+msgid "Some"
+msgstr "Quelques-uns"
+
+#: src/packs/leptgp/leptgp.lua:986
+msgid "Throttle"
+msgstr "Accélérer"
+
+#: src/packs/leptgp/leptgp.lua:987
+msgid "Brake"
+msgstr "Freiner"
+
+#: src/packs/leptgp/leptgp.lua:988
+msgid "Steer left"
+msgstr "Tourner à gauche"
+
+#: src/packs/leptgp/leptgp.lua:989
+msgid "Steer right"
+msgstr "Tourner à droite"
+
+#: src/packs/leptgp/leptgp.lua:990
+msgid "Pause"
+msgstr "Pause"
+
+#: src/packs/leptgp/leptgp.lua:991
+msgid "Restart"
+msgstr "Recommencer"
+
+#: src/packs/leptgp/leptgp.lua:992
+msgid "Ghost"
+msgstr "Fantôme"
+
+#. TRANSLATORS: key names, as printed on a keyboard of your language.
+#: src/packs/leptgp/leptgp.lua:1013
+msgid "Backspace"
+msgstr "Retour arr."
+
+#: src/packs/leptgp/leptgp.lua:1013
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: src/packs/leptgp/leptgp.lua:1013
+msgid "Shift"
+msgstr "Maj"
+
+#: src/packs/leptgp/leptgp.lua:1013
+msgid "Tab"
+msgstr "Tab"
+
+#: src/packs/leptgp/leptgp.lua:1014
+msgid "Alt"
+msgstr "Alt"
+
+#: src/packs/leptgp/leptgp.lua:1014
+msgid "Right Shift"
+msgstr "Maj droite"
+
+#: src/packs/leptgp/leptgp.lua:1014
+msgid "Space"
+msgstr "Espace"
+
+#: src/packs/leptgp/leptgp.lua:1015
+msgid "Caps Lock"
+msgstr "Verr. maj."
+
+#: src/packs/leptgp/leptgp.lua:1015
+msgid "Num Lock"
+msgstr "Verr. num."
+
+#: src/packs/leptgp/leptgp.lua:1015
+msgid "Scroll Lock"
+msgstr "Arrêt défil."
+
+#: src/packs/leptgp/leptgp.lua:1020
+msgid "Alt Gr"
+msgstr "Alt Gr"
+
+#: src/packs/leptgp/leptgp.lua:1020
+msgid "Right Ctrl"
+msgstr "Ctrl droite"
+
+#: src/packs/leptgp/leptgp.lua:1021
+msgid "Home"
+msgstr "Début"
+
+#: src/packs/leptgp/leptgp.lua:1021
+msgid "Left"
+msgstr "Gauche"
+
+#: src/packs/leptgp/leptgp.lua:1021
+msgid "PgUp"
+msgstr "Pg. préc."
+
+#: src/packs/leptgp/leptgp.lua:1021
+msgid "Up"
+msgstr "Haut"
+
+#: src/packs/leptgp/leptgp.lua:1022
+msgid "Down"
+msgstr "Bas"
+
+#: src/packs/leptgp/leptgp.lua:1022
+msgid "End"
+msgstr "Fin"
+
+#: src/packs/leptgp/leptgp.lua:1022
+msgid "PgDn"
+msgstr "Pg. suiv."
+
+#: src/packs/leptgp/leptgp.lua:1022
+msgid "Right"
+msgstr "Droite"
+
+#: src/packs/leptgp/leptgp.lua:1023
+msgid "Delete"
+msgstr "Suppr"
+
+#: src/packs/leptgp/leptgp.lua:1023
+msgid "Insert"
+msgstr "Inser"
+
+#: src/packs/leptgp/leptgp.lua:1033
+#, lua-format
+msgid "key 0x%X"
+msgstr "touche 0x%X"
+
+#: src/packs/leptgp/leptgp.lua:1145
+#, lua-format
+msgid "%s cannot be bound"
+msgstr "%s ne peut pas être attribuée"
+
+#: src/packs/leptgp/leptgp.lua:1152
+#, lua-format
+msgid "%s is the only key for %s"
+msgstr "%s est la seule touche pour %s"
+
+#: src/packs/leptgp/leptgp.lua:1156
+#, lua-format
+msgid "%s moved from %s"
+msgstr "%s retirée de %s"
+
+#: src/packs/leptgp/leptgp.lua:1168
+msgid "it needs a key"
+msgstr "il faut une touche"
+
+#. TRANSLATORS: the place 1, as in "1st place!".
+#: src/packs/leptgp/leptgp.lua:1186
+msgid "1st"
+msgstr "1re"
+
+#: src/packs/leptgp/leptgp.lua:1190
+#, lua-format
+msgid "%dnd"
+msgstr "%de"
+
+#: src/packs/leptgp/leptgp.lua:1190
+#, lua-format
+msgid "%drd"
+msgstr "%de"
+
+#. TRANSLATORS: places ending like 21st, 2nd, 3rd and 4th (%d is the number).
+#: src/packs/leptgp/leptgp.lua:1190
+#, lua-format
+msgid "%dst"
+msgstr "%de"
+
+#: src/packs/leptgp/leptgp.lua:1190
+#, lua-format
+msgid "%dth"
+msgstr "%de"
+
+#: src/packs/leptgp/leptgp.lua:1228
+msgid "GO!"
+msgstr "PARTEZ !"
+
+#: src/packs/leptgp/leptgp.lua:1244
+msgid "Finished"
+msgstr "Arrivée"
+
+#: src/packs/leptgp/leptgp.lua:1252
+msgid "Total"
+msgstr "Total"
+
+#: src/packs/leptgp/leptgp.lua:1253
+msgid "Best lap"
+msgstr "Meilleur tour"
+
+#: src/packs/leptgp/leptgp.lua:1253
+msgid "no valid lap"
+msgstr "aucun tour valide"
+
+#: src/packs/leptgp/leptgp.lua:1261
+#, lua-format
+msgid "lap %d"
+msgstr "tour %d"
+
+#: src/packs/leptgp/leptgp.lua:1266
+msgid "Enter menu    R race again"
+msgstr "Entrée menu    R rejouer"
+
+#: src/packs/leptgp/leptgp.lua:1268
+#, lua-format
+msgid "%s place!  Name: "
+msgstr "%s place !  Nom : "
+
+#: src/packs/leptgp/leptgp.lua:1272
+msgid "type your name    Enter keep    Esc skip"
+msgstr "tapez votre nom    Entrée garder    Échap passer"
+
+#: src/packs/leptgp/leptgp.lua:1295
+#, lua-format
+msgid "lap %d / %d"
+msgstr "tour %d / %d"
+
+#: src/packs/leptgp/leptgp.lua:1313
+#, lua-format
+msgid "lap %d  %s"
+msgstr "tour %d  %s"
+
+#: src/packs/leptgp/leptgp.lua:1314
+msgid "best"
+msgstr "record"
+
+#: src/packs/leptgp/leptgp.lua:1314
+msgid "invalid"
+msgstr "invalide"
+
+#: src/packs/leptgp/leptgp.lua:1317
+#, lua-format
+msgid "total %s   best %s"
+msgstr "total %s   record %s"
+
+#: src/packs/leptgp/leptgp.lua:1325
+msgid "lap invalid: off the road"
+msgstr "tour invalide : hors piste"
+
+#: src/packs/leptgp/leptgp.lua:1327
+#, lua-format
+msgid "off the road %.1f / %d s"
+msgstr "hors piste %.1f / %d s"
+
+#: src/packs/leptgp/leptgp.lua:1331
+#, lua-format
+msgid "ghost %s%.2f"
+msgstr "fantôme %s%.2f"
+
+#: src/packs/leptgp/leptgp.lua:1343
+msgid "Leave the race?   Enter yes   Esc no"
+msgstr "Quitter la course ?   Entrée oui   Échap non"
+
+#: src/packs/leptgp/leptgp.lua:1348
+msgid "PAUSED"
+msgstr "PAUSE"
+
+#: src/packs/leptgp/leptgp.lua:1350
+msgid "Esc menu"
+msgstr "Échap menu"
+
+#: src/packs/leptgp/leptgp.lua:1351
+msgid "ghost"
+msgstr "fantôme"
+
+#: src/packs/leptgp/leptgp.lua:1351
+msgid "pause"
+msgstr "pause"
+
+#: src/packs/leptgp/leptgp.lua:1351
+msgid "restart"
+msgstr "recommencer"
+
+#: src/packs/leptgp/leptgp.lua:1588
+msgid "a 1960s grand prix time trial"
+msgstr "contre-la-montre en Grand Prix des années 60"
+
+#: src/packs/leptgp/leptgp.lua:1596
+msgid "Track"
+msgstr "Circuit"
+
+#: src/packs/leptgp/leptgp.lua:1597
+msgid "Laps"
+msgstr "Tours"
+
+#: src/packs/leptgp/leptgp.lua:1598
+msgid "Hazards"
+msgstr "Obstacles"
+
+#: src/packs/leptgp/leptgp.lua:1599
+msgid "Race"
+msgstr "Course"
+
+#: src/packs/leptgp/leptgp.lua:1600 src/packs/leptgp/leptgp.lua:1936
+msgid "Score table"
+msgstr "Classement"
+
+#: src/packs/leptgp/leptgp.lua:1601 src/packs/leptgp/leptgp.lua:2004
+msgid "Settings"
+msgstr "Réglages"
+
+#: src/packs/leptgp/leptgp.lua:1602
+msgid "Quit"
+msgstr "Quitter"
+
+#: src/packs/leptgp/leptgp.lua:1625
+msgid "digits: track number   N: a new random one"
+msgstr "chiffres : numéro du circuit   N : un nouveau au hasard"
+
+#: src/packs/leptgp/leptgp.lua:1627
+msgid "Up/Down choose   Left/Right change   Enter start   Esc quit"
+msgstr ""
+"Haut/Bas choisir   Gauche/Droite changer   Entrée départ   Échap quitter"
+
+#: src/packs/leptgp/leptgp.lua:1633
+#, lua-format
+msgid "Controller: %s"
+msgstr "Manette : %s"
+
+#: src/packs/leptgp/leptgp.lua:1892
+msgid "an invalid lap: no score"
+msgstr "un tour invalide : pas de score"
+
+#: src/packs/leptgp/leptgp.lua:1904
+msgid "not in the top ten"
+msgstr "pas dans les dix meilleurs"
+
+#: src/packs/leptgp/leptgp.lua:1916
+#, lua-format
+msgid "%s in the score table"
+msgstr "%s au classement"
+
+#: src/packs/leptgp/leptgp.lua:1922
+msgid "not saved"
+msgstr "non enregistré"
+
+#: src/packs/leptgp/leptgp.lua:1939
+#, lua-format
+msgid "%s   %d lap   hazards %s"
+msgid_plural "%s   %d laps   hazards %s"
+msgstr[0] "%s   %d tour   obstacles %s"
+msgstr[1] "%s   %d tours   obstacles %s"
+
+#: src/packs/leptgp/leptgp.lua:1954
+msgid "best lap"
+msgstr "meilleur tour"
+
+#: src/packs/leptgp/leptgp.lua:1954
+msgid "date"
+msgstr "date"
+
+#: src/packs/leptgp/leptgp.lua:1954
+msgid "name"
+msgstr "nom"
+
+#: src/packs/leptgp/leptgp.lua:1954
+msgid "total"
+msgstr "total"
+
+#: src/packs/leptgp/leptgp.lua:1967
+msgid "Left/Right laps   Up/Down hazards   Esc back"
+msgstr "Gauche/Droite tours   Haut/Bas obstacles   Échap retour"
+
+#: src/packs/leptgp/leptgp.lua:1986
+msgid "Audio"
+msgstr "Audio"
+
+#: src/packs/leptgp/leptgp.lua:1987
+msgid "Master"
+msgstr "Général"
+
+#: src/packs/leptgp/leptgp.lua:1988
+msgid "Music"
+msgstr "Musique"
+
+#: src/packs/leptgp/leptgp.lua:1989
+msgid "Sound effects"
+msgstr "Effets sonores"
+
+#: src/packs/leptgp/leptgp.lua:1990
+msgid "Controls"
+msgstr "Commandes"
+
+#: src/packs/leptgp/leptgp.lua:1993
+msgid "Reset controls to defaults"
+msgstr "Commandes par défaut"
+
+#: src/packs/leptgp/leptgp.lua:2026
+msgid "main"
+msgstr "principale"
+
+#: src/packs/leptgp/leptgp.lua:2027
+msgid "alternate"
+msgstr "alternative"
+
+#: src/packs/leptgp/leptgp.lua:2045
+msgid "press a key"
+msgstr "appuyez sur une touche"
+
+#: src/packs/leptgp/leptgp.lua:2058
+msgid "press the key for it   Esc cancel"
+msgstr "appuyez sur sa touche   Échap annuler"
+
+#: src/packs/leptgp/leptgp.lua:2060
+msgid ""
+"Left/Right main or alternate   Enter change   Backspace clear   Esc back"
+msgstr ""
+"Gauche/Droite principale ou alternative   Entrée changer   Retour effacer   "
+"Échap retour"
+
+#: src/packs/leptgp/leptgp.lua:2062
+msgid "Up/Down choose   Left/Right change   Esc back"
+msgstr "Haut/Bas choisir   Gauche/Droite changer   Échap retour"
+
+#: src/packs/leptgp/leptgp.lua:2064
+msgid "Enter reset   Esc back"
+msgstr "Entrée rétablir   Échap retour"
+
+#: src/packs/leptgp/leptgp.lua:2106
+msgid "the controls are back to the defaults"
+msgstr "les commandes sont revenues par défaut"
+
+#: src/packs/leptgp/leptgp.lua:2109
+msgid "Cannot clear: "
+msgstr "Effacement impossible : "

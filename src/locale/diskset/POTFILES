@@ -1,0 +1,5 @@
+# The sources of the "diskset" domain (mk/locale.mk).
+src/user/apps/diskset/diskset.c
+src/user/apps/diskset/diskset.ui
+src/user/apps/diskset/newpart.ui
+src/user/apps/diskset/format.ui

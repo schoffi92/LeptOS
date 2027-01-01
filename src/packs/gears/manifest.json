@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "name": "gears",
+  "version": "1.0",
+  "title": "Gears",
+  "title[hu]": "Fogaskerekek",
+  "title[de]": "Zahnräder",
+  "title[fr]": "Engrenages",
+  "description": "Three meshing gears, lit and turning: a small SDL 2 and OpenGL 1.1 program (libSDL2.so, libGL.so) showing its frame rate.",
+  "description[hu]": "Három egymásba kapcsolódó, megvilágított, forgó fogaskerék: egy kis SDL 2 és OpenGL 1.1 program (libSDL2.so, libGL.so), amely kiírja a képkockasebességét.",
+  "description[de]": "Drei ineinandergreifende, beleuchtete, sich drehende Zahnräder: ein kleines SDL-2- und OpenGL-1.1-Programm (libSDL2.so, libGL.so), das seine Bildrate zeigt.",
+  "description[fr]": "Trois engrenages éclairés qui tournent en prise : un petit programme SDL 2 et OpenGL 1.1 (libSDL2.so, libGL.so) qui affiche sa fréquence d'images.",
+  "company": "LeptOS project",
+  "type": "native-app",
+  "game": true,
+  "entry": {
+    "exec": "bin/gears",
+    "args": []
+  },
+  "files": [
+    { "path": "bin/gears", "mode": "0755", "uid": 0, "gid": 0 },
+    { "path": "share/applications/Gears.desktop", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

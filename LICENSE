@@ -1,3 +1,51 @@
+LeptOS
+Copyright (C) 2026 Istvan Schoffhauzer
+
+LeptOS is free software; you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free
+Software Foundation; either version 2 of the License, or (at your option)
+any later version.
+
+LeptOS is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. See the GNU General Public License, below, for
+more details.
+
+SPDX-License-Identifier: GPL-2.0-or-later WITH the exception below
+
+WHAT THIS COVERS
+
+Everything in this repository that is not somebody else's. Other people's
+work (third_party/, and the fonts, pictures and data listed in
+docs/licenses.md) stays under its own licence.
+
+EXCEPTION FOR PROGRAMS THAT RUN ON LEPTOS
+
+As a special exception, the copyright holder of LeptOS gives you permission
+to make programs, libraries and packs that use LeptOS's interfaces, and to
+distribute them under terms of your choice, whether free or not. Using its
+interfaces means: including LeptOS's header files; linking, statically or
+dynamically, with LeptOS's libraries and start code (those in /lib and
+/usr/lib of a LeptOS system, and in the devkit); running scripts on its Lua
+interpreter and with its Lua modules; and using its system calls, messages,
+files and commands. What such a program contains of LeptOS for that reason
+alone (from its headers, libraries, start code or build tools) does not put
+the program under the GNU General Public License.
+
+The exception does not cover LeptOS itself: if you change LeptOS's own
+libraries, headers or programs and distribute them, the GNU General Public
+License applies to those. If you modify LeptOS, you may extend this
+exception to your version, but you are not obliged to.
+
+TEMPLATES AND EXAMPLES
+
+The files in src/devkit/templates (templates/ in the devkit) are there to
+be copied into your own programs. You may use, copy, change and distribute
+them for any purpose, with no condition and no notice, and without any
+warranty.
+
+----------------------------------------------------------------------
+
                     GNU GENERAL PUBLIC LICENSE
                        Version 2, June 1991
 

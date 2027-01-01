@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Video Player
+Name[hu]=Videolejátszó
+Name[de]=Videoplayer
+Name[fr]=Lecteur vidéo
+Exec=applaunch ffplay
+Icon=video

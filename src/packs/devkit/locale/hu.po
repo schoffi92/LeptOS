@@ -1,0 +1,125 @@
+# LeptOS: Hungarian translation of the "devkit" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 16:21+0100\n"
+"PO-Revision-Date: 2026-12-28 04:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/devkitwin/devkitwin.c:126
+msgid "Example"
+msgstr "Példa"
+
+#: src/user/apps/devkitwin/devkitwin.c:126
+msgid "Port"
+msgstr "Port"
+
+#: src/user/apps/devkitwin/devkitwin.c:127
+msgid "Not on LeptOS"
+msgstr "LeptOS-en nem"
+
+#: src/user/apps/devkitwin/devkitwin.c:128
+msgid "Installed"
+msgstr "Telepítve"
+
+#: src/user/apps/devkitwin/devkitwin.c:129
+msgid "In /usr/local"
+msgstr "A /usr/local-ban"
+
+#: src/user/apps/devkitwin/devkitwin.c:130
+msgid "Built"
+msgstr "Lefordítva"
+
+#: src/user/apps/devkitwin/devkitwin.c:136
+#, c-format
+msgid "The DevKit's ports and examples, version %s"
+msgstr "A DevKit portjai és példái, verzió: %s"
+
+#: src/user/apps/devkitwin/devkitwin.c:138
+msgid "The DevKit is not on this computer yet: press Update to download it."
+msgstr "A DevKit még nincs ezen a gépen: a Frissítés gomb letölti."
+
+#: src/user/apps/devkitwin/devkitwin.c:198
+#, c-format
+msgid "%s: stopped."
+msgstr "%s: leállítva."
+
+#: src/user/apps/devkitwin/devkitwin.c:199
+#, c-format
+msgid "%s: done."
+msgstr "%s: kész."
+
+#: src/user/apps/devkitwin/devkitwin.c:200
+#, c-format
+msgid "%s: failed. The lines above say why."
+msgstr "%s: nem sikerült. Az okát a fenti sorok mutatják."
+
+#: src/user/apps/devkitwin/devkitwin.c:257
+#, c-format
+msgid "%s: working..."
+msgstr "%s: folyamatban..."
+
+#: src/user/apps/devkitwin/devkitwin.c:265
+msgid "Update"
+msgstr "Frissítés"
+
+#: src/user/apps/devkitwin/devkitwin.c:320
+msgid "Stop what is running and close?"
+msgstr "Leállítja a futó műveletet, és bezárja az ablakot?"
+
+#: src/user/apps/devkitwin/devkitwin.c:333
+msgid "DevKit"
+msgstr "DevKit"
+
+#: src/user/apps/devkitwin/devkitwin.c:342
+msgid "&Update"
+msgstr "&Frissítés"
+
+#: src/user/apps/devkitwin/devkitwin.c:346
+msgid "Name"
+msgstr "Név"
+
+#: src/user/apps/devkitwin/devkitwin.c:347
+msgid "Version"
+msgstr "Verzió"
+
+#: src/user/apps/devkitwin/devkitwin.c:348
+msgid "Kind"
+msgstr "Típus"
+
+#: src/user/apps/devkitwin/devkitwin.c:349
+msgid "State"
+msgstr "Állapot"
+
+#: src/user/apps/devkitwin/devkitwin.c:354
+msgid "&Also those that do not build on LeptOS"
+msgstr "A&zok is, amelyek LeptOS-en nem fordíthatók"
+
+#: src/user/apps/devkitwin/devkitwin.c:356
+msgid "&Stop"
+msgstr "&Leállítás"
+
+#: src/user/apps/devkitwin/devkitwin.c:357
+msgid "&Build"
+msgstr "Fo&rdítás"
+
+#: src/user/apps/devkitwin/devkitwin.c:358
+msgid "Re&move"
+msgstr "&Eltávolítás"
+
+#: src/user/apps/devkitwin/devkitwin.c:359
+msgid "&Install"
+msgstr "&Telepítés"
+
+#: src/user/apps/devkitwin/devkitwin.c:362
+msgid "Install into the &system (/usr/local), not as an app"
+msgstr "Telepítés a &rendszerbe (/usr/local), nem alkalmazásként"

@@ -1,0 +1,260 @@
+# LeptOS: French translation of the "diskset" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 16:21+0100\n"
+"PO-Revision-Date: 2026-12-18 04:30+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/diskset/diskset.c:87
+msgid " (the system's)"
+msgstr " (du système)"
+
+#: src/user/apps/diskset/diskset.c:91
+msgid "no partition table"
+msgstr "pas de table de partitions"
+
+#: src/user/apps/diskset/diskset.c:93
+msgid " (the system's disk)"
+msgstr " (le disque du système)"
+
+#: src/user/apps/diskset/diskset.c:96
+msgid "free space"
+msgstr "espace libre"
+
+#: src/user/apps/diskset/diskset.c:104
+msgid "empty"
+msgstr "vide"
+
+#: src/user/apps/diskset/diskset.c:104
+msgid "unknown contents"
+msgstr "contenu inconnu"
+
+#: src/user/apps/diskset/diskset.c:107
+#, c-format
+msgid "at %s, %s free"
+msgstr "sur %s, %s libres"
+
+#: src/user/apps/diskset/diskset.c:109
+msgid "in use"
+msgstr "utilisée"
+
+#: src/user/apps/diskset/diskset.c:109
+msgid "not mounted"
+msgstr "non montée"
+
+#: src/user/apps/diskset/diskset.c:247
+#, c-format
+msgid "Could not run sudo: %s."
+msgstr "Impossible de lancer sudo : %s."
+
+#: src/user/apps/diskset/diskset.c:251
+msgid "The change was not made."
+msgstr "La modification n'a pas été faite."
+
+#: src/user/apps/diskset/diskset.c:274
+msgid "Only a USB disk or a disc in a CD/DVD drive can be ejected."
+msgstr ""
+"Seul un disque USB ou un disque dans un lecteur CD/DVD peut être éjecté."
+
+#: src/user/apps/diskset/diskset.c:291
+msgid "The disk was not ejected."
+msgstr "Le disque n'a pas été éjecté."
+
+#: src/user/apps/diskset/diskset.c:305
+#, c-format
+msgid "The disc in %s is ejected: it can be taken out."
+msgstr "Le disque dans %s est éjecté : il peut être retiré."
+
+#: src/user/apps/diskset/diskset.c:306
+#, c-format
+msgid "%s is ejected: it can be pulled out."
+msgstr "%s est éjecté : il peut être retiré."
+
+#: src/user/apps/diskset/diskset.c:379
+msgid "Choose a disk or its free space first."
+msgstr "Choisissez d'abord un disque ou son espace libre."
+
+#: src/user/apps/diskset/diskset.c:384
+msgid "There is no free space on this disk."
+msgstr "Il n'y a pas d'espace libre sur ce disque."
+
+#: src/user/apps/diskset/diskset.c:389
+#, c-format
+msgid "A new partition on %s, which has %s of free space."
+msgstr "Une nouvelle partition sur %s, qui a %s d'espace libre."
+
+#: src/user/apps/diskset/diskset.c:406
+msgid ""
+"The size is a whole number of MiB, at most the free space; or empty for all "
+"of it."
+msgstr ""
+"La taille est un nombre entier de Mio, au plus l'espace libre ; ou vide pour "
+"tout."
+
+#: src/user/apps/diskset/diskset.c:414 src/user/apps/diskset/diskset.c:464
+msgid ""
+"RatFS has no label: leave it empty (it is mounted under the partition's "
+"name)."
+msgstr ""
+"RatFS n'a pas d'étiquette : laissez-la vide (elle est montée sous le nom de "
+"la partition)."
+
+#: src/user/apps/diskset/diskset.c:438
+#, c-format
+msgid "Delete partition %d (%s) of %s? Everything on it is lost."
+msgstr ""
+"Supprimer la partition %d (%s) de %s ? Tout ce qu'elle contient est perdu."
+
+#: src/user/apps/diskset/diskset.c:450
+#, c-format
+msgid "An empty filesystem on %s (%s): everything on it now is lost."
+msgstr ""
+"Un système de fichiers vide sur %s (%s) : tout ce qu'elle contient est perdu."
+
+#: src/user/apps/diskset/diskset.c:500
+msgid ""
+"Only an administrator may change the disks. These are the disks, and what is "
+"mounted from them."
+msgstr ""
+"Seul un administrateur peut modifier les disques. Voici les disques, et ce "
+"qui en est monté."
+
+#: src/user/apps/diskset/diskset.c:501
+msgid ""
+"To see the partitions and free space, read the disks: it asks for your "
+"password."
+msgstr ""
+"Pour voir les partitions et l'espace libre, lisez les disques : cela demande "
+"votre mot de passe."
+
+#: src/user/apps/diskset/diskset.c:502
+msgid ""
+"Choose a partition, or a disk's free space for a new one. Each change asks "
+"for your password."
+msgstr ""
+"Choisissez une partition, ou l'espace libre d'un disque pour une nouvelle. "
+"Chaque modification demande votre mot de passe."
+
+#: src/user/apps/diskset/diskset.c:521
+msgid "Only an administrator may read the disks."
+msgstr "Seul un administrateur peut lire les disques."
+
+#: src/user/apps/diskset/diskset.c:530
+msgid "Choose a USB disk, or one of its partitions, in the list first."
+msgstr ""
+"Choisissez d'abord un disque USB, ou l'une de ses partitions, dans la liste."
+
+#: src/user/apps/diskset/diskset.c:538
+msgid "Only an administrator may change the disks."
+msgstr "Seul un administrateur peut modifier les disques."
+
+#: src/user/apps/diskset/diskset.c:544
+msgid "Choose a partition or a disk in the list first."
+msgstr "Choisissez d'abord une partition ou un disque dans la liste."
+
+#: src/user/apps/diskset/diskset.c:552
+msgid "Choose a partition in the list first."
+msgstr "Choisissez d'abord une partition dans la liste."
+
+#: src/user/apps/diskset/diskset.c:556
+msgid "The system runs from this partition: it is left as it is."
+msgstr ""
+"Le système fonctionne depuis cette partition : elle reste telle quelle."
+
+#: src/user/apps/diskset/diskset.c:561
+msgid "It is not mounted."
+msgstr "Elle n'est pas montée."
+
+#: src/user/apps/diskset/diskset.c:570
+#, c-format
+msgid "It is mounted at %s: unmount it first."
+msgstr "Elle est montée sur %s : démontez-la d'abord."
+
+#: src/user/apps/diskset/diskset.ui:11
+msgid "Disks"
+msgstr "Disques"
+
+#: src/user/apps/diskset/diskset.ui:31
+msgid "New partition..."
+msgstr "Nouvelle partition..."
+
+#: src/user/apps/diskset/diskset.ui:32
+msgid "Delete..."
+msgstr "Supprimer..."
+
+#: src/user/apps/diskset/diskset.ui:33
+msgid "Format..."
+msgstr "Formater..."
+
+#: src/user/apps/diskset/diskset.ui:34
+msgid "Mount"
+msgstr "Monter"
+
+#: src/user/apps/diskset/diskset.ui:35
+msgid "Unmount"
+msgstr "Démonter"
+
+#: src/user/apps/diskset/diskset.ui:36
+msgid "Eject"
+msgstr "Éjecter"
+
+#: src/user/apps/diskset/diskset.ui:37
+msgid "Read the disks..."
+msgstr "Lire les disques..."
+
+#: src/user/apps/diskset/format.ui:7
+msgid "Format a partition"
+msgstr "Formater une partition"
+
+#: src/user/apps/diskset/format.ui:20 src/user/apps/diskset/newpart.ui:29
+msgid "Filesystem"
+msgstr "Système de fichiers"
+
+#: src/user/apps/diskset/format.ui:24 src/user/apps/diskset/newpart.ui:33
+msgid "ext2"
+msgstr "ext2"
+
+#: src/user/apps/diskset/format.ui:25 src/user/apps/diskset/newpart.ui:34
+msgid "RatFS"
+msgstr "RatFS"
+
+#: src/user/apps/diskset/format.ui:26 src/user/apps/diskset/newpart.ui:35
+msgid "FAT"
+msgstr "FAT"
+
+#: src/user/apps/diskset/format.ui:27 src/user/apps/diskset/newpart.ui:36
+msgid "exFAT"
+msgstr "exFAT"
+
+#: src/user/apps/diskset/format.ui:31 src/user/apps/diskset/newpart.ui:41
+msgid "Label"
+msgstr "Étiquette"
+
+#: src/user/apps/diskset/format.ui:36 src/user/apps/diskset/newpart.ui:46
+msgid "ext2 and FAT: its folder in /mnt"
+msgstr "ext2 et FAT : son dossier dans /mnt"
+
+#: src/user/apps/diskset/newpart.ui:7
+msgid "New partition"
+msgstr "Nouvelle partition"
+
+#: src/user/apps/diskset/newpart.ui:20
+msgid "Size in MiB"
+msgstr "Taille en Mio"
+
+#: src/user/apps/diskset/newpart.ui:25
+msgid "empty: all of the free space"
+msgstr "vide : tout l'espace libre"
+
+#: src/user/apps/diskset/newpart.ui:37
+msgid "None (leave it empty)"
+msgstr "Aucun (la laisser vide)"

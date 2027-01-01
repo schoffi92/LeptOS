@@ -1,0 +1,22 @@
+# English as spoken in the United Kingdom.
+name=English (UK)
+
+# How numbers, sizes, dates and times are written (lib/intlfmt.c,
+# docs/localization.md). A value is the whole rest of its line; \s is a
+# space (thousands=\s). Patterns: %Y year, %m month 01-12, %d day,
+# %H hour 00-23, %I 01-12, %M minute, %S second, %p am/pm, %B/%b month's
+# name, %A/%a weekday's; %-d etc. without the leading zero.
+decimal=.
+thousands=,
+size_units=B,KiB,MiB,GiB,TiB
+date=%d/%m/%Y
+date_long=%A %-d %B %Y
+time=%H:%M:%S
+time_short=%H:%M
+am=am
+pm=pm
+first_weekday=1
+months=January,February,March,April,May,June,July,August,September,October,November,December
+months_short=Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec
+days=Sunday,Monday,Tuesday,Wednesday,Thursday,Friday,Saturday
+days_short=Sun,Mon,Tue,Wed,Thu,Fri,Sat

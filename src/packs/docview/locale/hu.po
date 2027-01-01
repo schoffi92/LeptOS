@@ -1,0 +1,271 @@
+# LeptOS: Hungarian translation of the "docview" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 19:27+0100\n"
+"PO-Revision-Date: 2026-12-30 18:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/docview/docview.c:178
+msgid "Open a document: DOCX or ODT"
+msgstr "Nyisson meg egy dokumentumot: DOCX vagy ODT"
+
+#. TRANSLATORS: in the status bar: the page shown, and how many there are
+#: src/user/apps/docview/docview.c:220
+#, c-format
+msgid "Page %d of %d"
+msgstr "%d. oldal, összesen %d"
+
+#: src/user/apps/docview/docview.c:354
+msgid "Too long for the clipboard: only the beginning was copied"
+msgstr "Túl hosszú a vágólapnak: csak az eleje lett másolva"
+
+#: src/user/apps/docview/docview.c:384
+#, c-format
+msgid ""
+"This link leads to\n"
+"%.400s\n"
+"which this program does not open."
+msgstr ""
+"Ez a hivatkozás ide mutat:\n"
+"%.400s\n"
+"Ezt a program nem nyitja meg."
+
+#: src/user/apps/docview/docview.c:388
+#, c-format
+msgid ""
+"Open this address in the browser?\n"
+"%.400s"
+msgstr ""
+"Megnyitja ezt a címet a böngészőben?\n"
+"%.400s"
+
+#: src/user/apps/docview/docview.c:395
+msgid "The browser cannot be started."
+msgstr "A böngésző nem indítható el."
+
+#: src/user/apps/docview/docview.c:509
+#, c-format
+msgid "\"%.200s\" was not found"
+msgstr "„%.200s” nem található"
+
+#: src/user/apps/docview/docview.c:616
+msgid "it cannot be read"
+msgstr "nem olvasható"
+
+#: src/user/apps/docview/docview.c:616
+msgid "locked with a password"
+msgstr "jelszóval van védve"
+
+#: src/user/apps/docview/docview.c:616
+msgid "no such file"
+msgstr "nincs ilyen fájl"
+
+#. TRANSLATORS: after "NAME cannot be opened:"
+#: src/user/apps/docview/docview.c:616
+msgid "not a DOCX or ODT document"
+msgstr "nem DOCX- vagy ODT-dokumentum"
+
+#: src/user/apps/docview/docview.c:616
+msgid "you may not read it"
+msgstr "nincs olvasási jogod hozzá"
+
+#: src/user/apps/docview/docview.c:617
+msgid ""
+"an old Word document (.doc) or one with a password: save it as .docx or .odt"
+msgstr ""
+"régi Word-dokumentum (.doc) vagy jelszóval védett: mentse .docx vagy .odt "
+"formátumban"
+
+#: src/user/apps/docview/docview.c:618
+msgid "an OpenDocument file, but not a text"
+msgstr "OpenDocument-fájl, de nem szöveg"
+
+#: src/user/apps/docview/docview.c:618
+msgid "out of memory"
+msgstr "kevés a memória"
+
+#: src/user/apps/docview/docview.c:637
+#, c-format
+msgid "%.200s cannot be opened: %s"
+msgstr "%.200s nem nyitható meg: %s"
+
+#: src/user/apps/docview/docview.c:705
+#, c-format
+msgid "%.400s is there already. Replace it?"
+msgstr "%.400s már létezik. Lecseréli?"
+
+#: src/user/apps/docview/docview.c:711
+#, c-format
+msgid "%.400s could not be written."
+msgstr "%.400s nem írható."
+
+#: src/user/apps/docview/docview.c:714
+#, c-format
+msgid "Saved as %.400s"
+msgstr "Mentve: %.400s"
+
+#: src/user/apps/docview/docview.c:744
+msgid "On its way to the printer"
+msgstr "Úton a nyomtatóhoz"
+
+#: src/user/apps/docview/docview.c:758
+#, c-format
+msgid ""
+"Title: %.200s\n"
+"Author: %.200s\n"
+"Format: %s\n"
+"Pages: %d\n"
+"Words: %d"
+msgstr ""
+"Cím: %.200s\n"
+"Szerző: %.200s\n"
+"Formátum: %s\n"
+"Oldalak: %d\n"
+"Szavak: %d"
+
+#: src/user/apps/docview/docview.c:777
+#, c-format
+msgid "Go to page (1 to %d):"
+msgstr "Ugrás erre az oldalra (1–%d):"
+
+#: src/user/apps/docview/docview.c:846
+msgid "&Open..."
+msgstr "&Megnyitás..."
+
+#: src/user/apps/docview/docview.c:854
+msgid "&Recent"
+msgstr "&Legutóbbiak"
+
+#: src/user/apps/docview/docview.c:856
+msgid "Export as &PDF..."
+msgstr "Exportálás &PDF-ként..."
+
+#: src/user/apps/docview/docview.c:857
+msgid "Prin&t..."
+msgstr "&Nyomtatás..."
+
+#: src/user/apps/docview/docview.c:858
+msgid "Propert&ies"
+msgstr "&Tulajdonságok"
+
+#: src/user/apps/docview/docview.c:860
+msgid "&Quit"
+msgstr "&Kilépés"
+
+#: src/user/apps/docview/docview.c:861
+msgid "&File"
+msgstr "&Fájl"
+
+#: src/user/apps/docview/docview.c:864
+msgid "&Copy"
+msgstr "&Másolás"
+
+#: src/user/apps/docview/docview.c:865
+msgid "Select &All"
+msgstr "Össz&es kijelölése"
+
+#: src/user/apps/docview/docview.c:867
+msgid "&Find..."
+msgstr "&Keresés..."
+
+#: src/user/apps/docview/docview.c:868
+msgid "Find &Next"
+msgstr "Kö&vetkező találat"
+
+#: src/user/apps/docview/docview.c:869
+msgid "Find P&revious"
+msgstr "&Előző találat"
+
+#: src/user/apps/docview/docview.c:870
+msgid "&Edit"
+msgstr "S&zerkesztés"
+
+#: src/user/apps/docview/docview.c:873
+msgid "Zoom &In"
+msgstr "&Nagyítás"
+
+#: src/user/apps/docview/docview.c:874
+msgid "Zoom &Out"
+msgstr "&Kicsinyítés"
+
+#: src/user/apps/docview/docview.c:875
+msgid "&Actual Size"
+msgstr "&Valódi méret"
+
+#: src/user/apps/docview/docview.c:876
+msgid "Fit &Width"
+msgstr "Oldal&szélesség"
+
+#: src/user/apps/docview/docview.c:877
+msgid "Fit &Page"
+msgstr "&Teljes oldal"
+
+#: src/user/apps/docview/docview.c:879
+msgid "&Contents"
+msgstr "Tartal&om"
+
+#: src/user/apps/docview/docview.c:882
+msgid "&View"
+msgstr "&Nézet"
+
+#: src/user/apps/docview/docview.c:885
+msgid "&Next Page"
+msgstr "&Következő oldal"
+
+#: src/user/apps/docview/docview.c:886
+msgid "&Previous Page"
+msgstr "&Előző oldal"
+
+#: src/user/apps/docview/docview.c:887
+msgid "&Go to Page..."
+msgstr "&Ugrás oldalra..."
+
+#: src/user/apps/docview/docview.c:888
+msgid "&Go"
+msgstr "&Ugrás"
+
+#: src/user/apps/docview/docview.c:890
+msgid "Open"
+msgstr "Megnyitás"
+
+#: src/user/apps/docview/docview.c:894
+msgid "Width"
+msgstr "Szélesség"
+
+#: src/user/apps/docview/docview.c:895
+msgid "Page"
+msgstr "Oldal"
+
+#: src/user/apps/docview/docview.c:897
+msgid "Find"
+msgstr "Keresés"
+
+#: src/user/apps/docview/docview.c:916
+msgid "Find:"
+msgstr "Keresés:"
+
+#: src/user/apps/docview/docview.c:920
+msgid "Next"
+msgstr "Következő"
+
+#: src/user/apps/docview/docview.c:921
+msgid "Previous"
+msgstr "Előző"
+
+#: src/user/apps/docview/docview.c:922
+msgid "Close"
+msgstr "Bezárás"
+
+#: src/user/apps/docview/docview.c:1038
+msgid "Documents"
+msgstr "Dokumentumok"

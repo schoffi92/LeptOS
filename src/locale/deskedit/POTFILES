@@ -1,0 +1,2 @@
+# The sources of the "deskedit" domain (mk/locale.mk).
+src/user/programs/deskedit/deskedit.c

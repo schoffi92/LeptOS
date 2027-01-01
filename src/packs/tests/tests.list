@@ -1,0 +1,188 @@
+# tests.list - the boot tests, run by init after /kernel/launch.list when the
+# kernel was started with the option "tests" (GRUB: Tests > Boot tests;
+# make iso TESTS=1 makes an ISO that always does). The same format.
+#
+# init has already waited for regd (the packs are mounted) and for svcd (the
+# daemons are started).
+
+/sbin/diskpart parts 1 part1    # partition 1 of the in-memory disk image ("parts")
+/sbin/diskpart parts 2 part2    # and partition 2
+/sbin/fs part1 fs2          # a second RatFS, on partition 1: mounts itself at /mnt/part1
+/sbin/ext2fs part2 ext2t    # an ext2, on partition 2: mounts itself at /mnt/ext2test (its label)
+/sbin/diskpart parts 3 part3    # partition 3: blank, formatted at every boot by ...
+wait /bin/mkfs.ext2 -b 1024 -L fresh part3   # ... LeptOS's own mkfs.ext2, then
+/sbin/ext2fs part3 ext2f    # served: mounts itself at /mnt/fresh (ext2test looks)
+wait /bin/pkg list
+wait /bin/settings --list    # the Settings window's panels: those whose programs are here
+wait /apps/tests/bin/mprotecttest   # mprotect: W^X, code made executable after it is written
+wait /apps/tests/bin/threadtest     # kernel threads: futex locks, FS base, calls from two threads, ending with all threads
+wait /apps/tests/bin/pthreadtest    # POSIX threads: mutexes, conditions, once, keys, semaphores, rwlocks, barriers
+wait /apps/tests/bin/sigtest        # signals: handlers, blocking, ending/stopping children, cut-short waits, faults, SIGCHLD
+wait /apps/tests/bin/avxtest        # SSE and AVX registers: each thread keeps its own (xsave), AVX2 arithmetic
+wait /apps/tests/bin/gltest         # OpenGL + GLU: rasterizing, textures, fragments, lighting, lists, selection, evaluators, quadrics
+wait /apps/tests/bin/fftest         # FFmpeg: ffmpeg and ffprobe, FLAC/AAC/FFV1/MPEG-4 round trips, a filter
+wait /apps/tests/bin/dynhello       # a dynamically linked program: the kernel starts ld.so first
+wait /apps/tests/bin/dyntest        # ld.so: two libraries from /lib, relocations, constructors, a missing library
+wait /apps/tests/bin/posixtest      # the POSIX layer (also as user jack)
+wait /apps/tests/bin/p90test        # POSIX.1-1990: the interfaces of the phase (docs/posix.md)
+wait /apps/tests/bin/jittest        # memory for JIT compilers: reserved address space, W^X, two mappings, sigaltstack (docs/posix.md)
+wait /apps/tests/sbin/vmtest        # virtual machines: SYS_HVM, virtd (docs/virtual-machines.md)
+wait /apps/tests/bin/smptest        # the processors: sysconf, SYS_CPUINFO, /proc/cpuinfo, all started
+wait /apps/tests/bin/rttest         # urgent threads: at once when woken, and the time limit (docs/smp.md)
+as guest /apps/tests/bin/rttest stranger
+wait /apps/tests/bin/lagtest        # sleeps come in time while other threads compute
+wait /apps/tests/bin/jsontest       # a POSIX app linked with cJSON
+wait /apps/tests/bin/lept2dtest     # liblept2d, libtextlayout: areas, strokes, clips, pictures, line breaks, hyphens, places, scenes by checksum
+wait /apps/tests/bin/pdfouttest     # libpdfout: a PDF of two pages, its objects, text, picture and cut-out font read back
+wait /apps/tests/bin/expattest      # libexpat: XML in pieces, namespaces, encodings, errors, growing entities refused
+wait /apps/tests/bin/officetest     # liboffice: archives, XML, a DOCX and an ODT set into pages, found in, exported; damaged ones refused
+wait /apps/docview/bin/docview --test /tmp/officetest.docx    # the document viewer, on a window never shown
+wait /apps/tests/bin/sheettest      # libsheet: 314 formulas, formats, four languages, undo, series, sorting, CSV, 40000 formulas
+wait /apps/tests/bin/emailtest      # libmail: encoded words, character sets, addresses, MIME, writing, a folder's copy
+wait /apps/tests/bin/pimtest        # libpim: iCalendar, vCard, zones, events that repeat, alarms, the store
+wait /apps/tests/bin/printtest      # libprint: IPP, finding printers, PWG raster and URF, whole jobs to a printer it plays itself
+wait /bin/printset --test            # the Printers page
+wait /apps/sheet/bin/sheet --test    # the spreadsheet program: typed into, clicked and dragged on, on a window never shown
+wait /apps/mail/bin/mail --test      # the mail program: folders read, messages shown, answered and moved, on windows never shown
+wait /apps/calendar/bin/calendar --test    # events made, moved, taken out of a series, drawn
+wait /apps/contacts/bin/contacts --test    # cards read, changed and found
+wait /bin/pimd --test                # when reminders are due
+wait /apps/tests/bin/ptytest        # pseudo-terminals
+wait /apps/tests/bin/shtest         # the shell language: quoting, variables, globs, pipes, redirections
+wait /apps/tests/sbin/svctest       # the daemon manager: start as a user, stop, restart policy, SIGKILL, enable, log
+wait /apps/tests/bin/tztest         # time zones: the table, the rules, newlib agreeing, 12/24 hours, timezone and date
+wait /apps/tests/bin/usertest       # the accounts: useradd, usermod, passwd, userdel on a test account; the refusals
+wait /apps/tests/bin/luatest        # a POSIX app linked with Lua
+wait /bin/daemon restart audiod      # the sound driver must find the new one: audiotest needs it
+wait /apps/tests/sbin/audiotest     # check mixing, volumes, resampling and pace
+wait /apps/tests/sbin/nodetest      # the audio graph: nodes of programs, links, transport, a hung and an ended one
+as jack /apps/tests/sbin/nodetest member      # ... in the group audio
+as guest /apps/tests/sbin/nodetest stranger   # ... not in it
+wait /apps/tests/bin/lsoundtest     # libsound.so: nodes in threads, raw and effect copies, a killed effect, audiod restarted
+as guest /apps/tests/bin/lsoundtest stranger
+wait /apps/tests/bin/recordtest     # record: files compared with what was played, the formats, refusals, Ctrl+C, a kill
+wait /apps/tests/bin/recordtest mic      # the microphone, if the card has one
+as guest /apps/tests/bin/recordtest stranger
+wait /bin/sleep 2
+wait /bin/lua /soundtest.lua        # the Lua audio module; writes /tmp/chime.wav
+wait /apps/play/bin/play /tmp/chime.wav   # play a WAV file
+wait /apps/play/bin/play /usr/share/sounds/test-523hz.mp3   # decode and play an MP3
+wait /apps/play/bin/play /usr/share/sounds/test-784hz.flac  # ... and a FLAC
+wait /apps/tests/bin/audiodectest   # libaudiodec: MP3, FLAC, WAV (24-bit, float), Ogg Vorbis; writes /tmp/tone.ogg
+wait /apps/play/bin/play /tmp/tone.ogg      # ... and an Ogg Vorbis file
+wait /apps/tests/sbin/mnttest       # read a file from the partition mounted at /mnt/part1
+wait /apps/tests/sbin/ext2test      # read the ext2 test volume at /mnt/ext2test
+wait /apps/tests/sbin/fscktest      # fsck.ratfs: damaged volumes on part4 repaired; the claim; a crash of fs
+wait /apps/tests/sbin/ext2fscktest  # fsck.ext2: the same for ext2 on part4; the claim; a crash of ext2fs
+wait /apps/tests/sbin/gpttest       # a GPT on part4: lib/parttable, diskpart on it, the backup header
+wait /apps/tests/bin/disktest       # the disks command on part4: new, format, mount, unmount, delete; the refusals
+wait /apps/tests/bin/mkisotest      # mkiso: an image of a folder read back through imgdev + isofs (Rock Ridge, Joliet)
+wait /apps/tests/sbin/fattest       # FAT and exFAT on part4: mkfs.fat, the fatfs server (FatFs), names, times, renames
+wait /apps/tests/sbin/usbtest       # USB sticks (QEMU): raw blocks, 4K sectors, usbNp1, ext2 mounted from one; skipped without
+wait /apps/tests/sbin/cdtest        # the SATA DVD drive (VirtualBox) holding the boot ISO: cd0, isofs at /mnt/LEPTOS, eject; skipped without
+wait /apps/tests/sbin/padtest       # inputd's pad daemon with a fake pad: attach, feed, watch, state, rumble and its stop, detach; another user may not
+wait /apps/tests/sbin/boottest      # /proc/boot: the modules the installer copies; the disk names
+wait /apps/tests/sbin/regtest       # check the registry and that Doom is mounted
+wait /apps/tests/sbin/packtest      # read Doom's pack through packfs: listing, offsets, modes from the manifest
+wait /apps/tests/sbin/themetest     # theme files: /usr/share/theme/retro.theme read through lib/theme.c
+wait /bin/applaunch -w greet        # run a packaged app through the per-type runner
+wait /bin/applaunch -n doom         # show how the packaged Doom resolves (no GUI at boot)
+wait /bin/applaunch -n links        # Links resolves to a Terminal window running the pack's links, on its start page (default_args)
+wait /bin/applaunch -n links https://example.com/   # a URL given replaces the start page
+wait /bin/applaunch -n netsurf https://example.com/ # NetSurf, on the URL given
+wait /bin/open -n /apps/tests/share/imgtest/testorig.jpg   # file types: one app opens .jpg (NetSurf)
+wait /bin/open -n /apps/links/share/links/start.html      # two open .html: open would ask
+wait /bin/open -n /etc/os-release                         # no extension: no app (exit 3)
+wait /bin/open -n /apps/tests/share/patchtest/good.lpatch   # a system patch: the System Update window (a base program)
+wait /bin/pkg install /hello.lapp   # install a second pack at run time
+wait /apps/tests/sbin/pkgtest present          # ... and check it is mounted and recorded
+wait /bin/pkg remove hello          # uninstall it again
+wait /apps/tests/sbin/pkgtest absent           # ... and check it is fully gone
+wait /apps/tests/sbin/devkittest    # a program built by the devkit's leptos-cc; installs and removes two packs made from its templates
+wait /apps/tests/sbin/libpacktest   # library packs into /lib, owned; "needs" checked by pkg install/remove and applaunch
+wait /bin/appman --list             # the App Manager's data path, headless
+# The desktop surface sits at the back and launches apps from ~/Desktop, so
+# filer, paint, doom and trash now open from its icons, not from this file.
+# The login greeter (root) takes the screen, authenticates a user, and starts
+# their session (the programs in ~/.session, or /etc/session) as that user.
+wait /apps/tests/sbin/sudotest         # checks of sudo (needs root)
+wait /apps/tests/sbin/srvtest          # what ptyd, the display and fs must refuse; files passed on after a remount
+wait /apps/tests/sbin/killtest         # checks of SYS_KILL (needs root)
+wait /apps/tests/bin/replytest         # a reply goes only where the client may write
+wait /apps/tests/bin/mmaptest          # what the kernel places never lands on a program's pages
+wait /apps/tests/bin/oomtest           # out of memory: errors, no kernel panic (fills all memory for a moment)
+wait /apps/tests/bin/mailtest          # junk never crowds out the kernel's notices
+wait /apps/tests/bin/nametest          # system names are root's; users get '@' names
+wait /apps/tests/bin/watchtest         # watchers that ended give their slots back
+wait /apps/tests/bin/hardtest          # small kernel hardening: prot 0, futex 0, timeouts, orphans, UMIP
+wait /bin/daemon stop netd              # a card has one client: nettest, for a moment
+wait /apps/tests/sbin/nettest          # the network card: an ARP request to the router
+wait /bin/daemon start netd
+wait /apps/tests/sbin/nettest ping     # through netd: DHCP, DNS, and an ICMP echo to the router
+wait /apps/tests/sbin/nettest tcp      # a TCP connection: an HTTP request to example.com
+wait /bin/timesync -q                  # SNTP: the clock from a time server (/etc/timesync); how far off it was
+wait /bin/netcfg static 10.0.2.15/24 10.0.2.2 dns 10.0.2.3   # a fixed address (VirtualBox's and QEMU's NAT network) ...
+wait /apps/tests/sbin/nettest ping     # ... the router answers it, and names are found
+wait /bin/netcfg dhcp                  # back to DHCP: netd asks again, netcfg waits for the address
+wait /apps/tests/sbin/nettest ping     # ... and it works as before
+wait /apps/tests/sbin/fwtest           # the firewall: rules, tracked conversations, refusals, the log
+wait /apps/tests/bin/socktest          # BSD sockets (POSIX): loopback TCP/UDP, poll, select, HTTP
+wait /apps/tests/bin/gittest           # git, offline: init, add, commit, diff, branches, paths
+wait /apps/tests/bin/ossltest          # the OpenSSL API over Mbed TLS: certificates; HTTPS non-blocking
+wait /apps/tests/bin/linkstest         # the Links browser: -dump, a page on a pseudo-terminal, http/https
+wait /apps/tests/bin/libcurltest       # libcurl (for NetSurf): URL API; easy and multi over http/https
+wait /apps/tests/bin/nslibtest         # NetSurf libraries: HTML to DOM, CSS selection, PSL, Unicode, GIF/BMP
+wait /apps/tests/bin/imgtest          # image decoders (for NetSurf): libjpeg reference test, libpng, zlib
+wait /apps/tests/bin/fttest           # FreeType: its modules, TrueType (smooth, mono, SDF, stroked), BDF, gzip
+wait /apps/tests/bin/vorbistest       # Ogg Vorbis: encode a tone, decode it back (format, tag, pitch, error), seek
+wait /apps/tests/bin/webptest         # WebP: lossless/lossy round trip, an animation, metadata; writes /tmp/webptest/
+wait /apps/tests/bin/imagetest        # libimage: PNG, JPEG, PNM, WebP files, GIF/BMP/TGA from memory, errors
+wait /apps/tests/sbin/cliptest       # the clipboard: text to 4 KB, lists of files, images, sound, limits, another user, old programs, /bin/clip, Lua, Files
+wait /apps/tests/bin/dltest           # dlopen/dlsym: libraries loaded while running, their errors
+wait /apps/tests/bin/privlib          # a pack's own libraries: lib/ through $ORIGIN, started by init
+wait /apps/tests/bin/privtest         # the same through posix_spawn; a RUNPATH out of the pack, a copy outside one: refused
+wait /apps/tests/bin/tcctest          # libtcc.so: C compiled into memory, called, run; its errors
+wait /bin/tcc -o /tmp/tcchello /apps/tests/share/tcc/hello.c   # TinyCC makes a program on LeptOS...
+wait /tmp/tcchello compiled           # ...which runs (ld.so, libc.so)
+wait /bin/tcc -run /apps/tests/share/tcc/hello.c run           # and the same, compiled to memory and run
+wait /apps/tests/bin/ffitest          # libffi.so: calls described at run time, structs, varargs, closures
+wait /bin/tcc -run -lffi /apps/tests/share/tcc/ffi.c          # libffi from C that TinyCC compiled on LeptOS
+wait /apps/tests/bin/cryptotest       # Monocypher and our HMAC/HKDF/scrypt/base64/bech32 against RFC vectors
+wait /apps/tests/bin/minisigntest     # minisign: minisign 2.0.1's files verified, signed byte for byte; /bin/minisign
+wait /apps/tests/bin/pkgsigtest       # signed packs: pkg verify/keys; unsigned, unknown-key, unlisted, forged packs refused
+wait /apps/tests/sbin/patchtest      # system patches: lpatch info/apply/history/keys on a tree in /tmp; tampered, other key, other version, local changes refused
+wait /apps/tests/bin/agetest         # age: files age 1.4 made (keys, armor, chunks, passphrases); round trips; tampering
+wait /apps/tests/bin/sshsigtest      # ssh-keygen and signed git commits/tags: byte-identical to OpenSSH and git; checks
+wait /apps/tests/bin/intltest        # libintl.so: gettext/ngettext/pgettext, Polish plurals, hu_HU -> hu, LANGUAGE
+wait /apps/tests/bin/intlsystest     # the system's catalogs (/usr/share/locale, src/locale) through native lib/intl.c
+wait /apps/tests/bin/sdltest         # libSDL2.so: our drivers; windows, the renderer, OpenGL, timers, threads, audio, events, paths
+wait /apps/tests/bin/mgftest         # libmgf.so: widgets, hit testing, painting and clipping, input, focus, signals, timers
+wait /apps/tests/bin/canvastest      # the patch window: boxes, cables, linking and choosing with the mouse and the keys
+wait /bin/lua /apps/tests/share/lua/mgfluatest.lua  # require "mgf": widgets, handlers, lists, trees, menus, shortcuts, .ui forms by name, errors, timers
+wait /apps/tests/bin/gametest        # libgame.so: achievements, progress, stats, saves, translations, time played
+wait /bin/env HOME=/tmp/gameluatest LEPT_APP=gluatest LEPT_APP_DIR=/apps/tests/share/game LANG=de_DE.UTF-8 /bin/lua /apps/tests/share/lua/gameluatest.lua  # require "game": achievements, stats, saves from Lua
+wait /apps/gears/bin/gears -frames 60   # SDL + OpenGL: a timed run of the gears demo, its frame rate in the log
+wait /apps/gears/bin/gears -frames 60 -preset 3   # ... and with a post-processing preset (docs/opengl.md)
+wait /bin/glinfo -b                     # OpenGL: what it says of itself, its limits, the post effects, a short benchmark
+wait /bin/lua /apps/edit/share/edit/edit.lua --test  # the text editor: typing, undo/redo, selection, clipboard, indent, find/replace, colours, keys with modifiers
+wait /bin/lua /apps/archives/share/archives/archives.lua --test  # the archive manager: zip, tar.gz, tar and gz packed, listed, unpacked in part and whole
+wait /bin/lua --pack /apps/tests/share/luapack /apps/tests/share/luapack/main.lua  # a structured Lua pack: lua.path folders on package.path, folders outside the pack skipped
+wait /bin/lua --pack /apps/tests/share/luapack /apps/tests/share/luapack/apptest.lua  # require "app": who (the manifest), folders, settings (serialize), timers, app.run
+wait /bin/lua --pack /apps/tests/share/luapack /apps/tests/share/luapack/cmodtest.lua  # Lua C modules: lib/lua/cmod.so through require (dlopen), userdata, __gc, loadlib, lua.modules versions
+wait /bin/lua --pack /apps/tests/share/luapack /apps/tests/share/luapack/modtest.lua  # what a module offers: sys.modules(), lua -m
+wait /bin/lua --test /apps/tests/share/luapack  # require "test": diff (test.eq's comparison), test.eq, ok, raises
+wait /bin/lua /apps/tests/share/luapack/runnertest.lua  # lua --test itself: failures reported with their line, errors, exit status
+wait /bin/lua --test /apps/imageview  # the image viewer's unit tests (tests/*.lua: src/view.lua, src/folder.lua), through require "test"
+wait /bin/lua --pack /apps/imageview /apps/imageview/main.lua --test /apps/tests/share/imgtest  # the image viewer: a folder, next/previous, zoom, turning, smooth scaling
+wait /bin/lua --pack /apps/epubreader /apps/epubreader/share/epubreader/epubreader.lua --test  # the e-book reader: escaped names, comments, missing chapters, the place kept when the text grows
+wait /bin/lua /apps/jukebox/share/jukebox/jukebox.lua --test /usr/share/sounds/test-523hz.mp3 /usr/share/sounds/test-784hz.flac /tmp/tone.ogg /tmp/chime.wav  # the music player plays, pauses, seeks, repeats
+wait /apps/tests/bin/radioserve /bin/lua /apps/tests/share/lua/radiotest.lua  # internet radio against a pretend station: resolve, ICY titles, MP3/Ogg, errors
+wait /apps/tests/bin/radioserve /bin/lua /apps/jukebox/share/jukebox/jukebox.lua --radio-test  # the jukebox plays the pretend station
+wait /bin/lua /apps/tests/share/lua/gfxwaittest.lua  # gfx.wait: two windows, each one's events with e.window
+wait /bin/lua /apps/tests/share/lua/gfxpadtest.lua   # gfx.pads, gfx.pad, gfx.rumble: no pad, and any pad plugged in
+wait /bin/lua /apps/tests/share/lua/gfximagetest.lua  # gfx 1.6 images: pixel, rotate, flip, smooth scale; gfx 1.7: savepng, screenshot
+wait /bin/wndls --test       # WIN_LIST: a window's title, size and user; refused to others
+wait /bin/screenshot --test  # PNG writing (libimage 1.1), WIN_SHOT: the screen, a window, the refusals (a read-only buffer)
+wait /apps/tests/sbin/modetest      # screen modes: switch to 800x600 and 1280x1024 and back; windows follow (VMSVGA; SKIP without)
+wait /apps/tests/sbin/drvtest      # LAST: kills the network driver; the kernel must stop its device (DMA)
+

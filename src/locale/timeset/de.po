@@ -1,0 +1,135 @@
+# LeptOS: German translation of the "timeset" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-18 06:01+0100\n"
+"PO-Revision-Date: 2026-12-18 04:30+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/timeset/timeset.c:48 src/user/apps/timeset/timeset.ui:86
+msgid "12 hours (3:04 PM)"
+msgstr "12 Stunden (3:04 PM)"
+
+#: src/user/apps/timeset/timeset.c:48 src/user/apps/timeset/timeset.ui:87
+msgid "24 hours (15:04)"
+msgstr "24 Stunden (15:04)"
+
+#: src/user/apps/timeset/timeset.c:48 src/user/apps/timeset/timeset.ui:85
+msgid "As the language has it"
+msgstr "Wie in der Sprache üblich"
+
+#. TRANSLATORS: the date, the time, then the zone's abbreviation, its
+#. offset from UTC and its name: "Friday, December 18, 2026, 3:04 PM
+#. (CET, UTC+01:00, Europe/Budapest)".
+#. UTC: its name says it all
+#. TRANSLATORS: the date, the time, then the time zone: "Friday,
+#. December 18, 2026, 3:04 PM (UTC)".
+#: src/user/apps/timeset/timeset.c:319
+#, c-format
+msgid "%s, %s (%s)"
+msgstr "%s, %s (%s)"
+
+#: src/user/apps/timeset/timeset.c:321
+#, c-format
+msgid "%s, %s (%s, %s, %s)"
+msgstr "%s, %s (%s, %s, %s)"
+
+#: src/user/apps/timeset/timeset.c:330
+msgid "The clock has not been set from the internet yet."
+msgstr "Die Uhr wurde noch nicht aus dem Internet gestellt."
+
+#: src/user/apps/timeset/timeset.c:340
+#, c-format
+msgid "The last try, %s, failed: %s"
+msgstr "Der letzte Versuch (%s) ist fehlgeschlagen: %s"
+
+#: src/user/apps/timeset/timeset.c:351
+#, c-format
+msgid "Last set %s from %s: it was %s s off."
+msgstr "Zuletzt gestellt %s von %s: sie ging %s s falsch."
+
+#: src/user/apps/timeset/timeset.c:353
+#, c-format
+msgid "Last checked %s with %s: the clock was right."
+msgstr "Zuletzt geprüft %s mit %s: die Uhr ging richtig."
+
+#: src/user/apps/timeset/timeset.c:406
+#, c-format
+msgid "Could not run sudo: %s."
+msgstr "sudo konnte nicht ausgeführt werden: %s."
+
+#: src/user/apps/timeset/timeset.c:408
+msgid "The change was not made."
+msgstr "Die Änderung wurde nicht vorgenommen."
+
+#: src/user/apps/timeset/timeset.c:429
+msgid "Date and Time: the zone list does not fit in its window."
+msgstr "Datum und Uhrzeit: die Zeitzonenliste passt nicht in das Fenster."
+
+#: src/user/apps/timeset/timeset.c:466
+msgid "Done."
+msgstr "Fertig."
+
+#: src/user/apps/timeset/timeset.c:475
+msgid "Could not save the clock's hours in your settings."
+msgstr "Das Uhrzeitformat konnte nicht in Ihren Einstellungen gespeichert werden."
+
+#: src/user/apps/timeset/timeset.c:485
+msgid ""
+"To set the date and time by hand, turn off setting it automatically from the "
+"internet: it would soon set the clock back."
+msgstr "Um Datum und Uhrzeit von Hand zu stellen, schalten Sie das automatische Stellen aus dem Internet aus: es würde die Uhr bald zurückstellen."
+
+#: src/user/apps/timeset/timeset.c:494
+msgid ""
+"The date is written 2026-12-18 and the time 14:30 or 14:30:05 (years 2000 to "
+"2099)."
+msgstr "Das Datum wird 2026-12-18 geschrieben, die Uhrzeit 14:30 oder 14:30:05 (Jahre 2000 bis 2099)."
+
+#: src/user/apps/timeset/timeset.ui:12
+msgid "Date and Time"
+msgstr "Datum und Uhrzeit"
+
+#: src/user/apps/timeset/timeset.ui:24
+msgid "Time zone"
+msgstr "Zeitzone"
+
+#: src/user/apps/timeset/timeset.ui:28
+msgid "Type to search: a city or a region"
+msgstr "Suchen: eine Stadt oder Region"
+
+#: src/user/apps/timeset/timeset.ui:43
+msgid "Clock"
+msgstr "Uhr"
+
+#: src/user/apps/timeset/timeset.ui:47
+msgid "Set the time automatically from the internet"
+msgstr "Uhrzeit automatisch aus dem Internet stellen"
+
+#: src/user/apps/timeset/timeset.ui:59
+msgid "Set the date and time by hand:"
+msgstr "Datum und Uhrzeit von Hand stellen:"
+
+#: src/user/apps/timeset/timeset.ui:63
+msgid "Date"
+msgstr "Datum"
+
+#: src/user/apps/timeset/timeset.ui:72
+msgid "Time"
+msgstr "Uhrzeit"
+
+#: src/user/apps/timeset/timeset.ui:81
+msgid "Clock shows"
+msgstr "Die Uhr zeigt"
+
+#: src/user/apps/timeset/timeset.ui:97
+msgid "Set from the internet now"
+msgstr "Jetzt aus dem Internet stellen"

@@ -1,0 +1,11 @@
+# The network: how eth0 gets its address. Change it with netcfg
+# (or the Network window in Settings); netd reads it at start.
+#   mode=dhcp    from the network's DHCP server (the usual)
+#   mode=static  the address below, set by hand
+#   address=     static: the address and the network's size (10.0.2.15/24)
+#   router=      static: where everything off our network goes
+#   dns=         the DNS server (DHCP: optional, used instead of the server's)
+mode=dhcp
+address=
+router=
+dns=

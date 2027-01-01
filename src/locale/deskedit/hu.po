@@ -1,0 +1,52 @@
+# LeptOS: Hungarian translation of the "deskedit" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 07:03+0100\n"
+"PO-Revision-Date: 2026-12-16 00:38+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/programs/deskedit/deskedit.c:62
+#: src/user/programs/deskedit/deskedit.c:167
+msgid "New desktop file"
+msgstr "Új asztali fájl"
+
+#: src/user/programs/deskedit/deskedit.c:63
+msgid "Name"
+msgstr "Név"
+
+#: src/user/programs/deskedit/deskedit.c:64
+msgid "Command"
+msgstr "Parancs"
+
+#: src/user/programs/deskedit/deskedit.c:67
+#: src/user/programs/deskedit/deskedit.c:68
+msgid "Save"
+msgstr "Mentés"
+
+#: src/user/programs/deskedit/deskedit.c:70
+#: src/user/programs/deskedit/deskedit.c:71
+msgid "Cancel"
+msgstr "Mégse"
+
+#: src/user/programs/deskedit/deskedit.c:98
+msgid "Give it a name first."
+msgstr "Előbb adjon nevet neki."
+
+#: src/user/programs/deskedit/deskedit.c:112
+#, c-format
+msgid "%s is there already. Replace it?"
+msgstr "A(z) %s már létezik. Lecseréli?"
+
+#: src/user/programs/deskedit/deskedit.c:124
+msgid "It could not be saved."
+msgstr "Nem sikerült menteni."

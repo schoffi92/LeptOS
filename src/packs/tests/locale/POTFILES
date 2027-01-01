@@ -1,0 +1,2 @@
+# The sources of the tests pack's domain, "tests" (mk/locale.mk): intltest's.
+src/user/apps/intltest/intltest.c

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Contacts
+Name[hu]=Névjegyek
+Name[de]=Kontakte
+Name[fr]=Contacts
+Exec=applaunch contacts
+Icon=contacts

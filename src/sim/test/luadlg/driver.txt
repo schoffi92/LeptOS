@@ -1,0 +1,18 @@
+# simdriver's script for luadlg (main.lua): answer each dialog.
+wait
+shot dlg-message
+key enter
+wait
+type jack
+shot dlg-input
+key enter
+wait
+type out.txt
+shot dlg-save
+key enter
+wait
+shot dlg-color
+key enter
+wait
+key esc
+sleep 500

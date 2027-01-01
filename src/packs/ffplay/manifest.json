@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "name": "ffplay",
+  "version": "9.1",
+  "title": "Video Player",
+  "title[hu]": "Videolejátszó",
+  "title[de]": "Videoplayer",
+  "title[fr]": "Lecteur vidéo",
+  "description": "Films and music videos with sound (MKV, MP4, WebM, AVI, MPEG, Ogg, FLV, WMV): FFmpeg's ffplay on SDL 2. Space pauses, the arrow keys seek, f is full screen, q quits.",
+  "description[hu]": "Filmek és zenei videók hanggal (MKV, MP4, WebM, AVI, MPEG, Ogg, FLV, WMV): az FFmpeg ffplay lejátszója SDL 2-n. Szóköz: szünet, nyilak: tekerés, f: teljes képernyő, q: kilépés.",
+  "description[de]": "Filme und Musikvideos mit Ton (MKV, MP4, WebM, AVI, MPEG, Ogg, FLV, WMV): FFmpegs ffplay auf SDL 2. Leertaste pausiert, die Pfeiltasten spulen, f schaltet Vollbild, q beendet.",
+  "description[fr]": "Films et clips avec le son (MKV, MP4, WebM, AVI, MPEG, Ogg, FLV, WMV) : ffplay de FFmpeg sur SDL 2. Espace met en pause, les flèches avancent ou reculent, f passe en plein écran, q quitte.",
+  "company": "The FFmpeg developers (ported to LeptOS)",
+  "type": "native-app",
+  "entry": {
+    "exec": "bin/videoplay",
+    "args": ["${pack}/bin/ffplay"]
+  },
+  "file_types": [".mkv", ".webm", ".mp4", ".m4v", ".mov", ".avi", ".mpg", ".mpeg", ".ts", ".ogv", ".flv", ".wmv", ".3gp"],
+  "files": [
+    { "path": "bin/videoplay", "mode": "0755", "uid": 0, "gid": 0 },
+    { "path": "bin/ffplay", "mode": "0755", "uid": 0, "gid": 0 },
+    { "path": "share/ffplay/LICENSE.md", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/ffplay/COPYING.LGPLv2.1", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/applications/VideoPlayer.desktop", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

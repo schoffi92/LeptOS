@@ -1,0 +1,106 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the LeptOS package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/packs/imageview/main.lua:89
+msgid "Loading..."
+msgstr ""
+
+#: src/packs/imageview/main.lua:94
+msgid "cannot be read"
+msgstr ""
+
+#: src/packs/imageview/main.lua:130 src/packs/imageview/main.lua:202
+msgid "No pictures in this folder"
+msgstr ""
+
+#: src/packs/imageview/main.lua:193
+#, lua-format
+msgid "Move %s to the Trash?"
+msgstr ""
+
+#: src/packs/imageview/main.lua:197
+#, lua-format
+msgid ""
+"%s could not be moved to the Trash:\n"
+"%s"
+msgstr ""
+
+#: src/packs/imageview/main.lua:227
+msgid "Fit"
+msgstr ""
+
+#: src/packs/imageview/main.lua:230
+msgid "Turn"
+msgstr ""
+
+#: src/packs/imageview/main.lua:231
+msgid "Slideshow"
+msgstr ""
+
+#: src/packs/imageview/main.lua:232
+msgid "Delete"
+msgstr ""
+
+#: src/packs/imageview/main.lua:253
+msgid "(turned)"
+msgstr ""
+
+#: src/packs/imageview/main.lua:254
+msgid "slideshow"
+msgstr ""
+
+#: src/packs/imageview/main.lua:260
+msgid "Left, Right, PgUp, PgDn: previous / next picture"
+msgstr ""
+
+#: src/packs/imageview/main.lua:261
+msgid "Home, End: first / last"
+msgstr ""
+
+#: src/packs/imageview/main.lua:262
+msgid "Wheel, + and -: zoom; 0 or F: fit; 1: actual size"
+msgstr ""
+
+#: src/packs/imageview/main.lua:263
+msgid "Drag, arrows: move a zoomed picture"
+msgstr ""
+
+#: src/packs/imageview/main.lua:264
+msgid "R, Shift+R: turn right / left; H, V: mirror"
+msgstr ""
+
+#: src/packs/imageview/main.lua:265
+msgid "S: slideshow; Del: move to the Trash"
+msgstr ""
+
+#: src/packs/imageview/main.lua:266
+msgid "Ctrl+C: copy the picture"
+msgstr ""
+
+#: src/packs/imageview/main.lua:267
+msgid "Ctrl+O: open; Alt+Enter: properties; Esc: close"
+msgstr ""
+
+#: src/packs/imageview/main.lua:385
+msgid "The picture could not be copied: the clipboard holds at most 32 MB."
+msgstr ""
+
+#: src/packs/imageview/main.lua:453
+msgid "Image Viewer"
+msgstr ""

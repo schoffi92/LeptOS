@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "name": "luaterm",
+  "version": "1.0",
+  "type": "lua-app",
+  "terminal": true,
+  "entry": { "script": "share/luaterm/main.lua", "args": [] },
+  "lua": { "version": "5.5", "modules": { "term": "1.1" } },
+  "title": "Simulator terminal test",
+  "description": "make sim-check: a terminal app in the LeptOS simulator.",
+  "company": "LeptOS project",
+  "files": [
+    { "path": "share/luaterm/main.lua", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

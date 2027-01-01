@@ -1,0 +1,2 @@
+# The sources of the "runas" domain (mk/locale.mk).
+src/user/programs/runas/runas.c

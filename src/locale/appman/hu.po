@@ -1,0 +1,193 @@
+# LeptOS: Hungarian translation of the "appman" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-16 00:38+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/programs/appman/appman.c:307
+msgid "No sudo service or terminal service."
+msgstr "Nincs sudo- vagy terminálszolgáltatás."
+
+#: src/user/programs/appman/appman.c:319
+msgid "The sudo service failed."
+msgstr "A sudo szolgáltatás hibázott."
+
+#: src/user/programs/appman/appman.c:321
+msgid ""
+"Only an administrator may install or remove apps\n"
+"(Settings, Users)."
+msgstr ""
+"Alkalmazást csak rendszergazda telepíthet vagy távolíthat el\n"
+"(Beállítások, Felhasználók)."
+
+#: src/user/programs/appman/appman.c:322
+msgid "Wrong password."
+msgstr "Hibás jelszó."
+
+#: src/user/programs/appman/appman.c:323
+msgid "The sudo service could not start pkg."
+msgstr "A sudo szolgáltatás nem tudta elindítani a pkg programot."
+
+#: src/user/programs/appman/appman.c:410
+msgid "Could not install that pack."
+msgstr "A csomag nem telepíthető."
+
+#: src/user/programs/appman/appman.c:413
+msgid ""
+"Could not install that pack: its files do not match its\n"
+"checksums (SHA256SUMS). It is damaged or was changed."
+msgstr ""
+"A csomag nem telepíthető: a fájljai nem egyeznek az\n"
+"ellenőrzőösszegekkel (SHA256SUMS). Sérült, vagy módosították."
+
+#: src/user/programs/appman/appman.c:417
+msgid ""
+"Could not install that pack: it is not signed.\n"
+"Only packs signed by a trusted key are installed\n"
+"(as root: pkg install --allow-untrusted installs it anyway)."
+msgstr ""
+"A csomag nem telepíthető: nincs aláírva.\n"
+"Csak megbízható kulccsal aláírt csomag települ\n"
+"(rootként a pkg install --allow-untrusted mégis telepíti)."
+
+#: src/user/programs/appman/appman.c:422
+msgid ""
+"Could not install that pack: it is signed by a key\n"
+"this system does not trust (see pkg keys and /etc/pkg/keys)."
+msgstr ""
+"A csomag nem telepíthető: olyan kulcs írta alá,\n"
+"amelyben ez a rendszer nem bízik (lásd: pkg keys és /etc/pkg/keys)."
+
+#: src/user/programs/appman/appman.c:427
+msgid ""
+"Could not install that pack: its signature does not match.\n"
+"It was changed after it was signed."
+msgstr ""
+"A csomag nem telepíthető: az aláírása nem egyezik.\n"
+"Az aláírás után módosították."
+
+#: src/user/programs/appman/appman.c:431
+msgid ""
+"Could not install that pack: it needs a library that is\n"
+"not installed, or is too old. Install or update its\n"
+"library pack first (the system log says which)."
+msgstr ""
+"A csomag nem telepíthető: olyan könyvtár kell neki, amely\n"
+"nincs telepítve, vagy túl régi. Előbb telepítse vagy frissítse\n"
+"a könyvtárcsomagját (a rendszernapló megmondja, melyiket)."
+
+#: src/user/programs/appman/appman.c:436
+msgid ""
+"Could not install that library pack: it would replace\n"
+"a library of the system or of another pack."
+msgstr ""
+"A könyvtárcsomag nem telepíthető: lecserélné a rendszer\n"
+"vagy egy másik csomag egyik könyvtárát."
+
+#: src/user/programs/appman/appman.c:440
+msgid ""
+"Could not install that pack.\n"
+"It may be invalid.\n"
+"See the system log for why."
+msgstr ""
+"A csomag nem telepíthető.\n"
+"Lehet, hogy érvénytelen.\n"
+"Az okát a rendszernapló mutatja."
+
+#: src/user/programs/appman/appman.c:453
+#, c-format
+msgid "Remove the app \"%s\"? Its files will be deleted."
+msgstr "Eltávolítja a(z) „%s” alkalmazást? A fájljai törlődnek."
+
+#: src/user/programs/appman/appman.c:460
+msgid ""
+"Could not remove that pack: other apps need its libraries.\n"
+"Remove them first (the system log says which)."
+msgstr ""
+"A csomag nem távolítható el: más alkalmazások használják a könyvtárait.\n"
+"Előbb azokat távolítsa el (a rendszernapló megmondja, melyeket)."
+
+#: src/user/programs/appman/appman.c:463
+msgid "Could not remove that app."
+msgstr "Az alkalmazás nem távolítható el."
+
+#: src/user/programs/appman/appman.c:465
+msgid ""
+"Could not remove that app.\n"
+"See the system log for why."
+msgstr ""
+"Az alkalmazás nem távolítható el.\n"
+"Az okát a rendszernapló mutatja."
+
+#: src/user/programs/appman/appman.c:484
+msgid "Could not start the app. See the system log for why."
+msgstr "Az alkalmazás nem indítható. Az okát a rendszernapló mutatja."
+
+#: src/user/programs/appman/appman.c:575
+msgid "(no apps installed)"
+msgstr "(nincs telepített alkalmazás)"
+
+#: src/user/programs/appman/appman.c:577
+#, c-format
+msgid "%d app installed. Installing and removing ask for your password."
+msgid_plural ""
+"%d apps installed. Installing and removing ask for your password."
+msgstr[0] ""
+"%d alkalmazás telepítve. A telepítés és az eltávolítás a jelszavát kéri."
+msgstr[1] ""
+"%d alkalmazás telepítve. A telepítés és az eltávolítás a jelszavát kéri."
+
+#: src/user/programs/appman/appman.c:613
+msgid "App Manager: too many apps for its window."
+msgstr "Alkalmazáskezelő: túl sok alkalmazás az ablakához."
+
+#: src/user/programs/appman/appman.c:678
+msgid "The App Manager cannot reach the registry (regd)."
+msgstr "Az alkalmazáskezelő nem éri el a nyilvántartást (regd)."
+
+#: src/user/programs/appman/appman.ui:14
+msgid "App Manager"
+msgstr "Alkalmazáskezelő"
+
+#: src/user/programs/appman/appman.ui:28
+msgid "Search:"
+msgstr "Keresés:"
+
+#: src/user/programs/appman/appman.ui:35
+msgid "Type to search"
+msgstr "Gépeljen a kereséshez"
+
+#: src/user/programs/appman/appman.ui:68
+msgid "Company: {company}"
+msgstr "Cég: {company}"
+
+#: src/user/programs/appman/appman.ui:94
+msgid "Size: {size}"
+msgstr "Méret: {size}"
+
+#: src/user/programs/appman/appman.ui:150
+msgid "Type: {type}"
+msgstr "Típus: {type}"
+
+#: src/user/programs/appman/appman.ui:160
+msgid "Launch"
+msgstr "Indítás"
+
+#: src/user/programs/appman/appman.ui:192
+msgid "Remove"
+msgstr "Eltávolítás"
+
+#: src/user/programs/appman/appman.ui:210
+msgid "Install..."
+msgstr "Telepítés..."

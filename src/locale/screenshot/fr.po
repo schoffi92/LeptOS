@@ -1,0 +1,83 @@
+# LeptOS: French translation of the "screenshot" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-28 06:58+0100\n"
+"PO-Revision-Date: 2026-12-17 22:12+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/user/apps/screenshot/screenshot.c:62
+msgid "only the desktop's user may take screenshots"
+msgstr "seul l'utilisateur du bureau peut faire des captures d'écran"
+
+#: src/user/apps/screenshot/screenshot.c:63
+msgid "not while the password prompt is up"
+msgstr "pas pendant que la demande de mot de passe est affichée"
+
+#: src/user/apps/screenshot/screenshot.c:64
+msgid "no display"
+msgstr "pas d'affichage"
+
+#: src/user/apps/screenshot/screenshot.c:70
+msgid "out of memory"
+msgstr "mémoire épuisée"
+
+#: src/user/apps/screenshot/screenshot.c:79
+msgid "the display refused"
+msgstr "l'affichage a refusé"
+
+#: src/user/apps/screenshot/screenshot.c:94
+msgid "the screen kept changing size"
+msgstr "la taille de l'écran changeait sans cesse"
+
+#: src/user/apps/screenshot/screenshot.c:290
+msgid ""
+"usage: screenshot [-w] [-a | -c] [-d SECONDS] [-q] [FILE]\n"
+"  -w  the active window, not the whole screen\n"
+"  -a  ask where to save it\n"
+"  -c  copy it to the clipboard instead of saving it\n"
+"  -d  wait SECONDS first\n"
+"  -q  no sound and no note in the strip\n"
+"  FILE  default: ~/Pictures/Screenshot-<date>-<time>.png\n"
+msgstr ""
+"usage : screenshot [-w] [-a | -c] [-d SECONDES] [-q] [FICHIER]\n"
+"  -w  la fenêtre active, pas tout l'écran\n"
+"  -a  demander où l'enregistrer\n"
+"  -c  dans le presse-papiers au lieu d'un fichier\n"
+"  -d  attendre d'abord SECONDES\n"
+"  -q  sans son ni note dans la barre\n"
+"  FICHIER  par défaut : ~/Pictures/Screenshot-<date>-<heure>.png\n"
+
+#: src/user/apps/screenshot/screenshot.c:331
+msgid "The screenshot is too big for the clipboard."
+msgstr "La capture d'écran est trop grande pour le presse-papiers."
+
+#: src/user/apps/screenshot/screenshot.c:332
+msgid "The screenshot could not be put on the clipboard."
+msgstr "La capture d'écran n'a pas pu être mise dans le presse-papiers."
+
+#: src/user/apps/screenshot/screenshot.c:339
+msgid "Screenshot copied"
+msgstr "Capture d'écran copiée"
+
+#: src/user/apps/screenshot/screenshot.c:356
+msgid "no folder to save it in (~/Pictures)"
+msgstr "pas de dossier où l'enregistrer (~/Pictures)"
+
+#: src/user/apps/screenshot/screenshot.c:365
+#, c-format
+msgid "Cannot save the screenshot as %s: %s"
+msgstr "Impossible d'enregistrer la capture sous %s : %s"
+
+#: src/user/apps/screenshot/screenshot.c:374
+msgid "Screenshot saved"
+msgstr "Capture enregistrée"

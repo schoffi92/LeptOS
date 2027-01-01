@@ -1,0 +1,2 @@
+# The sources of the paint pack's domain, "paint" (mk/locale.mk).
+src/user/programs/winpaint/winpaint.c

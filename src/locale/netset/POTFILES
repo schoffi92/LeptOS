@@ -1,0 +1,5 @@
+# The sources of the "netset" domain (mk/locale.mk); netconf.c for its
+# messages about wrong settings, which the window shows.
+src/user/apps/netset/netset.c
+src/user/apps/netset/netset.ui
+src/user/lib/netconf.c

@@ -1,0 +1,264 @@
+# LeptOS: French translation of the "games" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 17:45+0100\n"
+"PO-Revision-Date: 2026-12-20 19:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/user/apps/games/couch.c:140 src/user/apps/games/couch.c:205
+#: src/user/apps/games/games.c:399
+msgid "Games"
+msgstr "Jeux"
+
+#: src/user/apps/games/couch.c:142 src/user/apps/games/games.c:457
+msgid "No games are installed."
+msgstr "Aucun jeu n'est installé."
+
+#: src/user/apps/games/couch.c:143
+msgid "Esc / B: back"
+msgstr "Échap / B : retour"
+
+#: src/user/apps/games/couch.c:170
+msgid "Playing now"
+msgstr "En cours"
+
+#: src/user/apps/games/couch.c:173
+#, c-format
+msgid "Played: %s"
+msgstr "Temps de jeu : %s"
+
+#: src/user/apps/games/couch.c:179 src/user/apps/games/couch.c:354
+#, c-format
+msgid "Achievements: %d of %d"
+msgstr "Succès : %d sur %d"
+
+#: src/user/apps/games/couch.c:195
+msgid "Left/Right: choose    Enter / A: play    Esc / B: back"
+msgstr "Gauche/Droite : choisir    Entrée / A : jouer    Échap / B : retour"
+
+#: src/user/apps/games/couch.c:350
+#, c-format
+msgid "Playing for %s"
+msgstr "En jeu depuis %s"
+
+#: src/user/apps/games/couch.c:369
+#, c-format
+msgid "Latest: %s"
+msgstr "Dernier : %s"
+
+#: src/user/apps/games/couch.c:373
+msgid "Super+G again: close"
+msgstr "Super+G à nouveau : fermer"
+
+#: src/user/apps/games/games.c:163
+msgid "not yet"
+msgstr "pas encore"
+
+#: src/user/apps/games/games.c:165
+msgid "less than a minute"
+msgstr "moins d'une minute"
+
+#: src/user/apps/games/games.c:167
+#, c-format
+msgid "%lld min"
+msgstr "%lld min"
+
+#: src/user/apps/games/games.c:169
+#, c-format
+msgid "%lld h %02lld min"
+msgstr "%lld h %02lld min"
+
+#: src/user/apps/games/games.c:204 src/user/apps/games/games.c:248
+msgid "Hidden achievement"
+msgstr "Succès caché"
+
+#: src/user/apps/games/games.c:211
+msgid "locked"
+msgstr "verrouillé"
+
+#: src/user/apps/games/games.c:242
+#, c-format
+msgid "Unlocked %s"
+msgstr "Débloqué le %s"
+
+#: src/user/apps/games/games.c:244
+#, c-format
+msgid "Locked: %d of %d"
+msgstr "Verrouillé : %d sur %d"
+
+#: src/user/apps/games/games.c:246
+msgid "Locked"
+msgstr "Verrouillé"
+
+#: src/user/apps/games/games.c:249
+msgid "Keep playing to find out."
+msgstr "Continuez à jouer pour le découvrir."
+
+#: src/user/apps/games/games.c:275
+#, c-format
+msgid "%d time"
+msgid_plural "%d times"
+msgstr[0] "%d fois"
+msgstr[1] "%d fois"
+
+#: src/user/apps/games/games.c:281
+msgid "playing now"
+msgstr "en cours"
+
+#: src/user/apps/games/games.c:285
+msgid "never"
+msgstr "jamais"
+
+#: src/user/apps/games/games.c:289
+#, c-format
+msgid "%d of %d"
+msgstr "%d sur %d"
+
+#: src/user/apps/games/games.c:293
+msgid "none"
+msgstr "aucun"
+
+#: src/user/apps/games/games.c:310
+msgid "playing"
+msgstr "en cours"
+
+#: src/user/apps/games/games.c:343
+#, c-format
+msgid "Could not start %s: %s."
+msgstr "Impossible de lancer %s : %s."
+
+#: src/user/apps/games/games.c:407
+msgid "Game"
+msgstr "Jeu"
+
+#: src/user/apps/games/games.c:408
+msgid "Played"
+msgstr "Temps de jeu"
+
+#: src/user/apps/games/games.c:422
+msgid "Time played:"
+msgstr "Temps de jeu :"
+
+#: src/user/apps/games/games.c:423
+msgid "Played:"
+msgstr "Joué :"
+
+#: src/user/apps/games/games.c:424
+msgid "Last played:"
+msgstr "Dernière partie :"
+
+#: src/user/apps/games/games.c:430
+msgid "Achievements:"
+msgstr "Succès :"
+
+#: src/user/apps/games/games.c:434
+msgid "Achievement"
+msgstr "Succès"
+
+#: src/user/apps/games/games.c:435
+msgid "Unlocked"
+msgstr "Débloqué"
+
+#: src/user/apps/games/games.c:446
+msgid "Full screen"
+msgstr "Plein écran"
+
+#: src/user/apps/games/games.c:447
+msgid "Settings..."
+msgstr "Paramètres..."
+
+#: src/user/apps/games/games.c:449
+msgid "Graphics..."
+msgstr "Graphismes..."
+
+#: src/user/apps/games/games.c:450
+msgid "Play"
+msgstr "Jouer"
+
+#: src/user/apps/games/postdlg.c:31
+msgid "depth of field"
+msgstr "profondeur de champ"
+
+#: src/user/apps/games/postdlg.c:31
+msgid "off"
+msgstr "désactivé"
+
+#: src/user/apps/games/postdlg.c:31
+msgid "retro CRT"
+msgstr "écran cathodique rétro"
+
+#: src/user/apps/games/postdlg.c:31
+msgid "soft glow"
+msgstr "lueur douce"
+
+#: src/user/apps/games/postdlg.c:32
+msgid "8-bit"
+msgstr "8 bits"
+
+#: src/user/apps/games/postdlg.c:32
+msgid "film"
+msgstr "film"
+
+#: src/user/apps/games/postdlg.c:32
+msgid "fog"
+msgstr "brouillard"
+
+#: src/user/apps/games/postdlg.c:275
+msgid "No effects."
+msgstr "Aucun effet."
+
+#: src/user/apps/games/postdlg.c:277
+#, c-format
+msgid "%s (not taken: libGL refuses it)"
+msgstr "%s (non pris en compte : libGL la refuse)"
+
+#: src/user/apps/games/postdlg.c:334
+#, c-format
+msgid "Graphics effects: %s"
+msgstr "Effets graphiques : %s"
+
+#: src/user/apps/games/postdlg.c:336
+msgid "Graphics effects for all games"
+msgstr "Effets graphiques pour tous les jeux"
+
+#: src/user/apps/games/postdlg.c:344
+msgid "The same as all games (Settings)"
+msgstr "Comme pour tous les jeux (Paramètres)"
+
+#: src/user/apps/games/postdlg.c:345
+msgid "Its own effects:"
+msgstr "Ses propres effets :"
+
+#: src/user/apps/games/postdlg.c:350
+msgid ""
+"Games drawn with OpenGL show their picture through these effects. A game may "
+"have its own instead (Graphics...)."
+msgstr ""
+"Les jeux dessinés avec OpenGL affichent leur image à travers ces effets. Un "
+"jeu peut avoir les siens à la place (Graphismes...)."
+
+#: src/user/apps/games/postdlg.c:363
+msgid "Custom"
+msgstr "Personnalisé"
+
+#: src/user/apps/games/postdlg.c:364
+msgid "Preset:"
+msgstr "Préréglage :"
+
+#: src/user/apps/games/postdlg.c:385
+msgid "Preview:"
+msgstr "Aperçu :"
+
+#: src/user/apps/games/postdlg.c:411
+msgid "The settings could not be saved."
+msgstr "Les paramètres n'ont pas pu être enregistrés."

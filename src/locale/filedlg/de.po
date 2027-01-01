@@ -1,0 +1,73 @@
+# LeptOS: German translation of the "filedlg" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2027-01-01 05:38+0100\n"
+"PO-Revision-Date: 2026-12-16 00:07+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/programs/filedlg/filedlg.c:279
+#, c-format
+msgid "%s is a folder."
+msgstr "%s ist ein Ordner."
+
+#: src/user/programs/filedlg/filedlg.c:283
+#, c-format
+msgid "%s is there already. Replace it?"
+msgstr "%s gibt es schon. Ersetzen?"
+
+#: src/user/programs/filedlg/filedlg.c:295
+#: src/user/programs/filedlg/filedlg.c:335
+msgid "The name is too long."
+msgstr "Der Name ist zu lang."
+
+#: src/user/programs/filedlg/filedlg.c:313
+#, c-format
+msgid "There is no folder %s."
+msgstr "Es gibt keinen Ordner %s."
+
+#: src/user/programs/filedlg/filedlg.c:423
+#, c-format
+msgid "Folder: %s"
+msgstr "Ordner: %s"
+
+#: src/user/programs/filedlg/filedlg.c:426
+msgid "Name"
+msgstr "Name"
+
+#: src/user/programs/filedlg/filedlg.c:529
+msgid "Save File"
+msgstr "Datei speichern"
+
+#: src/user/programs/filedlg/filedlg.c:530
+msgid "Choose Folder"
+msgstr "Ordner wählen"
+
+#: src/user/programs/filedlg/filedlg.c:530
+msgid "Open File"
+msgstr "Datei öffnen"
+
+#: src/user/programs/filedlg/filedlg.c:531
+msgid "Choose"
+msgstr "Wählen"
+
+#: src/user/programs/filedlg/filedlg.c:531
+msgid "Open"
+msgstr "Öffnen"
+
+#: src/user/programs/filedlg/filedlg.c:531
+msgid "Save"
+msgstr "Speichern"
+
+#: src/user/programs/filedlg/filedlg.c:532
+msgid "Cancel"
+msgstr "Abbrechen"

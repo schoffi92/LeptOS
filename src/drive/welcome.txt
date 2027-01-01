@@ -1,0 +1,2 @@
+Welcome to LeptOS!
+This file was put on the drive by mkratfs when the image was built.

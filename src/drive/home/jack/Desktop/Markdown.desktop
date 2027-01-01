@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Markdown Editor
+Name[hu]=Markdown-szerkesztő
+Name[de]=Markdown-Editor
+Name[fr]=Éditeur Markdown
+Exec=applaunch mdedit
+Icon=mdedit

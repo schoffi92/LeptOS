@@ -1,0 +1,4 @@
+# The sources of the contacts pack's domain, "contacts" (mk/locale.mk).
+src/user/apps/contacts/contacts.c
+src/user/apps/contacts/edit.c
+src/user/lib/pimui/pimui.c

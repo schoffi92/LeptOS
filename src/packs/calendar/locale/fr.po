@@ -1,0 +1,644 @@
+# LeptOS: French translation of the "calendar" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-30 18:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/user/apps/calendar/calendar.c:108 src/user/apps/calendar/edit.c:798
+#: src/user/apps/pimd/pimd.c:43
+msgid "(no title)"
+msgstr "(sans titre)"
+
+#: src/user/apps/calendar/calendar.c:166
+#, c-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d jour"
+msgstr[1] "%d jours"
+
+#: src/user/apps/calendar/calendar.c:167
+msgid "all day"
+msgstr "toute la journée"
+
+#: src/user/apps/calendar/calendar.c:214
+#, c-format
+msgid "%d event found"
+msgid_plural "%d events found"
+msgstr[0] "%d événement trouvé"
+msgstr[1] "%d événements trouvés"
+
+#: src/user/apps/calendar/calendar.c:215
+#, c-format
+msgid "From %s"
+msgstr "À partir du %s"
+
+#: src/user/apps/calendar/calendar.c:396
+msgid "There is no account yet: File, Accounts."
+msgstr "Il n'y a pas encore de compte : Fichier, Comptes."
+
+#: src/user/apps/calendar/calendar.c:399 src/user/apps/calendar/calendar.c:408
+#: src/user/apps/calendar/calendar.c:623
+msgid "Synchronising..."
+msgstr "Synchronisation..."
+
+#: src/user/apps/calendar/calendar.c:432
+#, c-format
+msgid "%.300s could not be read."
+msgstr "%.300s n'a pas pu être lu."
+
+#: src/user/apps/calendar/calendar.c:444
+#, c-format
+msgid "%d event added"
+msgid_plural "%d events added"
+msgstr[0] "%d événement ajouté"
+msgstr[1] "%d événements ajoutés"
+
+#: src/user/apps/calendar/calendar.c:467
+msgid "The file could not be written."
+msgstr "Le fichier n'a pas pu être écrit."
+
+#: src/user/apps/calendar/calendar.c:468
+msgid "Exported."
+msgstr "Exporté."
+
+#: src/user/apps/calendar/calendar.c:489
+msgid "Synchronised."
+msgstr "Synchronisé."
+
+#: src/user/apps/calendar/calendar.c:518
+msgid "&Open..."
+msgstr "&Ouvrir..."
+
+#: src/user/apps/calendar/calendar.c:519 src/user/lib/pimui/pimui.c:212
+msgid "&Delete..."
+msgstr "&Supprimer..."
+
+#: src/user/apps/calendar/calendar.c:521 src/user/apps/calendar/calendar.c:530
+msgid "&New Event..."
+msgstr "&Nouvel événement..."
+
+#: src/user/apps/calendar/calendar.c:531
+msgid "&Open Event..."
+msgstr "&Ouvrir l'événement..."
+
+#: src/user/apps/calendar/calendar.c:532
+msgid "&Delete Event..."
+msgstr "&Supprimer l'événement..."
+
+#: src/user/apps/calendar/calendar.c:534
+msgid "&Import..."
+msgstr "&Importer..."
+
+#: src/user/apps/calendar/calendar.c:535
+msgid "&Export the Calendar..."
+msgstr "&Exporter l'agenda..."
+
+#: src/user/apps/calendar/calendar.c:537
+msgid "&Accounts..."
+msgstr "&Comptes..."
+
+#: src/user/apps/calendar/calendar.c:538
+msgid "&Synchronise"
+msgstr "S&ynchroniser"
+
+#: src/user/apps/calendar/calendar.c:540
+msgid "&Quit"
+msgstr "&Quitter"
+
+#: src/user/apps/calendar/calendar.c:541
+msgid "&File"
+msgstr "&Fichier"
+
+#: src/user/apps/calendar/calendar.c:544
+msgid "&Agenda"
+msgstr "&Liste"
+
+#: src/user/apps/calendar/calendar.c:544
+msgid "&Day"
+msgstr "&Jour"
+
+#: src/user/apps/calendar/calendar.c:544
+msgid "&Month"
+msgstr "&Mois"
+
+#: src/user/apps/calendar/calendar.c:544
+msgid "&Week"
+msgstr "&Semaine"
+
+#: src/user/apps/calendar/calendar.c:550
+msgid "&Today"
+msgstr "&Aujourd'hui"
+
+#: src/user/apps/calendar/calendar.c:551
+msgid "&Earlier"
+msgstr "&Précédent"
+
+#: src/user/apps/calendar/calendar.c:552
+msgid "&Later"
+msgstr "Sui&vant"
+
+#: src/user/apps/calendar/calendar.c:553
+msgid "&Find..."
+msgstr "&Rechercher..."
+
+#: src/user/apps/calendar/calendar.c:555
+msgid "&New Calendar..."
+msgstr "&Nouvel agenda..."
+
+#: src/user/apps/calendar/calendar.c:556
+msgid "&Change the Calendar..."
+msgstr "Modi&fier l'agenda..."
+
+#: src/user/apps/calendar/calendar.c:557
+msgid "&View"
+msgstr "&Affichage"
+
+#: src/user/apps/calendar/calendar.c:561 src/user/apps/calendar/edit.c:598
+msgid "New Event"
+msgstr "Nouvel événement"
+
+#: src/user/apps/calendar/calendar.c:561 src/user/apps/pimd/pimd.c:71
+msgid "Today"
+msgstr "Aujourd'hui"
+
+#: src/user/apps/calendar/calendar.c:562
+msgid "Agenda"
+msgstr "Liste"
+
+#: src/user/apps/calendar/calendar.c:562 src/user/apps/calendar/calendar.c:587
+#: src/user/apps/calendar/edit.c:502
+msgid "Day"
+msgstr "Jour"
+
+#: src/user/apps/calendar/calendar.c:562
+msgid "Month"
+msgstr "Mois"
+
+#: src/user/apps/calendar/calendar.c:562
+msgid "Synchronise"
+msgstr "Synchroniser"
+
+#: src/user/apps/calendar/calendar.c:562
+msgid "Week"
+msgstr "Semaine"
+
+#: src/user/apps/calendar/calendar.c:573
+msgid "Calendars:"
+msgstr "Agendas :"
+
+#: src/user/apps/calendar/calendar.c:583
+msgid "Search a year back and two ahead"
+msgstr "Rechercher sur un an passé et deux à venir"
+
+#: src/user/apps/calendar/calendar.c:588
+msgid "Time"
+msgstr "Heure"
+
+#: src/user/apps/calendar/calendar.c:589
+msgid "What"
+msgstr "Quoi"
+
+#: src/user/apps/calendar/calendar.c:590
+msgid "Where"
+msgstr "Où"
+
+#: src/user/apps/calendar/calendar.c:591 src/user/apps/calendar/calendar.c:612
+#: src/user/apps/pimd/pimd.c:90 src/user/lib/pimui/pimui.c:118
+#: src/user/lib/pimui/pimui.c:196
+msgid "Calendar"
+msgstr "Agenda"
+
+#: src/user/apps/calendar/edit.c:338
+msgid "&Only this one"
+msgstr "&Seulement celui-ci"
+
+#: src/user/apps/calendar/edit.c:339
+msgid "This one and all &later ones"
+msgstr "Celui-ci et tous les s&uivants"
+
+#: src/user/apps/calendar/edit.c:340
+msgid "&All of them"
+msgstr "&Tous"
+
+#: src/user/apps/calendar/edit.c:362
+msgid "This calendar can only be read."
+msgstr "Cet agenda est en lecture seule."
+
+#: src/user/apps/calendar/edit.c:366
+msgid "Delete"
+msgstr "Supprimer"
+
+#: src/user/apps/calendar/edit.c:366
+msgid "It repeats. Delete:"
+msgstr "Il se répète. Supprimer :"
+
+#: src/user/apps/calendar/edit.c:368
+#, c-format
+msgid "Delete \"%.300s\"?"
+msgstr "Supprimer « %.300s » ?"
+
+#: src/user/apps/calendar/edit.c:372
+msgid "It could not be deleted."
+msgstr "La suppression a échoué."
+
+#: src/user/apps/calendar/edit.c:388
+msgid "None"
+msgstr "Aucun"
+
+#: src/user/apps/calendar/edit.c:389
+msgid "When it begins"
+msgstr "Au début"
+
+#: src/user/apps/calendar/edit.c:390
+#, c-format
+msgid "%d week before"
+msgid_plural "%d weeks before"
+msgstr[0] "%d semaine avant"
+msgstr[1] "%d semaines avant"
+
+#: src/user/apps/calendar/edit.c:391
+#, c-format
+msgid "%d day before"
+msgid_plural "%d days before"
+msgstr[0] "%d jour avant"
+msgstr[1] "%d jours avant"
+
+#: src/user/apps/calendar/edit.c:392
+#, c-format
+msgid "%d hour before"
+msgid_plural "%d hours before"
+msgstr[0] "%d heure avant"
+msgstr[1] "%d heures avant"
+
+#: src/user/apps/calendar/edit.c:393
+#, c-format
+msgid "%d minute before"
+msgid_plural "%d minutes before"
+msgstr[0] "%d minute avant"
+msgstr[1] "%d minutes avant"
+
+#: src/user/apps/calendar/edit.c:415
+#, c-format
+msgid "Every month, the first %s"
+msgstr "Chaque mois, le premier %s"
+
+#: src/user/apps/calendar/edit.c:415
+#, c-format
+msgid "Every month, the fourth %s"
+msgstr "Chaque mois, le quatrième %s"
+
+#: src/user/apps/calendar/edit.c:415
+#, c-format
+msgid "Every month, the last %s"
+msgstr "Chaque mois, le dernier %s"
+
+#: src/user/apps/calendar/edit.c:415
+#, c-format
+msgid "Every month, the second %s"
+msgstr "Chaque mois, le deuxième %s"
+
+#: src/user/apps/calendar/edit.c:415
+#, c-format
+msgid "Every month, the third %s"
+msgstr "Chaque mois, le troisième %s"
+
+#: src/user/apps/calendar/edit.c:423
+msgid "Never"
+msgstr "Jamais"
+
+#: src/user/apps/calendar/edit.c:424
+msgid "Every day"
+msgstr "Chaque jour"
+
+#: src/user/apps/calendar/edit.c:425
+#, c-format
+msgid "Every week, on %s"
+msgstr "Chaque semaine, le %s"
+
+#: src/user/apps/calendar/edit.c:427
+msgid "Monday to Friday"
+msgstr "Du lundi au vendredi"
+
+#: src/user/apps/calendar/edit.c:428
+#, c-format
+msgid "Every other week, on %s"
+msgstr "Toutes les deux semaines, le %s"
+
+#: src/user/apps/calendar/edit.c:430
+#, c-format
+msgid "Every month, on day %d"
+msgstr "Chaque mois, le %d"
+
+#: src/user/apps/calendar/edit.c:434
+msgid "Every year"
+msgstr "Chaque année"
+
+#: src/user/apps/calendar/edit.c:435
+msgid "Another way (kept as it is)"
+msgstr "Autrement (reste tel quel)"
+
+#: src/user/apps/calendar/edit.c:445
+msgid "One of the days is not a date."
+msgstr "L'un des jours n'est pas une date."
+
+#: src/user/apps/calendar/edit.c:446
+msgid "One of the times is not a time of the day."
+msgstr "L'une des heures n'est pas une heure du jour."
+
+#: src/user/apps/calendar/edit.c:457
+msgid "It would end before it begins."
+msgstr "Il finirait avant de commencer."
+
+#: src/user/apps/calendar/edit.c:546
+msgid "The last day of the series is not a date after its first one."
+msgstr "Le dernier jour de la série n'est pas une date postérieure au premier."
+
+#: src/user/apps/calendar/edit.c:584
+msgid "There is no calendar that can be written. View, New Calendar makes one."
+msgstr ""
+"Aucun agenda ne peut être modifié. Affichage, Nouvel agenda en crée un."
+
+#: src/user/apps/calendar/edit.c:598 src/user/apps/calendar/edit.c:732
+msgid "Event"
+msgstr "Événement"
+
+#: src/user/apps/calendar/edit.c:608
+msgid "&What:"
+msgstr "&Quoi :"
+
+#: src/user/apps/calendar/edit.c:611
+msgid "W&here:"
+msgstr "&Où :"
+
+#: src/user/apps/calendar/edit.c:616
+msgid "The whole &day"
+msgstr "&Toute la journée"
+
+#: src/user/apps/calendar/edit.c:618
+msgid "&Begins:"
+msgstr "&Début :"
+
+#: src/user/apps/calendar/edit.c:619
+msgid "&Ends:"
+msgstr "&Fin :"
+
+#: src/user/apps/calendar/edit.c:621
+msgid "&Repeats:"
+msgstr "&Répétition :"
+
+#: src/user/apps/calendar/edit.c:623
+msgid "&until"
+msgstr "&jusqu'au"
+
+#: src/user/apps/calendar/edit.c:632
+msgid "Re&minder:"
+msgstr "Rappe&l :"
+
+#: src/user/apps/calendar/edit.c:634
+msgid "&Calendar:"
+msgstr "A&genda :"
+
+#: src/user/apps/calendar/edit.c:673
+msgid "Another one (kept as it is)"
+msgstr "Un autre (reste tel quel)"
+
+#: src/user/apps/calendar/edit.c:684
+msgid "&Notes:"
+msgstr "&Notes :"
+
+#: src/user/apps/calendar/edit.c:693
+#, c-format
+msgid "Invited by %s"
+msgstr "Invitation de %s"
+
+#: src/user/apps/calendar/edit.c:708 src/user/lib/pimui/pimui.c:461
+msgid "OK"
+msgstr "OK"
+
+#: src/user/apps/calendar/edit.c:732
+msgid "It repeats. Change:"
+msgstr "Il se répète. Modifier :"
+
+#: src/user/apps/calendar/edit.c:735
+msgid "It could not be saved."
+msgstr "L'enregistrement a échoué."
+
+#: src/user/apps/calendar/edit.c:735
+msgid "The disk is full."
+msgstr "Le disque est plein."
+
+#: src/user/apps/calendar/edit.c:805
+msgid "There are no events in this file."
+msgstr "Il n'y a aucun événement dans ce fichier."
+
+#: src/user/apps/calendar/edit.c:809
+#, c-format
+msgid ""
+"\n"
+"... and %d more"
+msgid_plural ""
+"\n"
+"... and %d more"
+msgstr[0] ""
+"\n"
+"... et %d autre"
+msgstr[1] ""
+"\n"
+"... et %d autres"
+
+#: src/user/apps/calendar/edit.c:816
+msgid ""
+"The organiser called this off. Adding it changes the event that is here."
+msgstr "L'organisateur a annulé. L'ajout modifie l'événement présent ici."
+
+#: src/user/apps/calendar/edit.c:821
+msgid "&Add to:"
+msgstr "&Ajouter à :"
+
+#: src/user/apps/calendar/edit.c:834
+msgid "They could not be saved."
+msgstr "L'enregistrement a échoué."
+
+#: src/user/apps/calendar/views.c:218
+#, c-format
+msgid "%d more"
+msgid_plural "%d more"
+msgstr[0] "%d autre"
+msgstr[1] "%d autres"
+
+#: src/user/apps/calendar/views.c:336
+msgid "today"
+msgstr "aujourd'hui"
+
+#: src/user/apps/pimd/pimd.c:70
+msgid "Tomorrow"
+msgstr "Demain"
+
+#: src/user/apps/pimd/pimd.c:77
+#, c-format
+msgid "in %d minute"
+msgid_plural "in %d minutes"
+msgstr[0] "dans %d minute"
+msgstr[1] "dans %d minutes"
+
+#: src/user/lib/pimui/pimui.c:118
+msgid "Contacts"
+msgstr "Contacts"
+
+#: src/user/lib/pimui/pimui.c:196
+msgid "Address Book"
+msgstr "Carnet d'adresses"
+
+#: src/user/lib/pimui/pimui.c:202
+msgid "&Name:"
+msgstr "&Nom :"
+
+#: src/user/lib/pimui/pimui.c:205
+msgid "&Colour:"
+msgstr "&Couleur :"
+
+#: src/user/lib/pimui/pimui.c:235
+#, c-format
+msgid "Delete \"%s\" from this computer? It stays on the server."
+msgstr "Supprimer « %s » de cet ordinateur ? Le contenu reste sur le serveur."
+
+#: src/user/lib/pimui/pimui.c:235
+#, c-format
+msgid "Delete \"%s\" with everything in it?"
+msgstr "Supprimer « %s » et tout son contenu ?"
+
+#: src/user/lib/pimui/pimui.c:310
+msgid "Another one"
+msgstr "Un autre"
+
+#: src/user/lib/pimui/pimui.c:310
+msgid ""
+"The address is in your provider's help: often it is enough to give its first "
+"part, https://cloud.example.org."
+msgstr ""
+"L'adresse est dans l'aide de votre fournisseur : souvent le début suffit, "
+"https://cloud.example.org."
+
+#: src/user/lib/pimui/pimui.c:311
+msgid ""
+"Make an app password on Fastmail's pages (Settings, Privacy & Security)."
+msgstr ""
+"Créez un mot de passe d'application sur le site de Fastmail (Settings, "
+"Privacy & Security)."
+
+#: src/user/lib/pimui/pimui.c:312
+msgid "Make an app-specific password at account.apple.com."
+msgstr "Créez un mot de passe pour application sur account.apple.com."
+
+#: src/user/lib/pimui/pimui.c:313 src/user/lib/pimui/pimui.c:314
+msgid "The name and password are those of the mailbox."
+msgstr "Le nom et le mot de passe sont ceux de la boîte aux lettres."
+
+#: src/user/lib/pimui/pimui.c:315
+msgid ""
+"Google lets only programs in that sign in on its own pages, which LeptOS "
+"cannot do."
+msgstr ""
+"Google n'accepte que les programmes qui se connectent sur ses propres pages, "
+"ce que LeptOS ne sait pas faire."
+
+#: src/user/lib/pimui/pimui.c:357
+msgid "The address and the name are needed."
+msgstr "L'adresse et le nom sont nécessaires."
+
+#: src/user/lib/pimui/pimui.c:362
+msgid ""
+"The address must begin with https://: over http:// everybody on the way "
+"could read the password."
+msgstr ""
+"L'adresse doit commencer par https:// : en http://, n'importe qui en chemin "
+"pourrait lire le mot de passe."
+
+#: src/user/lib/pimui/pimui.c:380
+msgid "Connecting..."
+msgstr "Connexion..."
+
+#: src/user/lib/pimui/pimui.c:388
+#, c-format
+msgid ""
+"Nothing was found there:\n"
+"%s"
+msgstr ""
+"Rien n'a été trouvé à cet endroit :\n"
+"%s"
+
+#: src/user/lib/pimui/pimui.c:438
+msgid "Account"
+msgstr "Compte"
+
+#: src/user/lib/pimui/pimui.c:438
+msgid "New Account"
+msgstr "Nouveau compte"
+
+#: src/user/lib/pimui/pimui.c:446
+msgid "&Provider:"
+msgstr "&Fournisseur :"
+
+#: src/user/lib/pimui/pimui.c:449
+msgid "&Address:"
+msgstr "&Adresse :"
+
+#: src/user/lib/pimui/pimui.c:451
+msgid "&User name:"
+msgstr "&Nom d'utilisateur :"
+
+#: src/user/lib/pimui/pimui.c:454
+msgid "Pass&word:"
+msgstr "&Mot de passe :"
+
+#: src/user/lib/pimui/pimui.c:464
+msgid "Cancel"
+msgstr "Annuler"
+
+#: src/user/lib/pimui/pimui.c:540
+msgid ""
+"Remove this account? Its calendars and address books go from this computer "
+"and stay on the server; what was not sent yet is lost."
+msgstr ""
+"Retirer ce compte ? Ses agendas et carnets d'adresses quittent cet "
+"ordinateur et restent sur le serveur ; ce qui n'a pas encore été envoyé est "
+"perdu."
+
+#: src/user/lib/pimui/pimui.c:569
+msgid "Accounts"
+msgstr "Comptes"
+
+#: src/user/lib/pimui/pimui.c:573
+msgid ""
+"Calendars and address books on servers (CalDAV, CardDAV). An account is for "
+"Calendar and Contacts together."
+msgstr ""
+"Agendas et carnets d'adresses sur des serveurs (CalDAV, CardDAV). Un compte "
+"sert à la fois à Agenda et à Contacts."
+
+#: src/user/lib/pimui/pimui.c:579
+msgid "&Add..."
+msgstr "&Ajouter..."
+
+#: src/user/lib/pimui/pimui.c:580
+msgid "&Change..."
+msgstr "&Modifier..."
+
+#: src/user/lib/pimui/pimui.c:581
+msgid "&Remove"
+msgstr "&Retirer"
+
+#: src/user/lib/pimui/pimui.c:583
+msgid "Close"
+msgstr "Fermer"

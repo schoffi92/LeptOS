@@ -1,0 +1,207 @@
+# LeptOS: French translation of the "forms" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-17 22:32+0100\n"
+"PO-Revision-Date: 2026-12-16 00:07+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/forms/appearance.ui:10
+msgid "Appearance"
+msgstr "Apparence"
+
+#: src/forms/appearance.ui:14
+msgid "Desktop"
+msgstr "Bureau"
+
+#: src/forms/appearance.ui:17
+msgid "Theme"
+msgstr "Thème"
+
+#: src/forms/appearance.ui:25
+msgid "Background"
+msgstr "Arrière-plan"
+
+#: src/forms/appearance.ui:38
+msgid "Title bars"
+msgstr "Barres de titre"
+
+#: src/forms/appearance.ui:41
+msgid "Bar"
+msgstr "Barre"
+
+#: src/forms/appearance.ui:50
+msgid "Text"
+msgstr "Texte"
+
+#: src/forms/appearance.ui:63
+msgid "Language (from the next login)"
+msgstr "Langue (à la prochaine connexion)"
+
+#: src/forms/appearance.ui:66
+msgid "Language"
+msgstr "Langue"
+
+#: src/forms/appearance.ui:78
+msgid "Font (empty: the built-in font)"
+msgstr "Police (vide : la police intégrée)"
+
+#: src/forms/appearance.ui:88
+msgid ""
+"The quick brown fox\n"
+"jumps over the lazy dog 0123"
+msgstr ""
+"Portez ce vieux whisky\n"
+"au juge blond qui fume 0123"
+
+#: src/forms/colorpick.ui:10
+msgid "Pick Colour"
+msgstr "Choisir une couleur"
+
+#: src/forms/colorpick.ui:22
+msgid "R"
+msgstr "R"
+
+#: src/forms/colorpick.ui:32
+msgid "G"
+msgstr "V"
+
+#: src/forms/colorpick.ui:42
+msgid "B"
+msgstr "B"
+
+#: src/forms/display.ui:12
+msgid "Display"
+msgstr "Affichage"
+
+#: src/forms/display.ui:16
+msgid "Screen"
+msgstr "Écran"
+
+#: src/forms/display.ui:19
+msgid "Resolution"
+msgstr "Résolution"
+
+#
+#: src/forms/display.ui:31
+msgid "Screen lock"
+msgstr "Verrouillage de l'écran"
+
+#: src/forms/display.ui:34
+msgid "Lock after idle minutes (0: never)"
+msgstr "Verrouiller après minutes d'inactivité (0 : jamais)"
+
+#: src/forms/fontpick.ui:10
+msgid "Choose Font"
+msgstr "Choisir une police"
+
+#: src/forms/fontpick.ui:13
+msgid "Installed fonts"
+msgstr "Polices installées"
+
+#: src/forms/fontpick.ui:16
+msgid "Preview"
+msgstr "Aperçu"
+
+#: src/forms/fontpick.ui:30
+msgid ""
+"The quick brown fox\n"
+"jumps 0123456789\n"
+"ABCabc .,!?"
+msgstr ""
+"Portez ce vieux whisky\n"
+"0123456789\n"
+"ÀÉÇàéç .,!?"
+
+#: src/forms/fontstyle.ui:10
+msgid "Font Style"
+msgstr "Style de police"
+
+#: src/forms/fontstyle.ui:15
+msgid "Font"
+msgstr "Police"
+
+#: src/forms/fontstyle.ui:21
+msgid "Size"
+msgstr "Taille"
+
+#: src/forms/fontstyle.ui:31
+msgid "Style"
+msgstr "Style"
+
+#: src/forms/fontstyle.ui:36
+msgid "Bold"
+msgstr "Gras"
+
+#: src/forms/fontstyle.ui:39
+msgid "Italic"
+msgstr "Italique"
+
+#: src/forms/fontstyle.ui:45
+msgid "Use colour"
+msgstr "Utiliser une couleur"
+
+#: src/forms/fontstyle.ui:50
+msgid "Colour"
+msgstr "Couleur"
+
+#: src/forms/input.ui:11
+msgid "Input"
+msgstr "Saisie"
+
+#: src/forms/input.ui:15
+msgid "Keyboard"
+msgstr "Clavier"
+
+#: src/forms/input.ui:18
+msgid "Layout"
+msgstr "Disposition"
+
+#: src/forms/input.ui:22
+msgid "English (US)"
+msgstr "Anglais (États-Unis)"
+
+#: src/forms/input.ui:23
+msgid "English (UK)"
+msgstr "Anglais (Royaume-Uni)"
+
+#: src/forms/input.ui:24
+msgid "German"
+msgstr "Allemand"
+
+#: src/forms/input.ui:25
+msgid "French"
+msgstr "Français"
+
+#: src/forms/input.ui:26
+msgid "Hungarian"
+msgstr "Hongrois"
+
+#: src/forms/input.ui:34
+msgid "Mouse"
+msgstr "Souris"
+
+#: src/forms/input.ui:37
+msgid "Speed"
+msgstr "Vitesse"
+
+#: src/forms/input.ui:48
+msgid "Primary button"
+msgstr "Bouton principal"
+
+#: src/forms/input.ui:52
+msgid "Left"
+msgstr "Gauche"
+
+#: src/forms/input.ui:53
+msgid "Right"
+msgstr "Droite"

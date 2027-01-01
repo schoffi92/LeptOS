@@ -1,0 +1,2 @@
+# The sources of the "screenshot" domain (mk/locale.mk).
+src/user/apps/screenshot/screenshot.c

@@ -1,0 +1,207 @@
+# LeptOS: German translation of the "forms" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-17 22:32+0100\n"
+"PO-Revision-Date: 2026-12-16 00:07+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/forms/appearance.ui:10
+msgid "Appearance"
+msgstr "Darstellung"
+
+#: src/forms/appearance.ui:14
+msgid "Desktop"
+msgstr "Desktop"
+
+#: src/forms/appearance.ui:17
+msgid "Theme"
+msgstr "Design"
+
+#: src/forms/appearance.ui:25
+msgid "Background"
+msgstr "Hintergrund"
+
+#: src/forms/appearance.ui:38
+msgid "Title bars"
+msgstr "Titelleisten"
+
+#: src/forms/appearance.ui:41
+msgid "Bar"
+msgstr "Leiste"
+
+#: src/forms/appearance.ui:50
+msgid "Text"
+msgstr "Text"
+
+#: src/forms/appearance.ui:63
+msgid "Language (from the next login)"
+msgstr "Sprache (ab der nächsten Anmeldung)"
+
+#: src/forms/appearance.ui:66
+msgid "Language"
+msgstr "Sprache"
+
+#: src/forms/appearance.ui:78
+msgid "Font (empty: the built-in font)"
+msgstr "Schrift (leer: die eingebaute)"
+
+#: src/forms/appearance.ui:88
+msgid ""
+"The quick brown fox\n"
+"jumps over the lazy dog 0123"
+msgstr ""
+"Franz jagt im komplett\n"
+"verwahrlosten Taxi 0123"
+
+#: src/forms/colorpick.ui:10
+msgid "Pick Colour"
+msgstr "Farbe wählen"
+
+#: src/forms/colorpick.ui:22
+msgid "R"
+msgstr "R"
+
+#: src/forms/colorpick.ui:32
+msgid "G"
+msgstr "G"
+
+#: src/forms/colorpick.ui:42
+msgid "B"
+msgstr "B"
+
+#: src/forms/display.ui:12
+msgid "Display"
+msgstr "Anzeige"
+
+#: src/forms/display.ui:16
+msgid "Screen"
+msgstr "Bildschirm"
+
+#: src/forms/display.ui:19
+msgid "Resolution"
+msgstr "Auflösung"
+
+#
+#: src/forms/display.ui:31
+msgid "Screen lock"
+msgstr "Bildschirmsperre"
+
+#: src/forms/display.ui:34
+msgid "Lock after idle minutes (0: never)"
+msgstr "Sperren nach Leerlaufminuten (0: nie)"
+
+#: src/forms/fontpick.ui:10
+msgid "Choose Font"
+msgstr "Schrift wählen"
+
+#: src/forms/fontpick.ui:13
+msgid "Installed fonts"
+msgstr "Installierte Schriften"
+
+#: src/forms/fontpick.ui:16
+msgid "Preview"
+msgstr "Vorschau"
+
+#: src/forms/fontpick.ui:30
+msgid ""
+"The quick brown fox\n"
+"jumps 0123456789\n"
+"ABCabc .,!?"
+msgstr ""
+"Franz jagt im Taxi\n"
+"0123456789\n"
+"ÄÖÜäöüß .,!?"
+
+#: src/forms/fontstyle.ui:10
+msgid "Font Style"
+msgstr "Schriftstil"
+
+#: src/forms/fontstyle.ui:15
+msgid "Font"
+msgstr "Schrift"
+
+#: src/forms/fontstyle.ui:21
+msgid "Size"
+msgstr "Größe"
+
+#: src/forms/fontstyle.ui:31
+msgid "Style"
+msgstr "Stil"
+
+#: src/forms/fontstyle.ui:36
+msgid "Bold"
+msgstr "Fett"
+
+#: src/forms/fontstyle.ui:39
+msgid "Italic"
+msgstr "Kursiv"
+
+#: src/forms/fontstyle.ui:45
+msgid "Use colour"
+msgstr "Farbe verwenden"
+
+#: src/forms/fontstyle.ui:50
+msgid "Colour"
+msgstr "Farbe"
+
+#: src/forms/input.ui:11
+msgid "Input"
+msgstr "Eingabe"
+
+#: src/forms/input.ui:15
+msgid "Keyboard"
+msgstr "Tastatur"
+
+#: src/forms/input.ui:18
+msgid "Layout"
+msgstr "Belegung"
+
+#: src/forms/input.ui:22
+msgid "English (US)"
+msgstr "Englisch (USA)"
+
+#: src/forms/input.ui:23
+msgid "English (UK)"
+msgstr "Englisch (UK)"
+
+#: src/forms/input.ui:24
+msgid "German"
+msgstr "Deutsch"
+
+#: src/forms/input.ui:25
+msgid "French"
+msgstr "Französisch"
+
+#: src/forms/input.ui:26
+msgid "Hungarian"
+msgstr "Ungarisch"
+
+#: src/forms/input.ui:34
+msgid "Mouse"
+msgstr "Maus"
+
+#: src/forms/input.ui:37
+msgid "Speed"
+msgstr "Geschwindigkeit"
+
+#: src/forms/input.ui:48
+msgid "Primary button"
+msgstr "Primäre Taste"
+
+#: src/forms/input.ui:52
+msgid "Left"
+msgstr "Links"
+
+#: src/forms/input.ui:53
+msgid "Right"
+msgstr "Rechts"

@@ -1,0 +1,2 @@
+# The sources of the mdedit pack's domain, "mdedit" (mk/locale.mk).
+src/user/apps/mdedit/mdedit.c

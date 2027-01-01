@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "name": "luapack",
+  "version": "1.0",
+  "title": "luapacktest",
+  "type": "lua-app",
+  "entry": { "script": "main.lua", "args": [] },
+  "lua": {
+    "version": "5.5",
+    "modules": { "cmod": "1.0" },
+    "path": ["mods", "../etc", "/lib"]
+  }
+}

@@ -1,0 +1,2 @@
+# The sources of the leptgp pack's domain, "leptgp" (mk/locale.mk).
+src/packs/leptgp/leptgp.lua

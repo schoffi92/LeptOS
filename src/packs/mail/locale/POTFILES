@@ -1,0 +1,7 @@
+# The sources of the mail pack's domain, "mail" (mk/locale.mk).
+src/user/apps/mail/mail.c
+src/user/apps/mail/compose.c
+src/user/apps/mail/accounts.c
+src/user/apps/mail/view.c
+src/user/apps/mail/people.c
+src/user/apps/mail/worker.c

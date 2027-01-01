@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- Which text of a Qt Designer form (.ui) is translated: the rules
+     xgettext uses on the forms a POTFILES lists (mk/locale.mk); formdlg
+     looks the same strings up when it shows the form. A widget's text,
+     a group's title, the window title, placeholders, tooltips, items and
+     a preview's sample; not a QLineEdit's text (a default value: a colour,
+     a path) or a font field's, and nothing Designer marks "not
+     translatable" (notr="true"), such as a {{key}} a program fills in. -->
+<its:rules xmlns:its="http://www.w3.org/2005/11/its" version="2.0">
+  <its:translateRule selector="/ui" translate="no"/>
+  <its:translateRule selector="//property[@name='text' or @name='title' or @name='windowTitle' or @name='placeholderText' or @name='toolTip' or @name='sample']/string" translate="yes"/>
+  <its:translateRule selector="//widget[@class='QLineEdit' or @class='QFontComboBox']/property[@name='text']/string" translate="no"/>
+  <its:translateRule selector="//string[@notr='true']" translate="no"/>
+  <!-- A string is taken as written, line breaks and all (as formdlg reads it). -->
+  <its:preserveSpaceRule selector="//string" space="preserve"/>
+</its:rules>

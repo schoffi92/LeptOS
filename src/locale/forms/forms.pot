@@ -1,0 +1,203 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the LeptOS package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-17 22:32+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/forms/appearance.ui:10
+msgid "Appearance"
+msgstr ""
+
+#: src/forms/appearance.ui:14
+msgid "Desktop"
+msgstr ""
+
+#: src/forms/appearance.ui:17
+msgid "Theme"
+msgstr ""
+
+#: src/forms/appearance.ui:25
+msgid "Background"
+msgstr ""
+
+#: src/forms/appearance.ui:38
+msgid "Title bars"
+msgstr ""
+
+#: src/forms/appearance.ui:41
+msgid "Bar"
+msgstr ""
+
+#: src/forms/appearance.ui:50
+msgid "Text"
+msgstr ""
+
+#: src/forms/appearance.ui:63
+msgid "Language (from the next login)"
+msgstr ""
+
+#: src/forms/appearance.ui:66
+msgid "Language"
+msgstr ""
+
+#: src/forms/appearance.ui:78
+msgid "Font (empty: the built-in font)"
+msgstr ""
+
+#: src/forms/appearance.ui:88
+msgid ""
+"The quick brown fox\n"
+"jumps over the lazy dog 0123"
+msgstr ""
+
+#: src/forms/colorpick.ui:10
+msgid "Pick Colour"
+msgstr ""
+
+#: src/forms/colorpick.ui:22
+msgid "R"
+msgstr ""
+
+#: src/forms/colorpick.ui:32
+msgid "G"
+msgstr ""
+
+#: src/forms/colorpick.ui:42
+msgid "B"
+msgstr ""
+
+#: src/forms/display.ui:12
+msgid "Display"
+msgstr ""
+
+#: src/forms/display.ui:16
+msgid "Screen"
+msgstr ""
+
+#: src/forms/display.ui:19
+msgid "Resolution"
+msgstr ""
+
+#: src/forms/display.ui:31
+msgid "Screen lock"
+msgstr ""
+
+#: src/forms/display.ui:34
+msgid "Lock after idle minutes (0: never)"
+msgstr ""
+
+#: src/forms/fontpick.ui:10
+msgid "Choose Font"
+msgstr ""
+
+#: src/forms/fontpick.ui:13
+msgid "Installed fonts"
+msgstr ""
+
+#: src/forms/fontpick.ui:16
+msgid "Preview"
+msgstr ""
+
+#: src/forms/fontpick.ui:30
+msgid ""
+"The quick brown fox\n"
+"jumps 0123456789\n"
+"ABCabc .,!?"
+msgstr ""
+
+#: src/forms/fontstyle.ui:10
+msgid "Font Style"
+msgstr ""
+
+#: src/forms/fontstyle.ui:15
+msgid "Font"
+msgstr ""
+
+#: src/forms/fontstyle.ui:21
+msgid "Size"
+msgstr ""
+
+#: src/forms/fontstyle.ui:31
+msgid "Style"
+msgstr ""
+
+#: src/forms/fontstyle.ui:36
+msgid "Bold"
+msgstr ""
+
+#: src/forms/fontstyle.ui:39
+msgid "Italic"
+msgstr ""
+
+#: src/forms/fontstyle.ui:45
+msgid "Use colour"
+msgstr ""
+
+#: src/forms/fontstyle.ui:50
+msgid "Colour"
+msgstr ""
+
+#: src/forms/input.ui:11
+msgid "Input"
+msgstr ""
+
+#: src/forms/input.ui:15
+msgid "Keyboard"
+msgstr ""
+
+#: src/forms/input.ui:18
+msgid "Layout"
+msgstr ""
+
+#: src/forms/input.ui:22
+msgid "English (US)"
+msgstr ""
+
+#: src/forms/input.ui:23
+msgid "English (UK)"
+msgstr ""
+
+#: src/forms/input.ui:24
+msgid "German"
+msgstr ""
+
+#: src/forms/input.ui:25
+msgid "French"
+msgstr ""
+
+#: src/forms/input.ui:26
+msgid "Hungarian"
+msgstr ""
+
+#: src/forms/input.ui:34
+msgid "Mouse"
+msgstr ""
+
+#: src/forms/input.ui:37
+msgid "Speed"
+msgstr ""
+
+#: src/forms/input.ui:48
+msgid "Primary button"
+msgstr ""
+
+#: src/forms/input.ui:52
+msgid "Left"
+msgstr ""
+
+#: src/forms/input.ui:53
+msgid "Right"
+msgstr ""

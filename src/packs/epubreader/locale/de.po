@@ -1,0 +1,209 @@
+# LeptOS: German translation of the "epubreader" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-16 01:04+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/packs/epubreader/epubreader.lua:189
+msgid "No font could be opened."
+msgstr "Es konnte keine Schrift geöffnet werden."
+
+#: src/packs/epubreader/epubreader.lua:586
+msgid "Cover"
+msgstr "Umschlag"
+
+#: src/packs/epubreader/epubreader.lua:587
+#, lua-format
+msgid "Chapter %d"
+msgstr "Kapitel %d"
+
+#: src/packs/epubreader/epubreader.lua:597
+msgid "no container.xml"
+msgstr "keine container.xml"
+
+#: src/packs/epubreader/epubreader.lua:600
+msgid "no OPF in container"
+msgstr "kein OPF im Container"
+
+#: src/packs/epubreader/epubreader.lua:603
+msgid "cannot read OPF"
+msgstr "OPF nicht lesbar"
+
+#: src/packs/epubreader/epubreader.lua:605
+msgid "(untitled)"
+msgstr "(ohne Titel)"
+
+#: src/packs/epubreader/epubreader.lua:630
+msgid "empty spine"
+msgstr "leerer Spine"
+
+#: src/packs/epubreader/epubreader.lua:904
+msgid "[image]"
+msgstr "[Bild]"
+
+#: src/packs/epubreader/epubreader.lua:928
+msgid "[cover image unavailable]"
+msgstr "[Umschlagbild nicht verfügbar]"
+
+#: src/packs/epubreader/epubreader.lua:964
+#, lua-format
+msgid "%s is missing from this book."
+msgstr "%s fehlt in diesem Buch."
+
+#: src/packs/epubreader/epubreader.lua:989
+msgid "This chapter is damaged."
+msgstr "Dieses Kapitel ist beschädigt."
+
+#: src/packs/epubreader/epubreader.lua:1255
+msgid "Could not open: "
+msgstr "Konnte nicht geöffnet werden: "
+
+#. TRANSLATORS: a new bookmark's label: chapter and page.
+#: src/packs/epubreader/epubreader.lua:1261
+#: src/packs/epubreader/epubreader.lua:1280
+#, lua-format
+msgid "Ch %d p %d"
+msgstr "Kap. %d S. %d"
+
+#: src/packs/epubreader/epubreader.lua:1493
+msgid "Settings: "
+msgstr "Einstellungen: "
+
+#: src/packs/epubreader/epubreader.lua:1520
+msgid "Bookmarks"
+msgstr "Lesezeichen"
+
+#: src/packs/epubreader/epubreader.lua:1520
+#: src/packs/epubreader/epubreader.lua:1645
+msgid "Contents"
+msgstr "Inhalt"
+
+#: src/packs/epubreader/epubreader.lua:1520
+msgid "File"
+msgstr "Datei"
+
+#: src/packs/epubreader/epubreader.lua:1559
+msgid "Open a book..."
+msgstr "Buch öffnen..."
+
+#: src/packs/epubreader/epubreader.lua:1560
+msgid "Find..."
+msgstr "Suchen..."
+
+#: src/packs/epubreader/epubreader.lua:1561
+msgid "Day / Night"
+msgstr "Tag / Nacht"
+
+#: src/packs/epubreader/epubreader.lua:1562
+msgid "Settings..."
+msgstr "Einstellungen..."
+
+#: src/packs/epubreader/epubreader.lua:1563
+msgid "Quit"
+msgstr "Beenden"
+
+#: src/packs/epubreader/epubreader.lua:1565
+msgid "Add bookmark..."
+msgstr "Lesezeichen setzen..."
+
+#: src/packs/epubreader/epubreader.lua:1568
+msgid "(no bookmarks yet)"
+msgstr "(noch keine Lesezeichen)"
+
+#: src/packs/epubreader/epubreader.lua:1572
+#, lua-format
+msgid "ch %d p %d"
+msgstr "Kap. %d S. %d"
+
+#: src/packs/epubreader/epubreader.lua:1742
+msgid "Find in book   (Enter searches, Esc cancels)"
+msgstr "Im Buch suchen   (Enter sucht, Esc bricht ab)"
+
+#: src/packs/epubreader/epubreader.lua:1743
+msgid "Bookmark label   (Enter saves, Esc cancels)"
+msgstr "Name des Lesezeichens   (Enter speichert, Esc bricht ab)"
+
+#: src/packs/epubreader/epubreader.lua:1767
+msgid "bookmark"
+msgstr "Lesezeichen"
+
+#: src/packs/epubreader/epubreader.lua:1825
+msgid "cover"
+msgstr "Umschlag"
+
+#: src/packs/epubreader/epubreader.lua:1827
+#, lua-format
+msgid "ch %d/%d"
+msgstr "Kap. %d/%d"
+
+#: src/packs/epubreader/epubreader.lua:1832
+#, lua-format
+msgid "\"%s\" not found   (Esc clears)"
+msgstr "„%s“ nicht gefunden   (Esc löscht)"
+
+#: src/packs/epubreader/epubreader.lua:1833
+#, lua-format
+msgid "find \"%s\"   %d of %d   F3 next, Esc clears"
+msgstr "Suche „%s“   %d von %d   F3 weiter, Esc löscht"
+
+#. TRANSLATORS: the footer: book, chapter, page, bookmark count.
+#: src/packs/epubreader/epubreader.lua:1837
+#, lua-format
+msgid "%s   %s   page %d/%d   [%d bm]"
+msgstr "%s   %s   Seite %d/%d   [%d LZ]"
+
+#: src/packs/epubreader/epubreader.lua:2071
+msgid "Reader"
+msgstr "Leser"
+
+#: src/packs/epubreader/epubreader.lua:2080
+#: src/packs/epubreader/epubreader.lua:2082
+msgid "Press  o  to open an EPUB."
+msgstr "Drücken Sie  o , um ein EPUB zu öffnen."
+
+#: src/packs/epubreader/settings.ui:20
+msgid "Reader settings"
+msgstr "Lesereinstellungen"
+
+#: src/packs/epubreader/settings.ui:29 src/packs/epubreader/settings.ui:105
+msgid "Text"
+msgstr "Text"
+
+#: src/packs/epubreader/settings.ui:35
+msgid "Font"
+msgstr "Schrift"
+
+#: src/packs/epubreader/settings.ui:49
+msgid "Size"
+msgstr "Größe"
+
+#: src/packs/epubreader/settings.ui:69
+msgid "Hyphenate words"
+msgstr "Silbentrennung"
+
+#: src/packs/epubreader/settings.ui:82
+msgid "Colours"
+msgstr "Farben"
+
+#: src/packs/epubreader/settings.ui:88
+msgid "Page"
+msgstr "Seite"
+
+#: src/packs/epubreader/settings.ui:122
+msgid "Bookmark"
+msgstr "Lesezeichen"
+
+#: src/packs/epubreader/settings.ui:139
+msgid "Bookmark label"
+msgstr "Lesezeichen-Beschriftung"

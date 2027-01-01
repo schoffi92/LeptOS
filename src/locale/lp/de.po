@@ -1,0 +1,92 @@
+# LeptOS: German translation of the "lp" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 22:03+0100\n"
+"PO-Revision-Date: 2026-12-30 18:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/lp/lp.c:216
+msgid ""
+"This is neither text nor a picture nor a PDF. The program that made it can "
+"print it."
+msgstr "Das ist weder Text noch Bild noch PDF. Das Programm, das es gemacht hat, kann es drucken."
+
+#: src/user/apps/lp/lp.c:244
+#, c-format
+msgid "lp: there is no printer called %s\n"
+msgstr "lp: es gibt keinen Drucker namens %s\n"
+
+#: src/user/apps/lp/lp.c:245 src/user/apps/lp/lp.c:258
+msgid "lp: there is no printer yet: Settings, Printers"
+msgstr "lp: noch kein Drucker: Einstellungen, Drucker"
+
+#: src/user/apps/lp/lp.c:258
+msgid "lp: no printer answered"
+msgstr "lp: kein Drucker hat geantwortet"
+
+#: src/user/apps/lp/lp.c:265
+msgid "cancelled"
+msgstr "abgebrochen"
+
+#: src/user/apps/lp/lp.c:265
+msgid "done"
+msgstr "fertig"
+
+#: src/user/apps/lp/lp.c:265
+msgid "failed"
+msgstr "fehlgeschlagen"
+
+#: src/user/apps/lp/lp.c:265
+msgid "printing"
+msgstr "wird gedruckt"
+
+#: src/user/apps/lp/lp.c:265
+msgid "sending"
+msgstr "wird gesendet"
+
+#: src/user/apps/lp/lp.c:265
+msgid "waiting"
+msgstr "wartet"
+
+#: src/user/apps/lp/lp.c:295
+msgid ""
+"usage: lp [-d PRINTER] [-n COPIES] [-t TITLE] [-o OPTION] [-O OUT.pdf] [--"
+"dialog] [FILE...]\n"
+"       lp --find | --printers | --queue | --cancel ID\n"
+"options: sides=one-sided|two-sided-long-edge|two-sided-short-edge, media=A4, "
+"gray, pages=2-5\n"
+msgstr ""
+"Aufruf: lp [-d DRUCKER] [-n KOPIEN] [-t TITEL] [-o OPTION] [-O AUS.pdf] [--dialog] [DATEI...]\n"
+"       lp --find | --printers | --queue | --cancel NUMMER\n"
+"Optionen: sides=one-sided|two-sided-long-edge|two-sided-short-edge, media=A4, gray, pages=2-5\n"
+
+#: src/user/apps/lp/lp.c:351
+#, c-format
+msgid "lp: the printer has no paper called %s\n"
+msgstr "lp: der Drucker hat kein Papier namens %s\n"
+
+#: src/user/apps/lp/lp.c:359
+msgid "Standard input"
+msgstr "Standardeingabe"
+
+#: src/user/apps/lp/lp.c:371
+msgid "a PDF is printed whole, from its file, and without the dialog"
+msgstr "ein PDF wird ganz, aus seiner Datei und ohne den Dialog gedruckt"
+
+#: src/user/apps/lp/lp.c:371
+msgid "the printer does not take PDF files: print it from the PDF viewer"
+msgstr "der Drucker nimmt keine PDF-Dateien an: aus dem PDF-Betrachter drucken"
+
+#: src/user/apps/lp/lp.c:388
+msgid "there are no pages"
+msgstr "es gibt keine Seiten"

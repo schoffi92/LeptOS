@@ -1,0 +1,2 @@
+# The sources of the devkit pack's domain, "devkit" (mk/locale.mk).
+src/user/apps/devkitwin/devkitwin.c

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Settings
+Name[hu]=Beállítások
+Name[de]=Einstellungen
+Name[fr]=Réglages
+Exec=settings
+Icon=settings

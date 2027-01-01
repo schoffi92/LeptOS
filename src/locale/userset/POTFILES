@@ -1,0 +1,6 @@
+# The sources of the "userset" domain (mk/locale.mk).
+src/user/apps/userset/userset.c
+src/user/apps/userset/userset.ui
+src/user/apps/userset/adduser.ui
+src/user/apps/userset/setpw.ui
+src/user/apps/userset/removeuser.ui

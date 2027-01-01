@@ -1,0 +1,253 @@
+# LeptOS: Hungarian translation of the "diskset" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 16:21+0100\n"
+"PO-Revision-Date: 2026-12-18 04:30+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/diskset/diskset.c:87
+msgid " (the system's)"
+msgstr " (a rendszeré)"
+
+#: src/user/apps/diskset/diskset.c:91
+msgid "no partition table"
+msgstr "nincs partíciós tábla"
+
+#: src/user/apps/diskset/diskset.c:93
+msgid " (the system's disk)"
+msgstr " (a rendszer lemeze)"
+
+#: src/user/apps/diskset/diskset.c:96
+msgid "free space"
+msgstr "szabad hely"
+
+#: src/user/apps/diskset/diskset.c:104
+msgid "empty"
+msgstr "üres"
+
+#: src/user/apps/diskset/diskset.c:104
+msgid "unknown contents"
+msgstr "ismeretlen tartalom"
+
+#: src/user/apps/diskset/diskset.c:107
+#, c-format
+msgid "at %s, %s free"
+msgstr "itt: %s, %s szabad"
+
+#: src/user/apps/diskset/diskset.c:109
+msgid "in use"
+msgstr "használatban"
+
+#: src/user/apps/diskset/diskset.c:109
+msgid "not mounted"
+msgstr "nincs csatolva"
+
+#: src/user/apps/diskset/diskset.c:247
+#, c-format
+msgid "Could not run sudo: %s."
+msgstr "A sudo nem futtatható: %s."
+
+#: src/user/apps/diskset/diskset.c:251
+msgid "The change was not made."
+msgstr "A változtatás nem történt meg."
+
+#: src/user/apps/diskset/diskset.c:274
+msgid "Only a USB disk or a disc in a CD/DVD drive can be ejected."
+msgstr "Csak USB-lemez vagy CD/DVD-meghajtóban lévő lemez adható ki."
+
+#: src/user/apps/diskset/diskset.c:291
+msgid "The disk was not ejected."
+msgstr "A lemezt nem sikerült kiadni."
+
+#: src/user/apps/diskset/diskset.c:305
+#, c-format
+msgid "The disc in %s is ejected: it can be taken out."
+msgstr "A(z) %s lemeze kiadva: kivehető."
+
+#: src/user/apps/diskset/diskset.c:306
+#, c-format
+msgid "%s is ejected: it can be pulled out."
+msgstr "%s kiadva: kihúzható."
+
+#: src/user/apps/diskset/diskset.c:379
+msgid "Choose a disk or its free space first."
+msgstr "Előbb válasszon egy lemezt vagy a szabad helyét."
+
+#: src/user/apps/diskset/diskset.c:384
+msgid "There is no free space on this disk."
+msgstr "Ezen a lemezen nincs szabad hely."
+
+#: src/user/apps/diskset/diskset.c:389
+#, c-format
+msgid "A new partition on %s, which has %s of free space."
+msgstr "Új partíció ezen: %s, amelyen %s szabad hely van."
+
+#: src/user/apps/diskset/diskset.c:406
+msgid ""
+"The size is a whole number of MiB, at most the free space; or empty for all "
+"of it."
+msgstr ""
+"A méret egész szám MiB-ban, legfeljebb a szabad hely; vagy üres az egészhez."
+
+#: src/user/apps/diskset/diskset.c:414 src/user/apps/diskset/diskset.c:464
+msgid ""
+"RatFS has no label: leave it empty (it is mounted under the partition's "
+"name)."
+msgstr ""
+"A RatFS-nek nincs címkéje: hagyja üresen (a partíció nevén csatolódik)."
+
+#: src/user/apps/diskset/diskset.c:438
+#, c-format
+msgid "Delete partition %d (%s) of %s? Everything on it is lost."
+msgstr "Törli a(z) %d. partíciót (%s) innen: %s? Minden elvész rajta."
+
+#: src/user/apps/diskset/diskset.c:450
+#, c-format
+msgid "An empty filesystem on %s (%s): everything on it now is lost."
+msgstr "Üres fájlrendszer ezen: %s (%s): minden, ami most rajta van, elvész."
+
+#: src/user/apps/diskset/diskset.c:500
+msgid ""
+"Only an administrator may change the disks. These are the disks, and what is "
+"mounted from them."
+msgstr ""
+"Csak rendszergazda módosíthatja a lemezeket. Ezek a lemezek, és ami csatolva "
+"van róluk."
+
+#: src/user/apps/diskset/diskset.c:501
+msgid ""
+"To see the partitions and free space, read the disks: it asks for your "
+"password."
+msgstr ""
+"A partíciókhoz és a szabad helyhez olvassa be a lemezeket: ehhez a jelszavát "
+"kéri."
+
+#: src/user/apps/diskset/diskset.c:502
+msgid ""
+"Choose a partition, or a disk's free space for a new one. Each change asks "
+"for your password."
+msgstr ""
+"Válasszon partíciót, vagy egy lemez szabad helyét egy újhoz. Minden "
+"változtatás a jelszavát kéri."
+
+#: src/user/apps/diskset/diskset.c:521
+msgid "Only an administrator may read the disks."
+msgstr "Csak rendszergazda olvashatja be a lemezeket."
+
+#: src/user/apps/diskset/diskset.c:530
+msgid "Choose a USB disk, or one of its partitions, in the list first."
+msgstr "Előbb válasszon egy USB-lemezt vagy annak egy partícióját a listából."
+
+#: src/user/apps/diskset/diskset.c:538
+msgid "Only an administrator may change the disks."
+msgstr "Csak rendszergazda módosíthatja a lemezeket."
+
+#: src/user/apps/diskset/diskset.c:544
+msgid "Choose a partition or a disk in the list first."
+msgstr "Előbb válasszon egy partíciót vagy lemezt a listából."
+
+#: src/user/apps/diskset/diskset.c:552
+msgid "Choose a partition in the list first."
+msgstr "Előbb válasszon egy partíciót a listából."
+
+#: src/user/apps/diskset/diskset.c:556
+msgid "The system runs from this partition: it is left as it is."
+msgstr "Erről a partícióról fut a rendszer: változatlan marad."
+
+#: src/user/apps/diskset/diskset.c:561
+msgid "It is not mounted."
+msgstr "Nincs csatolva."
+
+#: src/user/apps/diskset/diskset.c:570
+#, c-format
+msgid "It is mounted at %s: unmount it first."
+msgstr "Csatolva van ide: %s; előbb válassza le."
+
+#: src/user/apps/diskset/diskset.ui:11
+msgid "Disks"
+msgstr "Lemezek"
+
+#: src/user/apps/diskset/diskset.ui:31
+msgid "New partition..."
+msgstr "Új partíció..."
+
+#: src/user/apps/diskset/diskset.ui:32
+msgid "Delete..."
+msgstr "Törlés..."
+
+#: src/user/apps/diskset/diskset.ui:33
+msgid "Format..."
+msgstr "Formázás..."
+
+#: src/user/apps/diskset/diskset.ui:34
+msgid "Mount"
+msgstr "Csatolás"
+
+#: src/user/apps/diskset/diskset.ui:35
+msgid "Unmount"
+msgstr "Leválasztás"
+
+#: src/user/apps/diskset/diskset.ui:36
+msgid "Eject"
+msgstr "Kiadás"
+
+#: src/user/apps/diskset/diskset.ui:37
+msgid "Read the disks..."
+msgstr "Lemezek beolvasása..."
+
+#: src/user/apps/diskset/format.ui:7
+msgid "Format a partition"
+msgstr "Partíció formázása"
+
+#: src/user/apps/diskset/format.ui:20 src/user/apps/diskset/newpart.ui:29
+msgid "Filesystem"
+msgstr "Fájlrendszer"
+
+#: src/user/apps/diskset/format.ui:24 src/user/apps/diskset/newpart.ui:33
+msgid "ext2"
+msgstr "ext2"
+
+#: src/user/apps/diskset/format.ui:25 src/user/apps/diskset/newpart.ui:34
+msgid "RatFS"
+msgstr "RatFS"
+
+#: src/user/apps/diskset/format.ui:26 src/user/apps/diskset/newpart.ui:35
+msgid "FAT"
+msgstr "FAT"
+
+#: src/user/apps/diskset/format.ui:27 src/user/apps/diskset/newpart.ui:36
+msgid "exFAT"
+msgstr "exFAT"
+
+#: src/user/apps/diskset/format.ui:31 src/user/apps/diskset/newpart.ui:41
+msgid "Label"
+msgstr "Címke"
+
+#: src/user/apps/diskset/format.ui:36 src/user/apps/diskset/newpart.ui:46
+msgid "ext2 and FAT: its folder in /mnt"
+msgstr "ext2 és FAT: a mappája a /mnt-ben"
+
+#: src/user/apps/diskset/newpart.ui:7
+msgid "New partition"
+msgstr "Új partíció"
+
+#: src/user/apps/diskset/newpart.ui:20
+msgid "Size in MiB"
+msgstr "Méret MiB-ban"
+
+#: src/user/apps/diskset/newpart.ui:25
+msgid "empty: all of the free space"
+msgstr "üres: az összes szabad hely"
+
+#: src/user/apps/diskset/newpart.ui:37
+msgid "None (leave it empty)"
+msgstr "Nincs (maradjon üres)"

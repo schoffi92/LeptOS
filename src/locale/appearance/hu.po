@@ -1,0 +1,38 @@
+# LeptOS: Hungarian translation of the "appearance" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-16 00:07+0100\n"
+"PO-Revision-Date: 2026-12-16 00:07+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/programs/appearance/appearance.c:195
+msgid "Could not use that font; the old one is kept."
+msgstr "Ez a betűtípus nem használható; a régi marad."
+
+#: src/user/programs/appearance/appearance.c:199
+msgid "Could not save the settings."
+msgstr "A beállítások mentése nem sikerült."
+
+#: src/user/programs/appearance/appearance.c:207
+msgid "Could not save the language."
+msgstr "A nyelv mentése nem sikerült."
+
+#: src/user/programs/appearance/appearance.c:217
+msgid "Saved. The new look applies now; the language from the next login."
+msgstr "Mentve. Az új megjelenés most érvényes, a nyelv a következő bejelentkezéstől."
+
+#: src/user/programs/appearance/appearance.c:218
+msgid ""
+"Saved. The new look applies now; a few programs (the games) take it when "
+"reopened."
+msgstr "Mentve. Az új megjelenés most érvényes; néhány program (a játékok) újranyitáskor veszi át."

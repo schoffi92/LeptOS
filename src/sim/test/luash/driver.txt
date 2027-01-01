@@ -1,0 +1,30 @@
+# simdriver's script for luash: an interactive sh, typed into.
+rm /tmp/luash.out
+wait
+sleep 500
+type echo hello from sh | tr a-z A-Z > /tmp/luash.out
+key enter
+sleep 800
+file /tmp/luash.out HELLO FROM SH
+type cd /usr/share && ls | head -3
+key enter
+sleep 800
+shot luash
+# The Terminal's clipboard: a paste, and a line copied with the mouse.
+clip echo pasted text > /tmp/luash.paste
+key ctrl+shift+v
+sleep 500
+key enter
+sleep 500
+file /tmp/luash.paste pasted text
+type clear && echo copy this line
+key enter
+sleep 800
+drag 6 40 400 40
+key ctrl+shift+c
+sleep 200
+shot luashcopy
+clipped copy this line
+type exit 0
+key enter
+sleep 800

@@ -1,0 +1,2 @@
+# The sources of the monitor pack's domain, "monitor" (mk/locale.mk).
+src/user/apps/monitor/monitor.c

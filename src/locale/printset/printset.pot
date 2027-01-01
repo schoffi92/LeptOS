@@ -1,0 +1,180 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the LeptOS package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 22:03+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/printset/printset.c:47 src/user/apps/printset/printset.c:482
+msgid "&Cancel the Job"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:47
+msgid "Take O&ff the List"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:55
+#, c-format
+msgid "%s (the usual one)"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:61
+msgid "No printer yet. Add... looks for those on your network."
+msgstr ""
+
+#: src/user/apps/printset/printset.c:74
+msgid "Sending"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:75
+msgid "Printing"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:76
+msgid "Done"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:77
+msgid "Failed"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:78
+msgid "Cancelled"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:79
+msgid "Waiting"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:176
+msgid "Looking for printers..."
+msgstr ""
+
+#: src/user/apps/printset/printset.c:200
+msgid ""
+"Choose a printer, or type its address: 192.168.1.20 or ipp://name/ipp/print."
+msgstr ""
+
+#: src/user/apps/printset/printset.c:208 src/user/apps/printset/printset.c:399
+msgid "Asking the printer..."
+msgstr ""
+
+#: src/user/apps/printset/printset.c:227
+msgid ""
+"No printer answered. Is it on, and in the same network? Its address can be "
+"typed."
+msgstr ""
+
+#: src/user/apps/printset/printset.c:245 src/user/apps/printset/printset.c:460
+#: src/user/apps/printset/printset.c:476
+msgid "Printer"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:272
+msgid "Add a Printer"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:275
+msgid "&Printers on this network:"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:284
+msgid "&Address:"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:288
+msgid "&Look Again"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:291
+msgid "Add"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:327
+msgid "The printer's name:"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:332
+msgid "Another printer has this name."
+msgstr ""
+
+#: src/user/apps/printset/printset.c:346
+#, c-format
+msgid "Remove \"%s\" from the list?"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:380
+msgid "The quick brown fox jumps over the lazy dog."
+msgstr ""
+
+#: src/user/apps/printset/printset.c:412
+msgid "Test page"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:419
+msgid "The test page is on its way."
+msgstr ""
+
+#: src/user/apps/printset/printset.c:461
+msgid "Model"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:462
+msgid "Address"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:467
+msgid "&Add..."
+msgstr ""
+
+#: src/user/apps/printset/printset.c:468
+msgid "Make It the &Usual One"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:469
+msgid "&Rename..."
+msgstr ""
+
+#: src/user/apps/printset/printset.c:470
+msgid "Re&move"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:471
+msgid "&Test Page"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:472
+msgid "&Jobs:"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:475
+msgid "Document"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:477
+msgid "State"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:478
+msgid "Time"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:484
+msgid "Close"
+msgstr ""
+
+#: src/user/apps/printset/printset.c:551
+msgid "Printers"
+msgstr ""

@@ -1,0 +1,236 @@
+# LeptOS: Hungarian translation of the "jukebox" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-17 02:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/packs/jukebox/eqwin.lua:127
+msgid "Classical"
+msgstr "Klasszikus"
+
+#: src/packs/jukebox/eqwin.lua:127
+msgid "Flat"
+msgstr "Sima"
+
+#: src/packs/jukebox/eqwin.lua:127
+msgid "Jazz"
+msgstr "Jazz"
+
+#: src/packs/jukebox/eqwin.lua:127
+msgid "Pop"
+msgstr "Pop"
+
+#: src/packs/jukebox/eqwin.lua:127
+msgid "Rock"
+msgstr "Rock"
+
+#: src/packs/jukebox/eqwin.lua:128
+msgid "Bass boost"
+msgstr "Basszuskiemelés"
+
+#: src/packs/jukebox/eqwin.lua:128
+msgid "Treble boost"
+msgstr "Magaskiemelés"
+
+#: src/packs/jukebox/eqwin.lua:128
+msgid "Vocal"
+msgstr "Ének"
+
+#: src/packs/jukebox/eqwin.lua:235 src/packs/jukebox/jukebox.lua:1662
+msgid "Custom"
+msgstr "Egyéni"
+
+#: src/packs/jukebox/eqwin.lua:267
+msgid "The preset needs a name."
+msgstr "Az előbeállításnak nevet kell adni."
+
+#: src/packs/jukebox/eqwin.lua:268
+msgid "A built-in preset has that name."
+msgstr "Ez egy beépített előbeállítás neve."
+
+#: src/packs/jukebox/eqwin.lua:286
+msgid "There is no such preset."
+msgstr "Nincs ilyen előbeállítás."
+
+#: src/packs/jukebox/eqwin.lua:287 src/packs/jukebox/eqwin.lua:310
+msgid "Built-in presets cannot be deleted."
+msgstr "A beépített előbeállítások nem törölhetők."
+
+#: src/packs/jukebox/eqwin.lua:301
+msgid "The preset's name:"
+msgstr "Az előbeállítás neve:"
+
+#: src/packs/jukebox/eqwin.lua:311
+#, lua-format
+msgid "Delete the preset \"%s\"?"
+msgstr "Törlöd a(z) \"%s\" előbeállítást?"
+
+#: src/packs/jukebox/eqwin.lua:344
+msgid "Delete"
+msgstr "Törlés"
+
+#: src/packs/jukebox/eqwin.lua:344
+msgid "Save as"
+msgstr "Mentés másként"
+
+#: src/packs/jukebox/eqwin.lua:349
+msgid "Auto"
+msgstr "Auto"
+
+#: src/packs/jukebox/eqwin.lua:349
+msgid "On"
+msgstr "Be"
+
+#: src/packs/jukebox/eqwin.lua:353
+msgid "Reset"
+msgstr "Alaphelyzet"
+
+#: src/packs/jukebox/eqwin.lua:405
+msgid "Pre"
+msgstr "Elő"
+
+#: src/packs/jukebox/eqwin.lua:513
+msgid "Equalizer"
+msgstr "Hangszínszabályzó"
+
+#: src/packs/jukebox/jukebox.lua:408 src/packs/jukebox/jukebox.lua:1766
+msgid "The station ended the stream"
+msgstr "Az adó befejezte az adást"
+
+#: src/packs/jukebox/jukebox.lua:501 src/packs/jukebox/jukebox.lua:720
+msgid "Volume"
+msgstr "Hangerő"
+
+#: src/packs/jukebox/jukebox.lua:665
+msgid "No tracks: add some in the playlist (L)"
+msgstr "Nincs szám: adj hozzá a listában (L)"
+
+#: src/packs/jukebox/jukebox.lua:666
+msgid "Press play"
+msgstr "Nyomd meg a lejátszást"
+
+#: src/packs/jukebox/jukebox.lua:687
+msgid "Paused"
+msgstr "Szünet"
+
+#: src/packs/jukebox/jukebox.lua:687
+msgid "Playing"
+msgstr "Lejátszás"
+
+#: src/packs/jukebox/jukebox.lua:687
+msgid "Stopped"
+msgstr "Leállítva"
+
+#: src/packs/jukebox/jukebox.lua:689
+msgid "LIVE"
+msgstr "ÉLŐ"
+
+#: src/packs/jukebox/jukebox.lua:693
+msgid "Connecting..."
+msgstr "Kapcsolódás..."
+
+#: src/packs/jukebox/jukebox.lua:694
+#, lua-format
+msgid "Buffering %d%%"
+msgstr "Pufferelés %d%%"
+
+#: src/packs/jukebox/jukebox.lua:935
+msgid "A station's address starts with http:// or https://"
+msgstr "Az adó címe http:// vagy https:// kezdetű"
+
+#: src/packs/jukebox/jukebox.lua:974
+msgid "Add files"
+msgstr "Fájlok"
+
+#: src/packs/jukebox/jukebox.lua:974
+msgid "Add folder"
+msgstr "Mappa"
+
+#: src/packs/jukebox/jukebox.lua:974 src/packs/jukebox/jukebox.lua:976
+msgid "Remove"
+msgstr "Törlés"
+
+#: src/packs/jukebox/jukebox.lua:975
+msgid "Clear"
+msgstr "Ürítés"
+
+#: src/packs/jukebox/jukebox.lua:975
+msgid "Open..."
+msgstr "Megnyitás..."
+
+#: src/packs/jukebox/jukebox.lua:975
+msgid "Save..."
+msgstr "Mentés..."
+
+#: src/packs/jukebox/jukebox.lua:976
+msgid "Add station..."
+msgstr "Adó hozzáadása..."
+
+#: src/packs/jukebox/jukebox.lua:976
+msgid "Play"
+msgstr "Lejátszás"
+
+#: src/packs/jukebox/jukebox.lua:981
+msgid "Files"
+msgstr "Fájlok"
+
+#: src/packs/jukebox/jukebox.lua:981
+msgid "Radio"
+msgstr "Rádió"
+
+#: src/packs/jukebox/jukebox.lua:1074
+msgid "Empty: add files or a folder"
+msgstr "Üres: adj hozzá fájlokat vagy egy mappát"
+
+#: src/packs/jukebox/jukebox.lua:1074
+msgid "No stations: add one"
+msgstr "Nincs adó: adjon hozzá egyet"
+
+#: src/packs/jukebox/jukebox.lua:1102
+msgid "yours"
+msgstr "saját"
+
+#: src/packs/jukebox/jukebox.lua:1138
+#, lua-format
+msgid "%d track"
+msgid_plural "%d tracks"
+msgstr[0] "%d szám"
+msgstr[1] "%d szám"
+
+#: src/packs/jukebox/jukebox.lua:1140
+#, lua-format
+msgid "%d station"
+msgid_plural "%d stations"
+msgstr[0] "%d adó"
+msgstr[1] "%d adó"
+
+#: src/packs/jukebox/jukebox.lua:1156
+msgid "Playlist"
+msgstr "Lejátszási lista"
+
+#: src/packs/jukebox/jukebox.lua:1193
+msgid "playlist"
+msgstr "lejátszási lista"
+
+#: src/packs/jukebox/jukebox.lua:1199
+msgid "The station's address (a stream, or an .m3u or .pls link):"
+msgstr "Az adó címe (adás, vagy .m3u vagy .pls hivatkozás):"
+
+#: src/packs/jukebox/jukebox.lua:1206
+msgid "The station cannot be added:"
+msgstr "Az adó nem adható hozzá:"
+
+#: src/packs/jukebox/jukebox.lua:1211
+msgid "The built-in stations cannot be removed."
+msgstr "A beépített adók nem távolíthatók el."

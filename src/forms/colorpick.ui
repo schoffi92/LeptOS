@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The colour dialog (gfx_pick_color, Lua gfx.pickcolor), installed as
+     /usr/share/forms/colorpick.ui and shown by /bin/formdlg. The palette sets
+     the r, g, b sliders; the preview shows them. gfx_pick_color reads r, g, b,
+     so keep those names. -->
+<ui version="4.0">
+ <class>PickColour</class>
+ <widget class="QDialog" name="PickColour">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>384</width><height>304</height></rect></property>
+  <property name="windowTitle"><string>Pick Colour</string></property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QFrame" name="palette">
+     <property name="leptos" stdset="0"><string>palette</string></property>
+     <property name="target" stdset="0"><string>r,g,b</string></property>
+     <property name="columns" stdset="0"><number>8</number></property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QFormLayout" name="sliders">
+     <item row="0" column="0">
+      <widget class="QLabel" name="rLabel"><property name="text"><string>R</string></property></widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QSlider" name="r">
+       <property name="maximum"><number>255</number></property>
+       <property name="orientation"><enum>Qt::Horizontal</enum></property>
+       <property name="color" stdset="0"><string>C03030</string></property>
+      </widget>
+     </item>
+     <item row="1" column="0">
+      <widget class="QLabel" name="gLabel"><property name="text"><string>G</string></property></widget>
+     </item>
+     <item row="1" column="1">
+      <widget class="QSlider" name="g">
+       <property name="maximum"><number>255</number></property>
+       <property name="orientation"><enum>Qt::Horizontal</enum></property>
+       <property name="color" stdset="0"><string>30A030</string></property>
+      </widget>
+     </item>
+     <item row="2" column="0">
+      <widget class="QLabel" name="bLabel"><property name="text"><string>B</string></property></widget>
+     </item>
+     <item row="2" column="1">
+      <widget class="QSlider" name="b">
+       <property name="maximum"><number>255</number></property>
+       <property name="orientation"><enum>Qt::Horizontal</enum></property>
+       <property name="color" stdset="0"><string>3050D0</string></property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QFrame" name="preview">
+     <property name="minimumSize"><size><width>180</width><height>40</height></size></property>
+     <property name="leptos" stdset="0"><string>preview</string></property>
+     <property name="color" stdset="0"><string>r,g,b</string></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="standardButtons"><set>QDialogButtonBox::Cancel|QDialogButtonBox::Ok</set></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <tabstops>
+  <tabstop>palette</tabstop>
+  <tabstop>r</tabstop>
+  <tabstop>g</tabstop>
+  <tabstop>b</tabstop>
+ </tabstops>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "name": "jukebox",
+  "version": "1.2",
+  "title": "Jukebox",
+  "title[hu]": "Zenegép",
+  "title[de]": "Jukebox",
+  "title[fr]": "Juke-box",
+  "description": "A music player: MP3, FLAC, Ogg Vorbis and WAV, a playlist with M3U files, a spectrum, internet radio. Written in Lua.",
+  "description[hu]": "Zenelejátszó: MP3, FLAC, Ogg Vorbis és WAV, lejátszási lista M3U-fájlokkal, spektrum, internetes rádió. Luában írva.",
+  "description[de]": "Ein Musikplayer: MP3, FLAC, Ogg Vorbis und WAV, eine Wiedergabeliste mit M3U-Dateien, ein Spektrum, Internetradio. In Lua geschrieben.",
+  "description[fr]": "Un lecteur de musique : MP3, FLAC, Ogg Vorbis et WAV, une liste de lecture avec fichiers M3U, un spectre, la radio sur Internet. Écrit en Lua.",
+  "company": "LeptOS project",
+  "type": "lua-app",
+  "entry": {
+    "script": "share/jukebox/jukebox.lua",
+    "args": []
+  },
+  "file_types": [".mp3", ".flac", ".ogg", ".oga", ".wav", ".m3u", ".m3u8"],
+  "lua": {
+    "version": "5.5",
+    "modules": { "gfx": "1.5", "audio": "1.3", "sys": "1.3" }
+  },
+  "files": [
+    { "path": "share/jukebox/jukebox.lua", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/jukebox/eqwin.lua", "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/jukebox/stations.m3u", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

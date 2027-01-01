@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "name": "tlibapp",
+  "version": "1.0",
+  "type": "native-app",
+  "entry": { "exec": "bin/tlibapp", "args": [] },
+  "title": "Test library app",
+  "description": "libpacktest's app that needs the tlib library pack.",
+  "company": "LeptOS project",
+  "files": [
+    { "path": "bin/tlibapp", "mode": "0755", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": [ { "lib": "libtlib.so.1", "min": "1.2" }, "lua/tlibmod.lua" ]
+}

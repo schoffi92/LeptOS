@@ -1,0 +1,2 @@
+# The sources of the imageview pack's domain, "imageview" (mk/locale.mk).
+src/packs/imageview/main.lua

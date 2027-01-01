@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The Network panel (/bin/netset; Settings > Network), compiled into the
+     program (tools/ui2c.sh). Keep the field names: netset reads host,
+     mode, address, router and dns. It fills {{state}}: the connection now, a few
+     lines. -->
+<ui version="4.0">
+ <class>Network</class>
+ <widget class="QDialog" name="Network">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>460</width><height>428</height></rect></property>
+  <property name="windowTitle"><string>Network</string></property>
+  <property name="domain" stdset="0"><string>netset</string></property>
+  <layout class="QVBoxLayout" name="main">
+   <item>
+    <widget class="QGroupBox" name="nowGroup">
+     <property name="title"><string>The connection now</string></property>
+     <layout class="QVBoxLayout" name="nowLayout">
+      <item>
+       <widget class="QLabel" name="state">
+        <property name="text"><string notr="true">{{state}}</string></property>
+        <property name="wordWrap"><bool>true</bool></property>
+        <property name="minimumSize"><size><width>430</width><height>106</height></size></property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="setGroup">
+     <property name="title"><string>Settings</string></property>
+     <layout class="QFormLayout" name="setLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="hostLabel"><property name="text"><string>Computer name</string></property></widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QLineEdit" name="host">
+        <property name="placeholderText"><string notr="true">leptos</string></property>
+        <property name="maxLength"><number>63</number></property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="modeLabel"><property name="text"><string>The address</string></property></widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QComboBox" name="mode">
+        <item><property name="text"><string>From the network (DHCP)</string></property></item>
+        <item><property name="text"><string>Fixed, set by hand</string></property></item>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="addressLabel"><property name="text"><string>Address</string></property></widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QLineEdit" name="address">
+        <property name="placeholderText"><string notr="true">192.168.1.20/24</string></property>
+        <property name="maxLength"><number>31</number></property>
+       </widget>
+      </item>
+      <item row="3" column="0">
+       <widget class="QLabel" name="routerLabel"><property name="text"><string>Router</string></property></widget>
+      </item>
+      <item row="3" column="1">
+       <widget class="QLineEdit" name="router">
+        <property name="placeholderText"><string notr="true">192.168.1.1</string></property>
+        <property name="maxLength"><number>15</number></property>
+       </widget>
+      </item>
+      <item row="4" column="0">
+       <widget class="QLabel" name="dnsLabel"><property name="text"><string>DNS server</string></property></widget>
+      </item>
+      <item row="4" column="1">
+       <widget class="QLineEdit" name="dns">
+        <property name="placeholderText"><string>empty: the network's</string></property>
+        <property name="maxLength"><number>15</number></property>
+       </widget>
+      </item>
+      <item row="5" column="0" colspan="2">
+       <widget class="QLabel" name="hint">
+        <property name="text"><string>From the network, its DHCP server gives the address and the router; a DNS server given here is used instead of its own. The address's size: /24 or /255.255.255.0.</string></property>
+        <property name="wordWrap"><bool>true</bool></property>
+        <property name="minimumSize"><size><width>0</width><height>86</height></size></property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="standardButtons"><set>QDialogButtonBox::Cancel|QDialogButtonBox::Ok</set></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+</ui>

@@ -1,0 +1,642 @@
+# LeptOS: Hungarian translation of the "calendar" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-30 18:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/calendar/calendar.c:108 src/user/apps/calendar/edit.c:798
+#: src/user/apps/pimd/pimd.c:43
+msgid "(no title)"
+msgstr "(nincs cím)"
+
+#: src/user/apps/calendar/calendar.c:166
+#, c-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d nap"
+msgstr[1] "%d nap"
+
+#: src/user/apps/calendar/calendar.c:167
+msgid "all day"
+msgstr "egész nap"
+
+#: src/user/apps/calendar/calendar.c:214
+#, c-format
+msgid "%d event found"
+msgid_plural "%d events found"
+msgstr[0] "%d esemény található"
+msgstr[1] "%d esemény található"
+
+#: src/user/apps/calendar/calendar.c:215
+#, c-format
+msgid "From %s"
+msgstr "Ettől: %s"
+
+#: src/user/apps/calendar/calendar.c:396
+msgid "There is no account yet: File, Accounts."
+msgstr "Még nincs fiók: Fájl, Fiókok."
+
+#: src/user/apps/calendar/calendar.c:399 src/user/apps/calendar/calendar.c:408
+#: src/user/apps/calendar/calendar.c:623
+msgid "Synchronising..."
+msgstr "Szinkronizálás..."
+
+#: src/user/apps/calendar/calendar.c:432
+#, c-format
+msgid "%.300s could not be read."
+msgstr "A(z) %.300s nem olvasható."
+
+#: src/user/apps/calendar/calendar.c:444
+#, c-format
+msgid "%d event added"
+msgid_plural "%d events added"
+msgstr[0] "%d esemény hozzáadva"
+msgstr[1] "%d esemény hozzáadva"
+
+#: src/user/apps/calendar/calendar.c:467
+msgid "The file could not be written."
+msgstr "A fájl nem írható."
+
+#: src/user/apps/calendar/calendar.c:468
+msgid "Exported."
+msgstr "Exportálva."
+
+#: src/user/apps/calendar/calendar.c:489
+msgid "Synchronised."
+msgstr "Szinkronizálva."
+
+#: src/user/apps/calendar/calendar.c:518
+msgid "&Open..."
+msgstr "&Megnyitás..."
+
+#: src/user/apps/calendar/calendar.c:519 src/user/lib/pimui/pimui.c:212
+msgid "&Delete..."
+msgstr "&Törlés..."
+
+#: src/user/apps/calendar/calendar.c:521 src/user/apps/calendar/calendar.c:530
+msgid "&New Event..."
+msgstr "&Új esemény..."
+
+#: src/user/apps/calendar/calendar.c:531
+msgid "&Open Event..."
+msgstr "Esemény &megnyitása..."
+
+#: src/user/apps/calendar/calendar.c:532
+msgid "&Delete Event..."
+msgstr "Esemény &törlése..."
+
+#: src/user/apps/calendar/calendar.c:534
+msgid "&Import..."
+msgstr "&Importálás..."
+
+#: src/user/apps/calendar/calendar.c:535
+msgid "&Export the Calendar..."
+msgstr "Naptár &exportálása..."
+
+#: src/user/apps/calendar/calendar.c:537
+msgid "&Accounts..."
+msgstr "&Fiókok..."
+
+#: src/user/apps/calendar/calendar.c:538
+msgid "&Synchronise"
+msgstr "&Szinkronizálás"
+
+#: src/user/apps/calendar/calendar.c:540
+msgid "&Quit"
+msgstr "&Kilépés"
+
+#: src/user/apps/calendar/calendar.c:541
+msgid "&File"
+msgstr "&Fájl"
+
+#: src/user/apps/calendar/calendar.c:544
+msgid "&Agenda"
+msgstr "&Lista"
+
+#: src/user/apps/calendar/calendar.c:544
+msgid "&Day"
+msgstr "&Nap"
+
+#: src/user/apps/calendar/calendar.c:544
+msgid "&Month"
+msgstr "&Hónap"
+
+#: src/user/apps/calendar/calendar.c:544
+msgid "&Week"
+msgstr "H&ét"
+
+#: src/user/apps/calendar/calendar.c:550
+msgid "&Today"
+msgstr "&Ma"
+
+#: src/user/apps/calendar/calendar.c:551
+msgid "&Earlier"
+msgstr "&Vissza"
+
+#: src/user/apps/calendar/calendar.c:552
+msgid "&Later"
+msgstr "&Előre"
+
+#: src/user/apps/calendar/calendar.c:553
+msgid "&Find..."
+msgstr "Ke&resés..."
+
+#: src/user/apps/calendar/calendar.c:555
+msgid "&New Calendar..."
+msgstr "Új na&ptár..."
+
+#: src/user/apps/calendar/calendar.c:556
+msgid "&Change the Calendar..."
+msgstr "Naptár mó&dosítása..."
+
+#: src/user/apps/calendar/calendar.c:557
+msgid "&View"
+msgstr "&Nézet"
+
+#: src/user/apps/calendar/calendar.c:561 src/user/apps/calendar/edit.c:598
+msgid "New Event"
+msgstr "Új esemény"
+
+#: src/user/apps/calendar/calendar.c:561 src/user/apps/pimd/pimd.c:71
+msgid "Today"
+msgstr "Ma"
+
+#: src/user/apps/calendar/calendar.c:562
+msgid "Agenda"
+msgstr "Lista"
+
+#: src/user/apps/calendar/calendar.c:562 src/user/apps/calendar/calendar.c:587
+#: src/user/apps/calendar/edit.c:502
+msgid "Day"
+msgstr "Nap"
+
+#: src/user/apps/calendar/calendar.c:562
+msgid "Month"
+msgstr "Hónap"
+
+#: src/user/apps/calendar/calendar.c:562
+msgid "Synchronise"
+msgstr "Szinkronizálás"
+
+#: src/user/apps/calendar/calendar.c:562
+msgid "Week"
+msgstr "Hét"
+
+#: src/user/apps/calendar/calendar.c:573
+msgid "Calendars:"
+msgstr "Naptárak:"
+
+#: src/user/apps/calendar/calendar.c:583
+msgid "Search a year back and two ahead"
+msgstr "Keresés egy évre vissza és két évre előre"
+
+#: src/user/apps/calendar/calendar.c:588
+msgid "Time"
+msgstr "Idő"
+
+#: src/user/apps/calendar/calendar.c:589
+msgid "What"
+msgstr "Mi"
+
+#: src/user/apps/calendar/calendar.c:590
+msgid "Where"
+msgstr "Hol"
+
+#: src/user/apps/calendar/calendar.c:591 src/user/apps/calendar/calendar.c:612
+#: src/user/apps/pimd/pimd.c:90 src/user/lib/pimui/pimui.c:118
+#: src/user/lib/pimui/pimui.c:196
+msgid "Calendar"
+msgstr "Naptár"
+
+#: src/user/apps/calendar/edit.c:338
+msgid "&Only this one"
+msgstr "&Csak ezt"
+
+#: src/user/apps/calendar/edit.c:339
+msgid "This one and all &later ones"
+msgstr "Ezt és az összes &későbbit"
+
+#: src/user/apps/calendar/edit.c:340
+msgid "&All of them"
+msgstr "&Mindet"
+
+#: src/user/apps/calendar/edit.c:362
+msgid "This calendar can only be read."
+msgstr "Ez a naptár csak olvasható."
+
+#: src/user/apps/calendar/edit.c:366
+msgid "Delete"
+msgstr "Törlés"
+
+#: src/user/apps/calendar/edit.c:366
+msgid "It repeats. Delete:"
+msgstr "Ismétlődő esemény. Törlés:"
+
+#: src/user/apps/calendar/edit.c:368
+#, c-format
+msgid "Delete \"%.300s\"?"
+msgstr "Törli ezt: „%.300s”?"
+
+#: src/user/apps/calendar/edit.c:372
+msgid "It could not be deleted."
+msgstr "Nem sikerült törölni."
+
+#: src/user/apps/calendar/edit.c:388
+msgid "None"
+msgstr "Nincs"
+
+#: src/user/apps/calendar/edit.c:389
+msgid "When it begins"
+msgstr "Kezdéskor"
+
+#: src/user/apps/calendar/edit.c:390
+#, c-format
+msgid "%d week before"
+msgid_plural "%d weeks before"
+msgstr[0] "%d héttel előtte"
+msgstr[1] "%d héttel előtte"
+
+#: src/user/apps/calendar/edit.c:391
+#, c-format
+msgid "%d day before"
+msgid_plural "%d days before"
+msgstr[0] "%d nappal előtte"
+msgstr[1] "%d nappal előtte"
+
+#: src/user/apps/calendar/edit.c:392
+#, c-format
+msgid "%d hour before"
+msgid_plural "%d hours before"
+msgstr[0] "%d órával előtte"
+msgstr[1] "%d órával előtte"
+
+#: src/user/apps/calendar/edit.c:393
+#, c-format
+msgid "%d minute before"
+msgid_plural "%d minutes before"
+msgstr[0] "%d perccel előtte"
+msgstr[1] "%d perccel előtte"
+
+#: src/user/apps/calendar/edit.c:415
+#, c-format
+msgid "Every month, the first %s"
+msgstr "Minden hónapban, az első %s"
+
+#: src/user/apps/calendar/edit.c:415
+#, c-format
+msgid "Every month, the fourth %s"
+msgstr "Minden hónapban, a negyedik %s"
+
+#: src/user/apps/calendar/edit.c:415
+#, c-format
+msgid "Every month, the last %s"
+msgstr "Minden hónapban, az utolsó %s"
+
+#: src/user/apps/calendar/edit.c:415
+#, c-format
+msgid "Every month, the second %s"
+msgstr "Minden hónapban, a második %s"
+
+#: src/user/apps/calendar/edit.c:415
+#, c-format
+msgid "Every month, the third %s"
+msgstr "Minden hónapban, a harmadik %s"
+
+#: src/user/apps/calendar/edit.c:423
+msgid "Never"
+msgstr "Soha"
+
+#: src/user/apps/calendar/edit.c:424
+msgid "Every day"
+msgstr "Minden nap"
+
+#: src/user/apps/calendar/edit.c:425
+#, c-format
+msgid "Every week, on %s"
+msgstr "Minden héten: %s"
+
+#: src/user/apps/calendar/edit.c:427
+msgid "Monday to Friday"
+msgstr "Hétfőtől péntekig"
+
+#: src/user/apps/calendar/edit.c:428
+#, c-format
+msgid "Every other week, on %s"
+msgstr "Minden második héten: %s"
+
+#: src/user/apps/calendar/edit.c:430
+#, c-format
+msgid "Every month, on day %d"
+msgstr "Minden hónapban, a(z) %d. napon"
+
+#: src/user/apps/calendar/edit.c:434
+msgid "Every year"
+msgstr "Minden évben"
+
+#: src/user/apps/calendar/edit.c:435
+msgid "Another way (kept as it is)"
+msgstr "Másképp (változatlan marad)"
+
+#: src/user/apps/calendar/edit.c:445
+msgid "One of the days is not a date."
+msgstr "Az egyik nap nem dátum."
+
+#: src/user/apps/calendar/edit.c:446
+msgid "One of the times is not a time of the day."
+msgstr "Az egyik időpont nem értelmezhető."
+
+#: src/user/apps/calendar/edit.c:457
+msgid "It would end before it begins."
+msgstr "Előbb érne véget, mint ahogy elkezdődik."
+
+#: src/user/apps/calendar/edit.c:546
+msgid "The last day of the series is not a date after its first one."
+msgstr "A sorozat utolsó napja nem a kezdete utáni dátum."
+
+#: src/user/apps/calendar/edit.c:584
+msgid "There is no calendar that can be written. View, New Calendar makes one."
+msgstr "Nincs írható naptár. A Nézet, Új naptár készít egyet."
+
+#: src/user/apps/calendar/edit.c:598 src/user/apps/calendar/edit.c:732
+msgid "Event"
+msgstr "Esemény"
+
+#: src/user/apps/calendar/edit.c:608
+msgid "&What:"
+msgstr "&Mi:"
+
+#: src/user/apps/calendar/edit.c:611
+msgid "W&here:"
+msgstr "&Hol:"
+
+#: src/user/apps/calendar/edit.c:616
+msgid "The whole &day"
+msgstr "&Egész nap"
+
+#: src/user/apps/calendar/edit.c:618
+msgid "&Begins:"
+msgstr "&Kezdet:"
+
+#: src/user/apps/calendar/edit.c:619
+msgid "&Ends:"
+msgstr "&Vég:"
+
+#: src/user/apps/calendar/edit.c:621
+msgid "&Repeats:"
+msgstr "&Ismétlődés:"
+
+#: src/user/apps/calendar/edit.c:623
+msgid "&until"
+msgstr "e&ddig"
+
+#: src/user/apps/calendar/edit.c:632
+msgid "Re&minder:"
+msgstr "Em&lékeztető:"
+
+#: src/user/apps/calendar/edit.c:634
+msgid "&Calendar:"
+msgstr "Na&ptár:"
+
+#: src/user/apps/calendar/edit.c:673
+msgid "Another one (kept as it is)"
+msgstr "Másik (változatlan marad)"
+
+#: src/user/apps/calendar/edit.c:684
+msgid "&Notes:"
+msgstr "Meg&jegyzés:"
+
+#: src/user/apps/calendar/edit.c:693
+#, c-format
+msgid "Invited by %s"
+msgstr "Meghívó: %s"
+
+#: src/user/apps/calendar/edit.c:708 src/user/lib/pimui/pimui.c:461
+msgid "OK"
+msgstr "OK"
+
+#: src/user/apps/calendar/edit.c:732
+msgid "It repeats. Change:"
+msgstr "Ismétlődő esemény. Módosítás:"
+
+#: src/user/apps/calendar/edit.c:735
+msgid "It could not be saved."
+msgstr "Nem sikerült menteni."
+
+#: src/user/apps/calendar/edit.c:735
+msgid "The disk is full."
+msgstr "Megtelt a lemez."
+
+#: src/user/apps/calendar/edit.c:805
+msgid "There are no events in this file."
+msgstr "Ebben a fájlban nincs esemény."
+
+#: src/user/apps/calendar/edit.c:809
+#, c-format
+msgid ""
+"\n"
+"... and %d more"
+msgid_plural ""
+"\n"
+"... and %d more"
+msgstr[0] ""
+"\n"
+"... és még %d"
+msgstr[1] ""
+"\n"
+"... és még %d"
+
+#: src/user/apps/calendar/edit.c:816
+msgid ""
+"The organiser called this off. Adding it changes the event that is here."
+msgstr "A szervező ezt lemondta. A hozzáadás az itt lévő eseményt módosítja."
+
+#: src/user/apps/calendar/edit.c:821
+msgid "&Add to:"
+msgstr "&Hová:"
+
+#: src/user/apps/calendar/edit.c:834
+msgid "They could not be saved."
+msgstr "Nem sikerült menteni őket."
+
+#: src/user/apps/calendar/views.c:218
+#, c-format
+msgid "%d more"
+msgid_plural "%d more"
+msgstr[0] "még %d"
+msgstr[1] "még %d"
+
+#: src/user/apps/calendar/views.c:336
+msgid "today"
+msgstr "ma"
+
+#: src/user/apps/pimd/pimd.c:70
+msgid "Tomorrow"
+msgstr "Holnap"
+
+#: src/user/apps/pimd/pimd.c:77
+#, c-format
+msgid "in %d minute"
+msgid_plural "in %d minutes"
+msgstr[0] "%d perc múlva"
+msgstr[1] "%d perc múlva"
+
+#: src/user/lib/pimui/pimui.c:118
+msgid "Contacts"
+msgstr "Névjegyek"
+
+#: src/user/lib/pimui/pimui.c:196
+msgid "Address Book"
+msgstr "Címjegyzék"
+
+#: src/user/lib/pimui/pimui.c:202
+msgid "&Name:"
+msgstr "&Név:"
+
+#: src/user/lib/pimui/pimui.c:205
+msgid "&Colour:"
+msgstr "&Szín:"
+
+#: src/user/lib/pimui/pimui.c:235
+#, c-format
+msgid "Delete \"%s\" from this computer? It stays on the server."
+msgstr "Törli ezt a gépről: „%s”? A kiszolgálón megmarad."
+
+#: src/user/lib/pimui/pimui.c:235
+#, c-format
+msgid "Delete \"%s\" with everything in it?"
+msgstr "Törli ezt mindennel együtt, ami benne van: „%s”?"
+
+#: src/user/lib/pimui/pimui.c:310
+msgid "Another one"
+msgstr "Másik"
+
+#: src/user/lib/pimui/pimui.c:310
+msgid ""
+"The address is in your provider's help: often it is enough to give its first "
+"part, https://cloud.example.org."
+msgstr ""
+"A cím a szolgáltató súgójában van: gyakran az eleje is elég, https://"
+"cloud.example.org."
+
+#: src/user/lib/pimui/pimui.c:311
+msgid ""
+"Make an app password on Fastmail's pages (Settings, Privacy & Security)."
+msgstr ""
+"Készítsen alkalmazásjelszót a Fastmail oldalán (Settings, Privacy & "
+"Security)."
+
+#: src/user/lib/pimui/pimui.c:312
+msgid "Make an app-specific password at account.apple.com."
+msgstr "Készítsen alkalmazásspecifikus jelszót itt: account.apple.com."
+
+#: src/user/lib/pimui/pimui.c:313 src/user/lib/pimui/pimui.c:314
+msgid "The name and password are those of the mailbox."
+msgstr "A név és a jelszó a postafiókéval azonos."
+
+#: src/user/lib/pimui/pimui.c:315
+msgid ""
+"Google lets only programs in that sign in on its own pages, which LeptOS "
+"cannot do."
+msgstr ""
+"A Google csak olyan programokat enged be, amelyek a saját oldalain "
+"jelentkeznek be, erre a LeptOS nem képes."
+
+#: src/user/lib/pimui/pimui.c:357
+msgid "The address and the name are needed."
+msgstr "A cím és a név is szükséges."
+
+#: src/user/lib/pimui/pimui.c:362
+msgid ""
+"The address must begin with https://: over http:// everybody on the way "
+"could read the password."
+msgstr ""
+"A címnek https:// kezdetűnek kell lennie: a http:// esetén útközben bárki "
+"elolvashatná a jelszót."
+
+#: src/user/lib/pimui/pimui.c:380
+msgid "Connecting..."
+msgstr "Kapcsolódás..."
+
+#: src/user/lib/pimui/pimui.c:388
+#, c-format
+msgid ""
+"Nothing was found there:\n"
+"%s"
+msgstr ""
+"Ott nem található semmi:\n"
+"%s"
+
+#: src/user/lib/pimui/pimui.c:438
+msgid "Account"
+msgstr "Fiók"
+
+#: src/user/lib/pimui/pimui.c:438
+msgid "New Account"
+msgstr "Új fiók"
+
+#: src/user/lib/pimui/pimui.c:446
+msgid "&Provider:"
+msgstr "&Szolgáltató:"
+
+#: src/user/lib/pimui/pimui.c:449
+msgid "&Address:"
+msgstr "&Cím:"
+
+#: src/user/lib/pimui/pimui.c:451
+msgid "&User name:"
+msgstr "&Felhasználónév:"
+
+#: src/user/lib/pimui/pimui.c:454
+msgid "Pass&word:"
+msgstr "&Jelszó:"
+
+#: src/user/lib/pimui/pimui.c:464
+msgid "Cancel"
+msgstr "Mégse"
+
+#: src/user/lib/pimui/pimui.c:540
+msgid ""
+"Remove this account? Its calendars and address books go from this computer "
+"and stay on the server; what was not sent yet is lost."
+msgstr ""
+"Eltávolítja ezt a fiókot? A naptárai és címjegyzékei lekerülnek erről a "
+"gépről, a kiszolgálón megmaradnak; ami még nem lett elküldve, elvész."
+
+#: src/user/lib/pimui/pimui.c:569
+msgid "Accounts"
+msgstr "Fiókok"
+
+#: src/user/lib/pimui/pimui.c:573
+msgid ""
+"Calendars and address books on servers (CalDAV, CardDAV). An account is for "
+"Calendar and Contacts together."
+msgstr ""
+"Naptárak és címjegyzékek kiszolgálókon (CalDAV, CardDAV). Egy fiók a Naptáré "
+"és a Névjegyeké is."
+
+#: src/user/lib/pimui/pimui.c:579
+msgid "&Add..."
+msgstr "&Hozzáadás..."
+
+#: src/user/lib/pimui/pimui.c:580
+msgid "&Change..."
+msgstr "&Módosítás..."
+
+#: src/user/lib/pimui/pimui.c:581
+msgid "&Remove"
+msgstr "&Eltávolítás"
+
+#: src/user/lib/pimui/pimui.c:583
+msgid "Close"
+msgstr "Bezárás"

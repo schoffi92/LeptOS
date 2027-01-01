@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "name": "doom",
+  "version": "1.9",
+  "title": "Doom",
+  "description": "The 1993 shooter, on the doomgeneric engine, with sound effects and music. Its game data (a WAD file) is yours to add.",
+  "description[hu]": "Az 1993-as lövöldözős játék a doomgeneric motoron, hangeffektekkel és zenével. A játék adatait (egy WAD fájlt) neked kell hozzáadnod.",
+  "description[de]": "Der Shooter von 1993 auf der doomgeneric-Engine, mit Soundeffekten und Musik. Die Spieldaten (eine WAD-Datei) fügen Sie selbst hinzu.",
+  "description[fr]": "Le jeu de tir de 1993 sur le moteur doomgeneric, avec effets sonores et musique. Les données du jeu (un fichier WAD) sont à ajouter par vous.",
+  "company": "id Software",
+  "game": true,
+  "achievements": "share/doom/achievements.json",
+  "type": "native-app",
+  "entry": {
+    "exec": "bin/doom"
+  },
+  "files": [
+    { "path": "bin/doom",                       "mode": "0755", "uid": 0, "gid": 0 },
+    { "path": "share/doom/COPYING",             "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/doom/TinySoundFont.txt",   "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/doom/TimGM6mb.sf2",        "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/doom/TimGM6mb.copyright",  "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/doom/achievements.json",   "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/doom/badges/first_blood.png",           "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/doom/badges/hangar.png",                "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/doom/badges/episode_one.png",           "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/doom/badges/secret_level.png",          "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/doom/badges/all_kills.png",             "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/doom/badges/all_secrets.png",           "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/doom/badges/under_par.png",             "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/doom/badges/chainsaw.png",              "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/doom/badges/ultra.png",                 "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/doom/badges/hundred_kills.png",         "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/doom/badges/died.png",                  "mode": "0644", "uid": 0, "gid": 0 },
+    { "path": "share/applications/Doom.desktop", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

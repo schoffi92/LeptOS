@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The Date and Time panel (/bin/timeset; Settings > Date and Time),
+     compiled into the program (tools/ui2c.sh). Keep the field names: timeset
+     reads zone, auto, syncNow, manual, date, time and hours. The program
+     fills the {{placeholders}}: {{now}} the time now, {{zones}} one item per
+     time zone ("Europe/Budapest (UTC+01:00)"), {{sync}} the last result of
+     setting the clock from the internet. -->
+<ui version="4.0">
+ <class>DateTime</class>
+ <widget class="QDialog" name="DateTime">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>480</width><height>560</height></rect></property>
+  <property name="windowTitle"><string>Date and Time</string></property>
+  <property name="domain" stdset="0"><string>timeset</string></property>
+  <layout class="QVBoxLayout" name="main">
+   <item>
+    <widget class="QLabel" name="now">
+     <property name="text"><string notr="true">{{now}}</string></property>
+     <property name="wordWrap"><bool>true</bool></property>
+     <property name="minimumSize"><size><width>0</width><height>46</height></size></property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="zoneGroup">
+     <property name="title"><string>Time zone</string></property>
+     <layout class="QVBoxLayout" name="zoneLayout">
+      <item>
+       <widget class="QLineEdit" name="zoneSearch">
+        <property name="placeholderText"><string>Type to search: a city or a region</string></property>
+        <property name="filters" stdset="0"><string>zone</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QListWidget" name="zone">
+        <property name="minimumSize"><size><width>0</width><height>150</height></size></property>
+        <item><property name="text"><string notr="true">{{zones}}</string></property></item>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="clockGroup">
+     <property name="title"><string>Clock</string></property>
+     <layout class="QFormLayout" name="clockLayout">
+      <item row="0" column="0" colspan="2">
+       <widget class="QCheckBox" name="auto">
+        <property name="text"><string>Set the time automatically from the internet</string></property>
+       </widget>
+      </item>
+      <item row="1" column="0" colspan="2">
+       <widget class="QLabel" name="sync">
+        <property name="text"><string notr="true">{{sync}}</string></property>
+        <property name="wordWrap"><bool>true</bool></property>
+        <property name="minimumSize"><size><width>0</width><height>46</height></size></property>
+       </widget>
+      </item>
+      <item row="2" column="0" colspan="2">
+       <widget class="QCheckBox" name="manual">
+        <property name="text"><string>Set the date and time by hand:</string></property>
+       </widget>
+      </item>
+      <item row="3" column="0">
+       <widget class="QLabel" name="dateLabel"><property name="text"><string>Date</string></property></widget>
+      </item>
+      <item row="3" column="1">
+       <widget class="QLineEdit" name="date">
+        <property name="placeholderText"><string notr="true">2026-12-18</string></property>
+        <property name="maxLength"><number>10</number></property>
+       </widget>
+      </item>
+      <item row="4" column="0">
+       <widget class="QLabel" name="timeLabel"><property name="text"><string>Time</string></property></widget>
+      </item>
+      <item row="4" column="1">
+       <widget class="QLineEdit" name="time">
+        <property name="placeholderText"><string notr="true">14:30:00</string></property>
+        <property name="maxLength"><number>8</number></property>
+       </widget>
+      </item>
+      <item row="5" column="0">
+       <widget class="QLabel" name="hoursLabel"><property name="text"><string>Clock shows</string></property></widget>
+      </item>
+      <item row="5" column="1">
+       <widget class="QComboBox" name="hours">
+        <item><property name="text"><string>As the language has it</string></property></item>
+        <item><property name="text"><string>12 hours (3:04 PM)</string></property></item>
+        <item><property name="text"><string>24 hours (15:04)</string></property></item>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="bottom">
+     <item>
+      <widget class="QPushButton" name="syncNow">
+       <property name="text"><string>Set from the internet now</string></property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="bottomSpacer">
+       <property name="orientation"><enum>Qt::Horizontal</enum></property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QDialogButtonBox" name="buttonBox">
+       <property name="standardButtons"><set>QDialogButtonBox::Cancel|QDialogButtonBox::Ok</set></property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+</ui>

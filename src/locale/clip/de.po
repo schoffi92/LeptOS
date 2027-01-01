@@ -1,0 +1,111 @@
+# LeptOS: German translation of the "clip" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-28 06:58+0100\n"
+"PO-Revision-Date: 2026-12-17 22:12+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/clip/clip.c:44
+msgid "there is no clipboard: nobody is logged in to the desktop"
+msgstr "es gibt keine Zwischenablage: Niemand ist am Desktop angemeldet"
+
+#: src/user/apps/clip/clip.c:45
+msgid "the clipboard is another user's"
+msgstr "die Zwischenablage gehört einem anderen Benutzer"
+
+#: src/user/apps/clip/clip.c:46
+msgid "too much for the clipboard"
+msgstr "zu viel für die Zwischenablage"
+
+#: src/user/apps/clip/clip.c:47
+msgid "the clipboard cannot hold that"
+msgstr "das kann die Zwischenablage nicht aufnehmen"
+
+#: src/user/apps/clip/clip.c:48
+msgid "the clipboard does not answer"
+msgstr "die Zwischenablage antwortet nicht"
+
+#: src/user/apps/clip/clip.c:84
+msgid "standard input"
+msgstr "Standardeingabe"
+
+#: src/user/apps/clip/clip.c:105
+msgid "which files?"
+msgstr "welche Dateien?"
+
+#: src/user/apps/clip/clip.c:140
+msgid "not a WAV file"
+msgstr "keine WAV-Datei"
+
+#: src/user/apps/clip/clip.c:175 src/user/apps/clip/clip.c:207
+msgid "standard output"
+msgstr "Standardausgabe"
+
+#: src/user/apps/clip/clip.c:190
+msgid "the clipboard is empty"
+msgstr "die Zwischenablage ist leer"
+
+#: src/user/apps/clip/clip.c:193
+msgid "it holds a picture or a sound: name a file for it"
+msgstr "sie enthält ein Bild oder einen Ton: Bitte eine Datei dafür angeben"
+
+#: src/user/apps/clip/clip.c:222
+#, c-format
+msgid "text, %lu bytes\n"
+msgstr "Text, %lu Bytes\n"
+
+#: src/user/apps/clip/clip.c:224
+#, c-format
+msgid "%u file to copy\n"
+msgid_plural "%u files to copy\n"
+msgstr[0] "%u Datei zum Kopieren\n"
+msgstr[1] "%u Dateien zum Kopieren\n"
+
+#: src/user/apps/clip/clip.c:226
+#, c-format
+msgid "%u file to move\n"
+msgid_plural "%u files to move\n"
+msgstr[0] "%u Datei zum Verschieben\n"
+msgstr[1] "%u Dateien zum Verschieben\n"
+
+#: src/user/apps/clip/clip.c:227
+#, c-format
+msgid "a picture, %u x %u\n"
+msgstr "ein Bild, %u x %u\n"
+
+#: src/user/apps/clip/clip.c:228
+#, c-format
+msgid "a sound, %lu bytes\n"
+msgstr "ein Ton, %lu Bytes\n"
+
+#: src/user/apps/clip/clip.c:230
+msgid "empty"
+msgstr "leer"
+
+#: src/user/apps/clip/clip.c:237
+msgid ""
+"usage: clip [TEXT...]                copy text (or standard input)\n"
+"       clip --files [--cut] PATH...  copy (or cut) files and folders\n"
+"       clip --image FILE             copy a picture\n"
+"       clip --sound FILE             copy a WAV sound\n"
+"       clip -o [FILE]                write out what is on the clipboard\n"
+"       clip -i                       say what is on the clipboard\n"
+"       clip --clear                  empty the clipboard\n"
+msgstr ""
+"Aufruf: clip [TEXT...]               Text (oder die Standardeingabe) kopieren\n"
+"        clip --files [--cut] PFAD... Dateien und Ordner kopieren (oder ausschneiden)\n"
+"        clip --image DATEI           ein Bild kopieren\n"
+"        clip --sound DATEI           einen WAV-Ton kopieren\n"
+"        clip -o [DATEI]              den Inhalt der Zwischenablage ausgeben\n"
+"        clip -i                      sagen, was in der Zwischenablage ist\n"
+"        clip --clear                 die Zwischenablage leeren\n"

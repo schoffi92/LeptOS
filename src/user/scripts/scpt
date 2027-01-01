@@ -1,0 +1,8 @@
+#!/bin/sh
+# scpt - the command of the Software Center (a pack, from the DevKit).
+# A script, not a link: a link cannot lead onto another file system.
+if [ ! -x /apps/software/bin/scpt ]; then
+    echo "scpt: the Software Center is not installed (the pack \"software\")" >&2
+    exit 127
+fi
+exec /apps/software/bin/scpt "$@"

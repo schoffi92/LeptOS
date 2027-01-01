@@ -1,0 +1,118 @@
+--- a/tccgen.c
++++ b/tccgen.c
+@@ -8108,6 +8108,31 @@
+     }
+ }
+ 
++#ifdef TCC_TARGET_PE
++# define IS_WCHAR_ELEM(t1) (((t1)->t & VT_BTYPE) == VT_SHORT && ((t1)->t & VT_UNSIGNED))
++#else
++# define IS_WCHAR_ELEM(t1) (((t1)->t & VT_BTYPE) == VT_INT)
++#endif
++
++/* At a '(': if a string literal for an array of 'type' is in the parentheses,
++   as in char a[] = ("x"), go to the string and return how many there are.
++   Otherwise 0, and still at the first '('.  (LeptOS: gcc and clang take these,
++   and CPython has its names so.  Without this a member of a struct was left
++   empty, without a word.) */
++static int string_in_parens(CType *type)
++{
++    CType *t1 = pointed_type(type);
++    int n = 0, i;
++
++    while (tok == '(')
++        next(), n++;
++    if ((tok == TOK_STR && (t1->t & VT_BTYPE) == VT_BYTE) || (tok == TOK_LSTR && IS_WCHAR_ELEM(t1)))
++        return n;
++    for (i = 0; i < n; i++)
++        unget_tok('(');
++    return 0;
++}
++
+ /* 't' contains the type and storage info. 'c' is the offset of the
+    object in section 'sec'. If 'sec' is NULL, it means stack based
+    allocation. 'flags & DIF_FIRST' is true if array '{' must be read (multi
+@@ -8116,7 +8141,7 @@
+ static void decl_initializer(init_params *p, CType *type, unsigned long c, int flags)
+ {
+     int len, n, no_oblock, i;
+-    int size1, align1;
++    int size1, align1, parens = 0;
+     Sym *s, *f;
+     Sym indexsym;
+     CType *t1;
+@@ -8125,6 +8150,9 @@
+     if (debug_modes && !(flags & DIF_SIZE_ONLY) && !p->sec)
+         tcc_debug_line(tcc_state), tcc_tcov_check_line (tcc_state, 1);
+ 
++    if (!(flags & DIF_HAVE_ELEM) && tok == '(' && (type->t & VT_ARRAY))
++        parens = string_in_parens(type);
++
+     if (!(flags & DIF_HAVE_ELEM) && tok != '{' &&
+ 	/* In case of strings we have special handling for arrays, so
+ 	   don't consume them as initializer value (which would commit them
+@@ -8151,6 +8179,8 @@
+             tok == '{') {
+             skip('{');
+             no_oblock = 0;
++            if (tok == '(')
++                parens = string_in_parens(type);
+         }
+ 
+         s = type->ref;
+@@ -8160,13 +8190,7 @@
+ 
+         /* only parse strings here if correct type (otherwise: handle
+            them as ((w)char *) expressions */
+-        if ((tok == TOK_LSTR && 
+-#ifdef TCC_TARGET_PE
+-             (t1->t & VT_BTYPE) == VT_SHORT && (t1->t & VT_UNSIGNED)
+-#else
+-             (t1->t & VT_BTYPE) == VT_INT
+-#endif
+-            ) || (tok == TOK_STR && (t1->t & VT_BTYPE) == VT_BYTE)) {
++        if ((tok == TOK_LSTR && IS_WCHAR_ELEM(t1)) || (tok == TOK_STR && (t1->t & VT_BTYPE) == VT_BYTE)) {
+ 	    len = 0;
+             cstr_reset(&initstr);
+             if (size1 != (tok == TOK_STR ? 1 : sizeof(nwchar_t)))
+@@ -8182,12 +8206,16 @@
+                 cstr_cat(&initstr, tokc.str.data, tokc.str.size);
+                 next();
+             }
+-            if (tok != ')' && tok != '}' && tok != ',' && tok != ';'
+-                && tok != TOK_EOF) {
++            while (parens && tok == ')')
++                next(), parens--;
++            if (parens || (tok != ')' && tok != '}' && tok != ',' && tok != ';'
++                && tok != TOK_EOF)) {
+                 /* Not a lone literal but part of a bigger expression.  */
+                 unget_tok(size1 == 1 ? TOK_STR : TOK_LSTR);
+                 tokc.str.size = initstr.size;
+                 tokc.str.data = initstr.data;
++                while (parens)
++                    unget_tok('('), parens--;
+                 goto do_init_array;
+             }
+ 
+--- a/lib/alloca.S
++++ b/lib/alloca.S
+@@ -30,8 +30,8 @@
+ p2:
+ #endif
+     sub     %eax,%esp
++p3: /* LeptOS: alloca(0) is a place too, not NULL, as with gcc */
+     mov     %esp,%eax
+-p3:
+     push    %edx
+     push    %edx
+     ret
+@@ -62,8 +62,8 @@
+ p2:
+ #endif
+     sub     %rax,%rsp
++p3: /* LeptOS: alloca(0) is a place too, not NULL, as with gcc */
+     mov     %rsp,%rax
+-p3:
+     push    %rdx
+     ret
+ 

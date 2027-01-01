@@ -1,0 +1,111 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the LeptOS package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 17:45+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/programs/tray/tray.c:112 src/user/programs/tray/tray.c:505
+msgid "no sound"
+msgstr ""
+
+#. TRANSLATORS: the tray's volume item, short: "vol mute", "vol 80%".
+#: src/user/programs/tray/tray.c:115
+msgid "vol mute"
+msgstr ""
+
+#: src/user/programs/tray/tray.c:117
+#, c-format
+msgid "vol %u%%"
+msgstr ""
+
+#: src/user/programs/tray/tray.c:290
+#, c-format
+msgid ""
+"%s tried %d ports of this computer in a few seconds. The firewall blocked "
+"them."
+msgstr ""
+
+#: src/user/programs/tray/tray.c:292
+msgid "A port scan"
+msgstr ""
+
+#: src/user/programs/tray/tray.c:292
+msgid "Firewall"
+msgstr ""
+
+#: src/user/programs/tray/tray.c:302
+#, c-format
+msgid "fw %u"
+msgstr ""
+
+#. TRANSLATORS: the tray's firewall item, short: connections
+#. blocked in the last minutes ("32+": at least that many).
+#: src/user/programs/tray/tray.c:302
+#, c-format
+msgid "fw %u+"
+msgstr ""
+
+#. TRANSLATORS: the tray's sign that a program (%s, its name) hears
+#. the microphone. Short.
+#: src/user/programs/tray/tray.c:346
+#, c-format
+msgid "mic: %s"
+msgstr ""
+
+#. TRANSLATORS: the same for several programs: how many.
+#: src/user/programs/tray/tray.c:349
+#, c-format
+msgid "mic: %u"
+msgstr ""
+
+#. TRANSLATORS: the tray's sign that the microphone is on, but no
+#. program hears it: it is played on the speakers. Short.
+#: src/user/programs/tray/tray.c:353
+msgid "mic: on"
+msgstr ""
+
+#. TRANSLATORS: the tray's sign that a program (%s, its name) hears
+#. what is played: a recorder, an effect. Short.
+#: src/user/programs/tray/tray.c:357
+#, c-format
+msgid "hears: %s"
+msgstr ""
+
+#. TRANSLATORS: the same for several programs: how many.
+#: src/user/programs/tray/tray.c:360
+#, c-format
+msgid "hears: %u"
+msgstr ""
+
+#: src/user/programs/tray/tray.c:501 src/user/programs/tray/tray.c:540
+msgid "Volume"
+msgstr ""
+
+#: src/user/programs/tray/tray.c:510
+msgid "mute"
+msgstr ""
+
+#: src/user/programs/tray/tray.c:523
+msgid "Mute"
+msgstr ""
+
+#: src/user/programs/tray/tray.c:523
+msgid "Unmute"
+msgstr ""
+
+#: src/user/programs/tray/tray.c:531
+msgid "Mixer..."
+msgstr ""

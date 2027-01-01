@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=System Update
+Name[hu]=Rendszerfrissítés
+Name[de]=Systemaktualisierung
+Name[fr]=Mise à jour du système
+Exec=sysupdate
+Icon=update

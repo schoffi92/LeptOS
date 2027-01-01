@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "name": "monitor",
+  "version": "1.0",
+  "title": "System Monitor",
+  "title[hu]": "Rendszerfigyelő",
+  "title[de]": "Systemmonitor",
+  "title[fr]": "Moniteur système",
+  "description": "Shows the processes, CPU use and memory of the system, live.",
+  "description[hu]": "Megmutatja a rendszer folyamatait, processzor- és memóriahasználatát, élőben.",
+  "description[de]": "Zeigt die Prozesse, die CPU-Last und den Speicher des Systems, live.",
+  "description[fr]": "Affiche les processus, l'utilisation du processeur et la mémoire du système, en direct.",
+  "company": "LeptOS project",
+  "type": "native-app",
+  "entry": {
+    "exec": "bin/monitor",
+    "args": []
+  },
+  "files": [
+    { "path": "bin/monitor", "mode": "0755", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

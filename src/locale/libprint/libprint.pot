@@ -1,0 +1,306 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the LeptOS package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 23:10+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: src/user/apps/printd/printd.c:48
+msgid "Printing"
+msgstr ""
+
+#: src/user/apps/printd/printd.c:89
+#, c-format
+msgid "Printed on %s"
+msgstr ""
+
+#: src/user/apps/printd/printd.c:93
+#, c-format
+msgid ""
+"Not printed on %.120s:\n"
+"%.200s"
+msgstr ""
+
+#: src/user/lib/print/ask.c:57
+msgid "Envelope C5"
+msgstr ""
+
+#: src/user/lib/print/ask.c:57
+msgid "Envelope C6"
+msgstr ""
+
+#: src/user/lib/print/ask.c:57
+msgid "Envelope DL"
+msgstr ""
+
+#: src/user/lib/print/ask.c:57
+msgid "Envelope No. 10"
+msgstr ""
+
+#: src/user/lib/print/ask.c:58
+msgid "Photo 10 x 15 cm"
+msgstr ""
+
+#: src/user/lib/print/ask.c:58
+msgid "Photo 13 x 18 cm"
+msgstr ""
+
+#: src/user/lib/print/ask.c:165
+msgid ""
+"This printer takes neither PDF nor PWG raster: LeptOS cannot print on it."
+msgstr ""
+
+#: src/user/lib/print/dialog.c:48
+msgid "As the document"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:61 src/user/lib/print/dialog.c:202
+#: src/user/lib/print/dialog.c:250
+msgid "Print"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:61
+msgid "Save..."
+msgstr ""
+
+#: src/user/lib/print/dialog.c:63
+msgid "The pages go to a file."
+msgstr ""
+
+#: src/user/lib/print/dialog.c:64
+msgid "The printer is stopped."
+msgstr ""
+
+#: src/user/lib/print/dialog.c:87
+msgid "Asking the printer..."
+msgstr ""
+
+#: src/user/lib/print/dialog.c:164
+msgid "Which pages? One, as 3, or from-to, as 2-5."
+msgstr ""
+
+#: src/user/lib/print/dialog.c:188
+#, c-format
+msgid "%s is there already. Replace it?"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:210
+msgid "PDF file"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:211
+msgid "&Printer:"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:215
+msgid "Pages"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:216
+#, c-format
+msgid "&All (%d page)"
+msgid_plural "&All (%d pages)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/user/lib/print/dialog.c:217
+msgid "&All"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:220
+#, c-format
+msgid "Th&is one (%d)"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:224
+msgid "&From-to:"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:233
+msgid "&Copies:"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:235
+msgid "Pap&er:"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:237
+msgid "One side"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:238
+msgid "Both sides, turned like a book"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:239
+msgid "Both sides, turned like a calendar"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:240
+msgid "&Sides:"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:242
+msgid "&Without colour"
+msgstr ""
+
+#: src/user/lib/print/dialog.c:247
+msgid "Printers are added in Settings, Printers."
+msgstr ""
+
+#: src/user/lib/print/dialog.c:272
+#, c-format
+msgid "It could not be printed: %s."
+msgstr ""
+
+#: src/user/lib/print/dialog.c:272
+msgid "there are no pages"
+msgstr ""
+
+#: src/user/lib/print/ipp.c:173
+msgid "The printer did not understand the request."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:173 src/user/lib/print/ipp.c:174
+#: src/user/lib/print/ipp.c:326
+msgid "The printer wants a password, which LeptOS cannot give it."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:174
+msgid "The printer does not let us print."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:175
+msgid "The document is too large for the printer."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:175 src/user/lib/print/ipp.c:328
+msgid "There is no printer at this address."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:176
+msgid "The printer cannot print it so."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:176 src/user/lib/print/job.c:414
+msgid "The printer does not take this kind of document."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:177
+msgid "The printer cannot do this."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:177
+msgid "The printer has an error."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:178
+msgid "The printer is busy."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:178
+msgid "The printer takes no jobs at the moment."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:185
+#, c-format
+msgid "The printer refused it (0x%04X)."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:255
+msgid "Out of memory."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:255
+msgid "That is not a printer's address."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:266
+msgid "The job's file is gone."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:323
+msgid "The printer does not answer. Is it switched on?"
+msgstr ""
+
+#: src/user/lib/print/ipp.c:327
+msgid "The printer wants an encrypted connection: use an ipps:// address."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:329
+#, c-format
+msgid "The printer answered with an error (HTTP %ld)."
+msgstr ""
+
+#: src/user/lib/print/ipp.c:332
+msgid "What answered there is no printer."
+msgstr ""
+
+#: src/user/lib/print/job.c:154
+msgid "Document"
+msgstr ""
+
+#: src/user/lib/print/job.c:411
+msgid "It is out of paper."
+msgstr ""
+
+#: src/user/lib/print/job.c:411
+msgid "Paper is stuck in it."
+msgstr ""
+
+#: src/user/lib/print/job.c:412
+msgid "It is out of ink."
+msgstr ""
+
+#: src/user/lib/print/job.c:412
+msgid "It is out of toner."
+msgstr ""
+
+#: src/user/lib/print/job.c:412
+msgid "Its cover is open."
+msgstr ""
+
+#: src/user/lib/print/job.c:412
+msgid "Its door is open."
+msgstr ""
+
+#: src/user/lib/print/job.c:413
+msgid "It is paused."
+msgstr ""
+
+#: src/user/lib/print/job.c:413
+msgid "Its paper tray is missing."
+msgstr ""
+
+#: src/user/lib/print/job.c:413
+msgid "Its tray is full."
+msgstr ""
+
+#: src/user/lib/print/job.c:414
+msgid "The printer cannot read the document."
+msgstr ""
+
+#: src/user/lib/print/job.c:415
+msgid "It was cancelled at the printer."
+msgstr ""
+
+#: src/user/lib/print/job.c:415 src/user/lib/print/job.c:475
+msgid "The printer gave up."
+msgstr ""
+
+#: src/user/lib/print/job.c:458
+msgid "The printer took it, and no longer answers."
+msgstr ""

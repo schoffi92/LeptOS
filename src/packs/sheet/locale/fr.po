@@ -1,0 +1,1275 @@
+# LeptOS: French translation of the "sheet" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-30 18:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. TRANSLATORS: in a chart: a row of numbers without a name
+#: src/user/apps/sheet/chart.c:96
+#, c-format
+msgid "Series %d"
+msgstr "Série %d"
+
+#: src/user/apps/sheet/chart.c:487
+msgid "No numbers to show"
+msgstr "Aucun nombre à afficher"
+
+#: src/user/apps/sheet/dialogs.c:89
+#, c-format
+msgid "Example: %s"
+msgstr "Exemple : %s"
+
+#: src/user/apps/sheet/dialogs.c:122
+msgid "Dashed"
+msgstr "Tirets"
+
+#: src/user/apps/sheet/dialogs.c:122
+msgid "Dotted"
+msgstr "Pointillés"
+
+#: src/user/apps/sheet/dialogs.c:122
+msgid "Double"
+msgstr "Double"
+
+#: src/user/apps/sheet/dialogs.c:122
+msgid "Medium"
+msgstr "Moyen"
+
+#: src/user/apps/sheet/dialogs.c:122
+msgid "Thick"
+msgstr "Épais"
+
+#: src/user/apps/sheet/dialogs.c:122
+msgid "Thin"
+msgstr "Fin"
+
+#: src/user/apps/sheet/dialogs.c:123
+msgid "Above and below"
+msgstr "En haut et en bas"
+
+#: src/user/apps/sheet/dialogs.c:123
+msgid "Around every cell"
+msgstr "Autour de chaque cellule"
+
+#: src/user/apps/sheet/dialogs.c:123
+msgid "Around the selection"
+msgstr "Autour de la sélection"
+
+#: src/user/apps/sheet/dialogs.c:123
+msgid "Below"
+msgstr "En bas"
+
+#: src/user/apps/sheet/dialogs.c:123
+msgid "Leave as they are"
+msgstr "Laisser tel quel"
+
+#: src/user/apps/sheet/dialogs.c:123
+msgid "Left and right"
+msgstr "À gauche et à droite"
+
+#: src/user/apps/sheet/dialogs.c:123 src/user/apps/sheet/dialogs.c:219
+msgid "None"
+msgstr "Aucun"
+
+#: src/user/apps/sheet/dialogs.c:164 src/user/apps/sheet/dialogs.c:218
+msgid "Automatic"
+msgstr "Automatique"
+
+#: src/user/apps/sheet/dialogs.c:164
+msgid "Center"
+msgstr "Centré"
+
+#: src/user/apps/sheet/dialogs.c:164
+msgid "Justified"
+msgstr "Justifié"
+
+#: src/user/apps/sheet/dialogs.c:164 src/user/apps/sheet/dialogs.c:344
+msgid "Left"
+msgstr "À gauche"
+
+#: src/user/apps/sheet/dialogs.c:164 src/user/apps/sheet/dialogs.c:344
+msgid "Right"
+msgstr "À droite"
+
+#: src/user/apps/sheet/dialogs.c:165 src/user/apps/sheet/dialogs.c:344
+msgid "Bottom"
+msgstr "En bas"
+
+#: src/user/apps/sheet/dialogs.c:165
+msgid "Middle"
+msgstr "Au milieu"
+
+#: src/user/apps/sheet/dialogs.c:165 src/user/apps/sheet/dialogs.c:344
+msgid "Top"
+msgstr "En haut"
+
+#: src/user/apps/sheet/dialogs.c:175
+msgid "Format Cells"
+msgstr "Format des cellules"
+
+#: src/user/apps/sheet/dialogs.c:178
+msgid "&Number"
+msgstr "&Nombre"
+
+#: src/user/apps/sheet/dialogs.c:181
+msgid "Shown as"
+msgstr "Affichage"
+
+#: src/user/apps/sheet/dialogs.c:182
+msgid "Code"
+msgstr "Code"
+
+#: src/user/apps/sheet/dialogs.c:187
+msgid "(none)"
+msgstr "(aucun)"
+
+#: src/user/apps/sheet/dialogs.c:191
+msgid "&Code:"
+msgstr "&Code :"
+
+#: src/user/apps/sheet/dialogs.c:199
+msgid "&Font"
+msgstr "&Police"
+
+#: src/user/apps/sheet/dialogs.c:213
+msgid "Font:"
+msgstr "Police :"
+
+#: src/user/apps/sheet/dialogs.c:216
+msgid "Size:"
+msgstr "Taille :"
+
+#: src/user/apps/sheet/dialogs.c:218 src/user/apps/sheet/dialogs.c:240
+msgid "Colour:"
+msgstr "Couleur :"
+
+#: src/user/apps/sheet/dialogs.c:219
+msgid "Background:"
+msgstr "Fond :"
+
+#: src/user/apps/sheet/dialogs.c:220 src/user/apps/sheet/sheet.c:1475
+msgid "&Bold"
+msgstr "&Gras"
+
+#: src/user/apps/sheet/dialogs.c:220 src/user/apps/sheet/sheet.c:1475
+msgid "&Italic"
+msgstr "&Italique"
+
+#: src/user/apps/sheet/dialogs.c:221
+msgid "&Struck through"
+msgstr "&Barré"
+
+#: src/user/apps/sheet/dialogs.c:221 src/user/apps/sheet/sheet.c:1475
+msgid "&Underlined"
+msgstr "&Souligné"
+
+#: src/user/apps/sheet/dialogs.c:223
+msgid "&Alignment"
+msgstr "&Alignement"
+
+#: src/user/apps/sheet/dialogs.c:226
+msgid "Horizontal:"
+msgstr "Horizontal :"
+
+#: src/user/apps/sheet/dialogs.c:228
+msgid "Vertical:"
+msgstr "Vertical :"
+
+#: src/user/apps/sheet/dialogs.c:230
+msgid "Indent:"
+msgstr "Retrait :"
+
+#: src/user/apps/sheet/dialogs.c:231
+msgid "&Wrap text into lines"
+msgstr "&Renvoi à la ligne"
+
+#: src/user/apps/sheet/dialogs.c:233 src/user/apps/sheet/sheet.c:1579
+msgid "B&orders"
+msgstr "&Bordures"
+
+#: src/user/apps/sheet/dialogs.c:237
+msgid "Lines:"
+msgstr "Lignes :"
+
+#: src/user/apps/sheet/dialogs.c:239 src/user/apps/sheet/dialogs.c:487
+msgid "Kind:"
+msgstr "Type :"
+
+#: src/user/apps/sheet/dialogs.c:240
+msgid "Black"
+msgstr "Noir"
+
+#: src/user/apps/sheet/dialogs.c:281
+msgid "Ascending"
+msgstr "Croissant"
+
+#: src/user/apps/sheet/dialogs.c:281
+msgid "Descending"
+msgstr "Décroissant"
+
+#: src/user/apps/sheet/dialogs.c:290 src/user/apps/sheet/sheet.c:1415
+msgid "Select the rows to sort."
+msgstr "Sélectionnez les lignes à trier."
+
+#: src/user/apps/sheet/dialogs.c:298 src/user/apps/sheet/sheet.c:1602
+msgid "Sort"
+msgstr "Trier"
+
+#: src/user/apps/sheet/dialogs.c:299
+msgid "Sort by:"
+msgstr "Trier par :"
+
+#: src/user/apps/sheet/dialogs.c:299
+msgid "then by:"
+msgstr "puis par :"
+
+#: src/user/apps/sheet/dialogs.c:318
+msgid "The first &row is a header and stays"
+msgstr "La première &ligne est un en-tête et reste en place"
+
+#: src/user/apps/sheet/dialogs.c:343
+msgid "Sideways"
+msgstr "Paysage"
+
+#: src/user/apps/sheet/dialogs.c:343
+msgid "Upright"
+msgstr "Portrait"
+
+#: src/user/apps/sheet/dialogs.c:350
+msgid "Page Setup"
+msgstr "Mise en page"
+
+#: src/user/apps/sheet/dialogs.c:358
+msgid "Paper:"
+msgstr "Papier :"
+
+#: src/user/apps/sheet/dialogs.c:360
+msgid "Orientation:"
+msgstr "Orientation :"
+
+#: src/user/apps/sheet/dialogs.c:369
+msgid "Margins (mm):"
+msgstr "Marges (mm) :"
+
+#: src/user/apps/sheet/dialogs.c:371
+msgid "Size (%):"
+msgstr "Taille (%) :"
+
+#: src/user/apps/sheet/dialogs.c:375
+msgid "wide, high (0: any)"
+msgstr "en largeur, en hauteur (0 : libre)"
+
+#: src/user/apps/sheet/dialogs.c:376
+msgid "Or fit on pages:"
+msgstr "Ou sur des pages :"
+
+#: src/user/apps/sheet/dialogs.c:381
+msgid "Rows on every page:"
+msgstr "Lignes sur chaque page :"
+
+#: src/user/apps/sheet/dialogs.c:385
+msgid "Header:"
+msgstr "En-tête :"
+
+#: src/user/apps/sheet/dialogs.c:386
+msgid "Footer:"
+msgstr "Pied de page :"
+
+#: src/user/apps/sheet/dialogs.c:387
+msgid ""
+"&L, &C, &R: left, in the middle, right. &P the page, &N how many, &D the "
+"date, &T the time, &F the file, &A the sheet."
+msgstr ""
+"&L, &C, &R : à gauche, au milieu, à droite. &P la page, &N leur nombre, &D "
+"la date, &T l'heure, &F le fichier, &A la feuille."
+
+#: src/user/apps/sheet/dialogs.c:388
+msgid "Print row and column &names"
+msgstr "Imprimer les &noms des lignes et colonnes"
+
+#: src/user/apps/sheet/dialogs.c:388
+msgid "Print the &grid"
+msgstr "Imprimer la &grille"
+
+#: src/user/apps/sheet/dialogs.c:389
+msgid "&Center on the page"
+msgstr "&Centrer sur la page"
+
+#: src/user/apps/sheet/dialogs.c:464
+msgid "Areas"
+msgstr "Aires"
+
+#: src/user/apps/sheet/dialogs.c:464
+msgid "Bars"
+msgstr "Barres"
+
+#: src/user/apps/sheet/dialogs.c:464 src/user/apps/sheet/dialogs.c:466
+msgid "Columns"
+msgstr "Colonnes"
+
+#: src/user/apps/sheet/dialogs.c:464
+msgid "Dots (x, y)"
+msgstr "Points (x, y)"
+
+#: src/user/apps/sheet/dialogs.c:464
+msgid "Lines"
+msgstr "Courbes"
+
+#: src/user/apps/sheet/dialogs.c:464
+msgid "Pie"
+msgstr "Secteurs"
+
+#: src/user/apps/sheet/dialogs.c:465
+msgid "On top of each other"
+msgstr "Empilées"
+
+#: src/user/apps/sheet/dialogs.c:465
+msgid "Parts of 100%"
+msgstr "Parts de 100%"
+
+#: src/user/apps/sheet/dialogs.c:465
+msgid "Side by side"
+msgstr "Côte à côte"
+
+#: src/user/apps/sheet/dialogs.c:466
+msgid "Rows"
+msgstr "Lignes"
+
+#: src/user/apps/sheet/dialogs.c:477
+msgid "Select the numbers for the chart, with their names."
+msgstr "Sélectionnez les nombres du graphique, avec leurs noms."
+
+#: src/user/apps/sheet/dialogs.c:485 src/user/apps/sheet/sheet.c:1604
+msgid "Chart"
+msgstr "Graphique"
+
+#: src/user/apps/sheet/dialogs.c:489
+msgid "Several series:"
+msgstr "Plusieurs séries :"
+
+#: src/user/apps/sheet/dialogs.c:491
+msgid "Title:"
+msgstr "Titre :"
+
+#: src/user/apps/sheet/dialogs.c:493
+msgid "Under the names:"
+msgstr "Sous les noms :"
+
+#: src/user/apps/sheet/dialogs.c:494
+msgid "Beside the values:"
+msgstr "À côté des valeurs :"
+
+#: src/user/apps/sheet/dialogs.c:496
+msgid "as it is"
+msgstr "inchangé"
+
+#: src/user/apps/sheet/dialogs.c:497
+msgid "Cells:"
+msgstr "Cellules :"
+
+#: src/user/apps/sheet/dialogs.c:499
+msgid "Series are in:"
+msgstr "Séries en :"
+
+#: src/user/apps/sheet/dialogs.c:500
+msgid "The first &column has names"
+msgstr "La première &colonne contient des noms"
+
+#: src/user/apps/sheet/dialogs.c:500
+msgid "The first &row has names"
+msgstr "La première &ligne contient des noms"
+
+#: src/user/apps/sheet/dialogs.c:501
+msgid "Show the &legend"
+msgstr "Afficher la &légende"
+
+#: src/user/apps/sheet/dialogs.c:514
+msgid "The cells are written like A1:C9, on this sheet."
+msgstr "Les cellules s'écrivent comme A1:C9, sur cette feuille."
+
+#: src/user/apps/sheet/dialogs.c:524
+msgid "There are no numbers in these cells."
+msgstr "Il n'y a pas de nombres dans ces cellules."
+
+#: src/user/apps/sheet/dialogs.c:576
+msgid "Insert a Function"
+msgstr "Insérer une fonction"
+
+#: src/user/apps/sheet/dialogs.c:578
+msgid "&Find:"
+msgstr "&Chercher :"
+
+#: src/user/apps/sheet/dialogs.c:583
+msgid "Function"
+msgstr "Fonction"
+
+#: src/user/apps/sheet/dialogs.c:584
+msgid "What it does"
+msgstr "Ce qu'elle fait"
+
+#: src/user/apps/sheet/dialogs.c:639
+msgid ""
+"A name has letters and digits and is not like a cell's (A1); it means cells "
+"or a formula."
+msgstr ""
+"Un nom est fait de lettres et de chiffres et ne ressemble pas à une cellule "
+"(A1) ; il désigne des cellules ou une formule."
+
+#: src/user/apps/sheet/dialogs.c:648
+msgid "Names"
+msgstr "Noms"
+
+#: src/user/apps/sheet/dialogs.c:652
+msgid "Name"
+msgstr "Nom"
+
+#: src/user/apps/sheet/dialogs.c:653
+msgid "Means"
+msgstr "Désigne"
+
+#: src/user/apps/sheet/dialogs.c:656
+msgid "&Name:"
+msgstr "&Nom :"
+
+#: src/user/apps/sheet/dialogs.c:667
+msgid "&Means:"
+msgstr "&Désigne :"
+
+#: src/user/apps/sheet/dialogs.c:669
+msgid "&Set"
+msgstr "&Définir"
+
+#: src/user/apps/sheet/dialogs.c:670 src/user/apps/sheet/sheet.c:1592
+msgid "&Remove"
+msgstr "&Supprimer"
+
+#: src/user/apps/sheet/dialogs.c:672 src/user/apps/sheet/sheet.c:1662
+msgid "Close"
+msgstr "Fermer"
+
+#: src/user/apps/sheet/dialogs.c:698
+msgid "Cancel"
+msgstr "Annuler"
+
+#: src/user/apps/sheet/dialogs.c:708
+msgid "&Do not save"
+msgstr "&Ne pas enregistrer"
+
+#: src/user/apps/sheet/dialogs.c:708 src/user/apps/sheet/sheet.c:1568
+msgid "&Save"
+msgstr "&Enregistrer"
+
+#: src/user/apps/sheet/dialogs.c:708
+msgid "The workbook has changes that are not saved. Save them?"
+msgstr "Le classeur a des modifications non enregistrées. Les enregistrer ?"
+
+#: src/user/apps/sheet/dialogs.c:713
+msgid ""
+"The columns beside the selected ones have something in them too. Sorted "
+"alone, the selected cells would no longer stand in the rows they belong to."
+msgstr "Les colonnes voisines de la sélection contiennent aussi des données. Triées seules, les cellules sélectionnées ne seraient plus sur les lignes auxquelles elles appartiennent."
+
+#: src/user/apps/sheet/dialogs.c:714
+msgid "Only the &Selected"
+msgstr "&Sélection seulement"
+
+#: src/user/apps/sheet/dialogs.c:714
+msgid "Sort &Whole Rows"
+msgstr "Trier les &lignes entières"
+
+#: src/user/apps/sheet/edit.c:286
+#, c-format
+msgid "This formula cannot be understood: %s"
+msgstr "Cette formule est incompréhensible : %s"
+
+#: src/user/apps/sheet/edit.c:419
+msgid "Too long for the clipboard"
+msgstr "Trop long pour le presse-papiers"
+
+#: src/user/apps/sheet/filter.c:89
+#, c-format
+msgid "%d of %d rows are shown"
+msgstr "%d lignes affichées sur %d"
+
+#: src/user/apps/sheet/filter.c:258
+msgid "Select the rows to filter, with their header first."
+msgstr "Sélectionnez les lignes à filtrer, leur en-tête en premier."
+
+#: src/user/apps/sheet/filter.c:309 src/user/apps/sheet/sheet.c:1603
+msgid "Filter"
+msgstr "Filtre"
+
+#: src/user/apps/sheet/filter.c:311 src/user/apps/sheet/sheet.c:1481
+#: src/user/apps/sheet/sheet.c:1492
+msgid "Sort &Ascending"
+msgstr "Tri croissant"
+
+#: src/user/apps/sheet/filter.c:312 src/user/apps/sheet/sheet.c:1481
+msgid "Sort &Descending"
+msgstr "Tri &décroissant"
+
+#: src/user/apps/sheet/filter.c:314
+msgid "&Contains:"
+msgstr "C&ontient :"
+
+#: src/user/apps/sheet/filter.c:318
+msgid "A&ll"
+msgstr "&Tout"
+
+#: src/user/apps/sheet/filter.c:319 src/user/apps/sheet/sheet.c:1479
+msgid "&None"
+msgstr "&Aucun"
+
+#: src/user/apps/sheet/filter.c:321
+#, c-format
+msgid "(the first %d of %d)"
+msgstr "(les %d premiers sur %d)"
+
+#: src/user/apps/sheet/filter.c:331
+msgid "(empty)"
+msgstr "(vide)"
+
+#: src/user/apps/sheet/sheet.c:77
+msgid "no such file"
+msgstr "ce fichier n'existe pas"
+
+#: src/user/apps/sheet/sheet.c:78
+msgid "you may not read it"
+msgstr "vous n'avez pas le droit de le lire"
+
+#: src/user/apps/sheet/sheet.c:79
+msgid "it cannot be read"
+msgstr "il est illisible"
+
+#: src/user/apps/sheet/sheet.c:80
+msgid "the file is damaged"
+msgstr "le fichier est endommagé"
+
+#: src/user/apps/sheet/sheet.c:81
+msgid "not a spreadsheet"
+msgstr "ce n'est pas un tableau"
+
+#: src/user/apps/sheet/sheet.c:82
+msgid "not a text file"
+msgstr "ce n'est pas un fichier texte"
+
+#: src/user/apps/sheet/sheet.c:83
+msgid "too big"
+msgstr "trop gros"
+
+#: src/user/apps/sheet/sheet.c:84
+msgid "out of memory"
+msgstr "mémoire insuffisante"
+
+#: src/user/apps/sheet/sheet.c:85
+msgid "it has a password"
+msgstr "il a un mot de passe"
+
+#: src/user/apps/sheet/sheet.c:86
+msgid ""
+"an old Excel file (.xls) or one with a password: save it as .xlsx or .ods"
+msgstr ""
+"un ancien fichier Excel (.xls) ou un fichier avec mot de passe : enregistrez-"
+"le en .xlsx ou .ods"
+
+#: src/user/apps/sheet/sheet.c:87
+msgid "unknown kind of file: use .xlsx, .ods or .csv"
+msgstr "type de fichier inconnu : utilisez .xlsx, .ods ou .csv"
+
+#: src/user/apps/sheet/sheet.c:88
+msgid "you may not write there"
+msgstr "vous n'avez pas le droit d'y écrire"
+
+#: src/user/apps/sheet/sheet.c:89
+msgid "the disk is full"
+msgstr "le disque est plein"
+
+#: src/user/apps/sheet/sheet.c:90
+msgid "it cannot be written"
+msgstr "il ne peut pas être écrit"
+
+#: src/user/apps/sheet/sheet.c:91
+msgid "a \" is missing"
+msgstr "il manque un \""
+
+#: src/user/apps/sheet/sheet.c:92
+msgid "a ) is missing"
+msgstr "il manque une )"
+
+#: src/user/apps/sheet/sheet.c:93
+msgid "a ) too many"
+msgstr "une ) de trop"
+
+#: src/user/apps/sheet/sheet.c:94
+msgid "a } is missing"
+msgstr "il manque une }"
+
+#: src/user/apps/sheet/sheet.c:95
+msgid "not a value in { }"
+msgstr "pas une valeur entre { }"
+
+#: src/user/apps/sheet/sheet.c:96
+msgid "only values may be in { }"
+msgstr "seules des valeurs peuvent être entre { }"
+
+#: src/user/apps/sheet/sheet.c:97
+msgid "too many values in { }"
+msgstr "trop de valeurs entre { }"
+
+#: src/user/apps/sheet/sheet.c:98
+msgid "rows of different lengths in { }"
+msgstr "lignes de longueurs différentes entre { }"
+
+#: src/user/apps/sheet/sheet.c:99
+msgid "something is missing between two arguments"
+msgstr "il manque quelque chose entre deux arguments"
+
+#: src/user/apps/sheet/sheet.c:100
+msgid "something is missing, or too much"
+msgstr "il manque quelque chose, ou il y a quelque chose de trop"
+
+#: src/user/apps/sheet/sheet.c:101
+msgid "too many arguments"
+msgstr "trop d'arguments"
+
+#: src/user/apps/sheet/sheet.c:102
+msgid "too many brackets inside each other"
+msgstr "trop de parenthèses imbriquées"
+
+#: src/user/apps/sheet/sheet.c:103
+msgid "too many functions inside each other"
+msgstr "trop de fonctions imbriquées"
+
+#: src/user/apps/sheet/sheet.c:104
+msgid "too many signs"
+msgstr "trop de signes"
+
+#: src/user/apps/sheet/sheet.c:105
+msgid "# begins no formula"
+msgstr "# ne commence aucune formule"
+
+#: src/user/apps/sheet/sheet.c:106
+msgid "not a number"
+msgstr "pas un nombre"
+
+#: src/user/apps/sheet/sheet.c:107
+msgid "not a cell on a sheet"
+msgstr "pas une cellule d'une feuille"
+
+#: src/user/apps/sheet/sheet.c:108
+msgid "the formula is not finished"
+msgstr "la formule n'est pas terminée"
+
+#: src/user/apps/sheet/sheet.c:109
+msgid "the formula is too long"
+msgstr "la formule est trop longue"
+
+#: src/user/apps/sheet/sheet.c:123
+msgid "New workbook"
+msgstr "Nouveau classeur"
+
+#: src/user/apps/sheet/sheet.c:149
+#, c-format
+msgid "Sum: %s   Average: %s   Count: %ld"
+msgstr "Somme : %s   Moyenne : %s   Nombre : %ld"
+
+#: src/user/apps/sheet/sheet.c:151
+#, c-format
+msgid "Count: %ld"
+msgstr "Nombre : %ld"
+
+#: src/user/apps/sheet/sheet.c:438
+#, c-format
+msgid "Opening %.200s..."
+msgstr "Ouverture de %.200s..."
+
+#: src/user/apps/sheet/sheet.c:443
+#, c-format
+msgid "%.200s cannot be opened: %s"
+msgstr "%.200s ne peut pas être ouvert : %s"
+
+#: src/user/apps/sheet/sheet.c:462
+msgid "allowed values"
+msgstr "valeurs autorisées"
+
+#: src/user/apps/sheet/sheet.c:462
+msgid "comments"
+msgstr "commentaires"
+
+#: src/user/apps/sheet/sheet.c:462
+msgid "conditional formats"
+msgstr "formats conditionnels"
+
+#: src/user/apps/sheet/sheet.c:462
+msgid "macros"
+msgstr "macros"
+
+#: src/user/apps/sheet/sheet.c:462
+msgid "pictures"
+msgstr "images"
+
+#: src/user/apps/sheet/sheet.c:462
+msgid "pivot tables"
+msgstr "tableaux croisés dynamiques"
+
+#: src/user/apps/sheet/sheet.c:463
+msgid "links"
+msgstr "liens"
+
+#: src/user/apps/sheet/sheet.c:463
+msgid "parts of a cell with looks of their own"
+msgstr "formats propres à une partie d'une cellule"
+
+#: src/user/apps/sheet/sheet.c:463
+msgid "some charts"
+msgstr "certains graphiques"
+
+#: src/user/apps/sheet/sheet.c:464
+msgid "print areas, protection, groups of rows or additions of other programs"
+msgstr "zones d'impression, protection, groupes de lignes ou ajouts d'autres programmes"
+
+#: src/user/apps/sheet/sheet.c:464
+msgid "tables"
+msgstr "tableaux"
+
+#: src/user/apps/sheet/sheet.c:470
+msgid ""
+"The file has things this program does not know, and saving would lose them:"
+msgstr ""
+"Le fichier contient des éléments que ce programme ne connaît pas et que "
+"l'enregistrement perdrait :"
+
+#: src/user/apps/sheet/sheet.c:474
+msgid "Save anyway? (Save As keeps the old file.)"
+msgstr "Enregistrer quand même ? (Enregistrer sous conserve l'ancien fichier.)"
+
+#: src/user/apps/sheet/sheet.c:484
+msgid ""
+"A CSV file has only the values of this one sheet: no formulas, no looks, no "
+"other sheets. Save it so?"
+msgstr ""
+"Un fichier CSV ne contient que les valeurs de cette feuille : ni formules, "
+"ni formats, ni autres feuilles. L'enregistrer ainsi ?"
+
+#: src/user/apps/sheet/sheet.c:494 src/user/apps/sheet/sheet.c:557
+#, c-format
+msgid "%.300s could not be written. %s"
+msgstr "%.300s n'a pas pu être écrit. %s"
+
+#: src/user/apps/sheet/sheet.c:502 src/user/apps/sheet/sheet.c:559
+#, c-format
+msgid "Saved: %.300s"
+msgstr "Enregistré : %.300s"
+
+#: src/user/apps/sheet/sheet.c:513 src/user/apps/sheet/sheet.c:556
+#: src/user/apps/sheet/sheet.c:571
+msgid "Workbook"
+msgstr "Classeur"
+
+#: src/user/apps/sheet/sheet.c:526
+#, c-format
+msgid "%.300s is there already. Replace it?"
+msgstr "%.300s existe déjà. Le remplacer ?"
+
+#: src/user/apps/sheet/sheet.c:558 src/user/apps/sheet/sheet.c:574
+msgid "There is nothing to print."
+msgstr "Il n'y a rien à imprimer."
+
+#: src/user/apps/sheet/sheet.c:578
+msgid "On its way to the printer"
+msgstr "En route vers l'imprimante"
+
+#: src/user/apps/sheet/sheet.c:590
+#, c-format
+msgid ""
+"That would be more than %d cells at once. Select fewer, or whole columns."
+msgstr "Cela ferait plus de %d cellules à la fois. Sélectionnez-en moins, ou des colonnes entières."
+
+#: src/user/apps/sheet/sheet.c:598
+msgid ""
+"The filter hides some rows in between: they would be moved or lost unseen. "
+"Switch the filter off first, or copy instead."
+msgstr "Le filtre masque des lignes intermédiaires : elles seraient déplacées ou perdues sans être vues. Désactivez d'abord le filtre, ou copiez."
+
+#: src/user/apps/sheet/sheet.c:662
+msgid "Too much for other programs: they get only the first rows"
+msgstr ""
+"Trop pour les autres programmes : ils ne reçoivent que les premières lignes"
+
+#: src/user/apps/sheet/sheet.c:662
+msgid "Too much for other programs; it can be pasted here"
+msgstr "Trop pour les autres programmes ; on peut le coller ici"
+
+#: src/user/apps/sheet/sheet.c:790 src/user/apps/sheet/sheet.c:811
+msgid "There is no room for it here."
+msgstr "Il n'y a pas la place ici."
+
+#: src/user/apps/sheet/sheet.c:977
+msgid "From the other end again"
+msgstr "De nouveau depuis l'autre bout"
+
+#: src/user/apps/sheet/sheet.c:981
+#, c-format
+msgid "Not found: %.200s"
+msgstr "Introuvable : %.200s"
+
+#: src/user/apps/sheet/sheet.c:1005
+#, c-format
+msgid "%d replaced on this sheet"
+msgid_plural "%d replaced on this sheet"
+msgstr[0] "%d remplacement sur cette feuille"
+msgstr[1] "%d remplacements sur cette feuille"
+
+#: src/user/apps/sheet/sheet.c:1049
+#, c-format
+msgid "%.60s now means these cells"
+msgstr "%.60s désigne maintenant ces cellules"
+
+#: src/user/apps/sheet/sheet.c:1050
+#, c-format
+msgid "%.60s is no cell, and cannot be a name for some."
+msgstr "%.60s n'est pas une cellule et ne peut pas servir de nom."
+
+#: src/user/apps/sheet/sheet.c:1135 src/user/apps/sheet/sheet.c:1159
+msgid "The last sheet has to stay."
+msgstr "La dernière feuille doit rester."
+
+#: src/user/apps/sheet/sheet.c:1150
+msgid "The sheet's name:"
+msgstr "Nom de la feuille :"
+
+#: src/user/apps/sheet/sheet.c:1153
+msgid ""
+"Another sheet has this name, or it has one of these in it: [ ] * ? : / \\"
+msgstr ""
+"Une autre feuille porte ce nom, ou il contient l'un de ces signes : [ ] "
+"* ? : / \\"
+
+#: src/user/apps/sheet/sheet.c:1262
+msgid "Nothing to redo"
+msgstr "Rien à rétablir"
+
+#: src/user/apps/sheet/sheet.c:1262
+msgid "Nothing to undo"
+msgstr "Rien à annuler"
+
+#: src/user/apps/sheet/sheet.c:1282
+msgid "Select the cells to fill, with what to fill them first"
+msgstr "Sélectionnez les cellules à remplir, le contenu en premier"
+
+#: src/user/apps/sheet/sheet.c:1330
+msgid "Select the cells to join"
+msgstr "Sélectionnez les cellules à fusionner"
+
+#: src/user/apps/sheet/sheet.c:1334
+msgid "Only the first cell's contents stay. Join the cells?"
+msgstr "Seul le contenu de la première cellule reste. Fusionner les cellules ?"
+
+#: src/user/apps/sheet/sheet.c:1351
+msgid "There is no room: something would go over the edge."
+msgstr "Pas de place : quelque chose dépasserait du bord."
+
+#: src/user/apps/sheet/sheet.c:1393
+msgid "Row height in points (0: as high as needed):"
+msgstr "Hauteur de ligne en points (0 : selon le contenu) :"
+
+#: src/user/apps/sheet/sheet.c:1398
+msgid "Column width in points (0: the usual):"
+msgstr "Largeur de colonne en points (0 : habituelle) :"
+
+#: src/user/apps/sheet/sheet.c:1463 src/user/apps/sheet/sheet.c:1483
+msgid "&New"
+msgstr "&Nouveau"
+
+#: src/user/apps/sheet/sheet.c:1463
+msgid "&Open..."
+msgstr "&Ouvrir..."
+
+#: src/user/apps/sheet/sheet.c:1465 src/user/apps/sheet/sheet.c:1490
+#: src/user/apps/sheet/sheet.c:1495 src/user/apps/sheet/sheet.c:1499
+msgid "&Copy"
+msgstr "&Copier"
+
+#: src/user/apps/sheet/sheet.c:1465
+msgid "&Redo"
+msgstr "&Rétablir"
+
+#: src/user/apps/sheet/sheet.c:1465
+msgid "&Undo"
+msgstr "&Annuler"
+
+#: src/user/apps/sheet/sheet.c:1465 src/user/apps/sheet/sheet.c:1490
+#: src/user/apps/sheet/sheet.c:1495 src/user/apps/sheet/sheet.c:1499
+msgid "Cu&t"
+msgstr "Co&uper"
+
+#: src/user/apps/sheet/sheet.c:1466 src/user/apps/sheet/sheet.c:1490
+#: src/user/apps/sheet/sheet.c:1495 src/user/apps/sheet/sheet.c:1499
+msgid "&Paste"
+msgstr "C&oller"
+
+#: src/user/apps/sheet/sheet.c:1466
+msgid "Paste &Looks"
+msgstr "Coller le &format"
+
+#: src/user/apps/sheet/sheet.c:1466 src/user/apps/sheet/sheet.c:1490
+msgid "Paste &Values"
+msgstr "Coller les &valeurs"
+
+#: src/user/apps/sheet/sheet.c:1467 src/user/apps/sheet/sheet.c:1492
+msgid "Clear Contents"
+msgstr "Effacer le contenu"
+
+#: src/user/apps/sheet/sheet.c:1467
+msgid "Fill &Down"
+msgstr "Remplir vers le &bas"
+
+#: src/user/apps/sheet/sheet.c:1467
+msgid "Fill R&ight"
+msgstr "Remplir vers la &droite"
+
+#: src/user/apps/sheet/sheet.c:1468
+msgid "&Find and Replace..."
+msgstr "Rec&hercher et remplacer..."
+
+#: src/user/apps/sheet/sheet.c:1468
+msgid "Clear Loo&ks"
+msgstr "&Effacer le format"
+
+#: src/user/apps/sheet/sheet.c:1468
+msgid "Find &Next"
+msgstr "Rechercher le &suivant"
+
+#: src/user/apps/sheet/sheet.c:1469
+msgid "&Go to..."
+msgstr "A&ller à..."
+
+#: src/user/apps/sheet/sheet.c:1469
+msgid "Find Previou&s"
+msgstr "Rechercher le &précédent"
+
+#: src/user/apps/sheet/sheet.c:1469
+msgid "Select &All"
+msgstr "&Tout sélectionner"
+
+#: src/user/apps/sheet/sheet.c:1471
+msgid "&Columns"
+msgstr "&Colonnes"
+
+#: src/user/apps/sheet/sheet.c:1471
+msgid "&Rows"
+msgstr "&Lignes"
+
+#: src/user/apps/sheet/sheet.c:1471 src/user/apps/sheet/sheet.c:1582
+msgid "&Sheet"
+msgstr "Fe&uille"
+
+#: src/user/apps/sheet/sheet.c:1471 src/user/apps/sheet/sheet.c:1492
+msgid "C&hart..."
+msgstr "&Graphique..."
+
+#: src/user/apps/sheet/sheet.c:1472
+msgid "&Function..."
+msgstr "F&onction..."
+
+#: src/user/apps/sheet/sheet.c:1472
+msgid "&Names..."
+msgstr "&Noms..."
+
+#: src/user/apps/sheet/sheet.c:1472
+msgid "S&um"
+msgstr "&Somme"
+
+#: src/user/apps/sheet/sheet.c:1473
+msgid "&Date"
+msgstr "&Date"
+
+#: src/user/apps/sheet/sheet.c:1473
+msgid "&Time"
+msgstr "&Heure"
+
+#: src/user/apps/sheet/sheet.c:1475
+msgid "&Cells..."
+msgstr "&Cellules..."
+
+#: src/user/apps/sheet/sheet.c:1476
+msgid "&Join or Split Cells"
+msgstr "&Fusionner ou séparer les cellules"
+
+#: src/user/apps/sheet/sheet.c:1476
+msgid "&Text Colour..."
+msgstr "Couleur du &texte..."
+
+#: src/user/apps/sheet/sheet.c:1476
+msgid "&Wrap Text"
+msgstr "&Renvoi à la ligne"
+
+#: src/user/apps/sheet/sheet.c:1476
+msgid "Bac&kground..."
+msgstr "F&ond..."
+
+#: src/user/apps/sheet/sheet.c:1477
+msgid "&Fit Columns"
+msgstr "&Ajuster les colonnes"
+
+#: src/user/apps/sheet/sheet.c:1477
+msgid "Column Wi&dth..."
+msgstr "&Largeur de colonne..."
+
+#: src/user/apps/sheet/sheet.c:1477
+msgid "Fit &Rows"
+msgstr "A&juster les lignes"
+
+#: src/user/apps/sheet/sheet.c:1477
+msgid "Row &Height..."
+msgstr "&Hauteur de ligne..."
+
+#: src/user/apps/sheet/sheet.c:1479
+msgid "&Around"
+msgstr "A&utour"
+
+#: src/user/apps/sheet/sheet.c:1479
+msgid "&Below"
+msgstr "En &bas"
+
+#: src/user/apps/sheet/sheet.c:1479
+msgid "Around &Every Cell"
+msgstr "Autour de chaque &cellule"
+
+#: src/user/apps/sheet/sheet.c:1481
+msgid "&Filter"
+msgstr "&Filtre"
+
+#: src/user/apps/sheet/sheet.c:1481 src/user/apps/sheet/sheet.c:1492
+msgid "&Sort..."
+msgstr "&Trier..."
+
+#: src/user/apps/sheet/sheet.c:1483 src/user/apps/sheet/sheet.c:1503
+msgid "&Rename..."
+msgstr "&Renommer..."
+
+#: src/user/apps/sheet/sheet.c:1483 src/user/apps/sheet/sheet.c:1503
+msgid "Move &Left"
+msgstr "Déplacer à &gauche"
+
+#: src/user/apps/sheet/sheet.c:1483 src/user/apps/sheet/sheet.c:1503
+msgid "Re&move"
+msgstr "&Supprimer"
+
+#: src/user/apps/sheet/sheet.c:1484 src/user/apps/sheet/sheet.c:1496
+#: src/user/apps/sheet/sheet.c:1500 src/user/apps/sheet/sheet.c:1504
+msgid "&Hide"
+msgstr "&Masquer"
+
+#: src/user/apps/sheet/sheet.c:1484 src/user/apps/sheet/sheet.c:1496
+#: src/user/apps/sheet/sheet.c:1500 src/user/apps/sheet/sheet.c:1504
+msgid "&Show Hidden Ones"
+msgstr "&Afficher les masqués"
+
+#: src/user/apps/sheet/sheet.c:1484 src/user/apps/sheet/sheet.c:1503
+msgid "Move Ri&ght"
+msgstr "Déplacer à &droite"
+
+#: src/user/apps/sheet/sheet.c:1485
+msgid "&Previous"
+msgstr "&Précédente"
+
+#: src/user/apps/sheet/sheet.c:1485
+msgid "Ne&xt"
+msgstr "Su&ivante"
+
+#: src/user/apps/sheet/sheet.c:1487
+msgid "&Actual Size"
+msgstr "&Taille réelle"
+
+#: src/user/apps/sheet/sheet.c:1487
+msgid "Zoom &In"
+msgstr "&Agrandir"
+
+#: src/user/apps/sheet/sheet.c:1487
+msgid "Zoom &Out"
+msgstr "&Réduire"
+
+#: src/user/apps/sheet/sheet.c:1488
+msgid "&Freeze Above and Left of the Cell"
+msgstr "&Figer au-dessus et à gauche de la cellule"
+
+#: src/user/apps/sheet/sheet.c:1488
+msgid "&Grid Lines"
+msgstr "&Quadrillage"
+
+#: src/user/apps/sheet/sheet.c:1491 src/user/apps/sheet/sheet.c:1495
+msgid "&Delete Rows"
+msgstr "&Supprimer les lignes"
+
+#: src/user/apps/sheet/sheet.c:1491
+msgid "D&elete Columns"
+msgstr "Suppr&imer les colonnes"
+
+#: src/user/apps/sheet/sheet.c:1491
+msgid "Insert &Rows"
+msgstr "Insérer des &lignes"
+
+#: src/user/apps/sheet/sheet.c:1491
+msgid "Insert C&olumns"
+msgstr "I&nsérer des colonnes"
+
+#: src/user/apps/sheet/sheet.c:1493 src/user/apps/sheet/sheet.c:1497
+#: src/user/apps/sheet/sheet.c:1501
+msgid "&Format..."
+msgstr "&Format..."
+
+#: src/user/apps/sheet/sheet.c:1495
+msgid "&Insert Rows"
+msgstr "&Insérer des lignes"
+
+#: src/user/apps/sheet/sheet.c:1496
+msgid "As High as &Needed"
+msgstr "Selon le con&tenu"
+
+#: src/user/apps/sheet/sheet.c:1496
+msgid "Row H&eight..."
+msgstr "&Hauteur de ligne..."
+
+#: src/user/apps/sheet/sheet.c:1499
+msgid "&Delete Columns"
+msgstr "&Supprimer les colonnes"
+
+#: src/user/apps/sheet/sheet.c:1499
+msgid "&Insert Columns"
+msgstr "&Insérer des colonnes"
+
+#: src/user/apps/sheet/sheet.c:1500
+msgid "As Wide as &Needed"
+msgstr "Selon le con&tenu"
+
+#: src/user/apps/sheet/sheet.c:1500
+msgid "Column &Width..."
+msgstr "&Largeur de colonne..."
+
+#: src/user/apps/sheet/sheet.c:1565
+msgid "R&ecent"
+msgstr "&Récents"
+
+#: src/user/apps/sheet/sheet.c:1568
+msgid "Export as &PDF..."
+msgstr "Exporter en &PDF..."
+
+#: src/user/apps/sheet/sheet.c:1568
+msgid "Save &As..."
+msgstr "Enregistrer &sous..."
+
+#: src/user/apps/sheet/sheet.c:1569
+msgid "Export This Sheet as P&DF..."
+msgstr "Exporter cette &feuille en PDF..."
+
+#: src/user/apps/sheet/sheet.c:1569
+msgid "Pa&ge Setup..."
+msgstr "Mise en pa&ge..."
+
+#: src/user/apps/sheet/sheet.c:1569
+msgid "Prin&t..."
+msgstr "&Imprimer..."
+
+#: src/user/apps/sheet/sheet.c:1574
+msgid "&Quit"
+msgstr "&Quitter"
+
+#: src/user/apps/sheet/sheet.c:1575
+msgid "&File"
+msgstr "&Fichier"
+
+#: src/user/apps/sheet/sheet.c:1576
+msgid "&Edit"
+msgstr "&Édition"
+
+#: src/user/apps/sheet/sheet.c:1577
+msgid "&Insert"
+msgstr "&Insertion"
+
+#: src/user/apps/sheet/sheet.c:1580
+msgid "F&ormat"
+msgstr "F&ormat"
+
+#: src/user/apps/sheet/sheet.c:1581
+msgid "&Data"
+msgstr "&Données"
+
+#: src/user/apps/sheet/sheet.c:1583
+msgid "&View"
+msgstr "&Affichage"
+
+#: src/user/apps/sheet/sheet.c:1591
+msgid "&Change..."
+msgstr "&Modifier..."
+
+#: src/user/apps/sheet/sheet.c:1594
+msgid "Open"
+msgstr "Ouvrir"
+
+#: src/user/apps/sheet/sheet.c:1595
+msgid "Save"
+msgstr "Enregistrer"
+
+#: src/user/apps/sheet/sheet.c:1597
+msgid "Undo"
+msgstr "Annuler"
+
+#: src/user/apps/sheet/sheet.c:1598
+msgid "Redo"
+msgstr "Rétablir"
+
+#: src/user/apps/sheet/sheet.c:1600
+msgid "Sum"
+msgstr "Somme"
+
+#: src/user/apps/sheet/sheet.c:1606
+msgid "Find"
+msgstr "Chercher"
+
+#: src/user/apps/sheet/sheet.c:1623
+msgid "Colour"
+msgstr "Couleur"
+
+#: src/user/apps/sheet/sheet.c:1624
+msgid "Fill"
+msgstr "Fond"
+
+#: src/user/apps/sheet/sheet.c:1629
+msgid "Join"
+msgstr "Fusionner"
+
+#: src/user/apps/sheet/sheet.c:1651
+msgid "Find:"
+msgstr "Chercher :"
+
+#: src/user/apps/sheet/sheet.c:1655
+msgid "Next"
+msgstr "Suivant"
+
+#: src/user/apps/sheet/sheet.c:1656
+msgid "Replace with:"
+msgstr "Remplacer par :"
+
+#: src/user/apps/sheet/sheet.c:1659
+msgid "Replace"
+msgstr "Remplacer"
+
+#: src/user/apps/sheet/sheet.c:1660
+msgid "All"
+msgstr "Tout"
+
+#: src/user/apps/sheet/sheet.c:1661
+msgid "Aa"
+msgstr "Aa"

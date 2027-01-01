@@ -1,0 +1,180 @@
+# LeptOS: German translation of the "userset" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-18 07:19+0100\n"
+"PO-Revision-Date: 2026-12-18 04:30+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/userset/adduser.ui:7
+msgid "Add a user"
+msgstr "Benutzer hinzufügen"
+
+#: src/user/apps/userset/adduser.ui:12
+msgid ""
+"A new account: its name logs in, its full name is shown on the login screen."
+msgstr "Ein neues Konto: mit seinem Namen meldet man sich an, sein vollständiger Name steht auf dem Anmeldebildschirm."
+
+#: src/user/apps/userset/adduser.ui:20
+msgid "Name"
+msgstr "Name"
+
+#: src/user/apps/userset/adduser.ui:25
+msgid "e.g. anna"
+msgstr "z. B. anna"
+
+#: src/user/apps/userset/adduser.ui:29
+msgid "Full name"
+msgstr "Vollständiger Name"
+
+#: src/user/apps/userset/adduser.ui:37
+msgid "Password"
+msgstr "Passwort"
+
+#: src/user/apps/userset/adduser.ui:46 src/user/apps/userset/setpw.ui:29
+msgid "The same again"
+msgstr "Noch einmal"
+
+#: src/user/apps/userset/adduser.ui:56
+msgid "An administrator (may change the system with sudo)"
+msgstr "Administrator (darf das System mit sudo ändern)"
+
+#: src/user/apps/userset/removeuser.ui:7
+msgid "Remove a user"
+msgstr "Benutzer entfernen"
+
+#: src/user/apps/userset/removeuser.ui:21
+msgid "Delete their home folder too ({{home}})"
+msgstr "Auch den Benutzerordner löschen ({{home}})"
+
+#: src/user/apps/userset/setpw.ui:7
+msgid "Set a password"
+msgstr "Passwort festlegen"
+
+#: src/user/apps/userset/setpw.ui:20
+msgid "New password"
+msgstr "Neues Passwort"
+
+#: src/user/apps/userset/userset.c:63
+msgid "administrator, you"
+msgstr "Administrator, Sie"
+
+#: src/user/apps/userset/userset.c:65
+msgid "administrator"
+msgstr "Administrator"
+
+#: src/user/apps/userset/userset.c:67
+msgid "you"
+msgstr "Sie"
+
+#: src/user/apps/userset/userset.c:105
+#, c-format
+msgid "Could not run sudo: %s."
+msgstr "sudo konnte nicht ausgeführt werden: %s."
+
+#: src/user/apps/userset/userset.c:107
+msgid "The change was not made."
+msgstr "Die Änderung wurde nicht vorgenommen."
+
+#: src/user/apps/userset/userset.c:135 src/user/apps/userset/userset.c:166
+msgid "A password is 1 to 63 characters."
+msgstr "Ein Passwort hat 1 bis 63 Zeichen."
+
+#: src/user/apps/userset/userset.c:137 src/user/apps/userset/userset.c:167
+msgid "The two passwords are not the same."
+msgstr "Die beiden Passwörter sind nicht gleich."
+
+#: src/user/apps/userset/userset.c:163
+msgid ""
+"A name is 1 to 31 small letters (a-z), digits, _ and -, starting with a "
+"letter."
+msgstr "Ein Name hat 1 bis 31 Kleinbuchstaben (a-z), Ziffern, _ und -, und beginnt mit einem Buchstaben."
+
+#: src/user/apps/userset/userset.c:164
+msgid "That name is taken."
+msgstr "Dieser Name ist vergeben."
+
+#: src/user/apps/userset/userset.c:165
+msgid "The full name is too long, or has a ':' in it."
+msgstr "Der vollständige Name ist zu lang oder enthält einen ':'."
+
+#: src/user/apps/userset/userset.c:193
+msgid "You cannot remove your own account while you use it."
+msgstr "Sie können Ihr eigenes Konto nicht entfernen, während Sie es benutzen."
+
+#: src/user/apps/userset/userset.c:200
+#, c-format
+msgid "Remove %s? They will not be able to log in any more."
+msgstr "%s entfernen? Diese Person kann sich dann nicht mehr anmelden."
+
+#: src/user/apps/userset/userset.c:216
+msgid "Your new password. Then the system asks for your current one."
+msgstr "Ihr neues Passwort. Danach fragt das System nach dem jetzigen."
+
+#: src/user/apps/userset/userset.c:229
+msgid "Your password is changed."
+msgstr "Ihr Passwort ist geändert."
+
+#: src/user/apps/userset/userset.c:231
+msgid "Wrong password: it is not changed."
+msgstr "Falsches Passwort: es wurde nicht geändert."
+
+#: src/user/apps/userset/userset.c:232
+msgid "Your account has no password to change: an administrator sets it."
+msgstr "Ihr Konto hat kein Passwort zum Ändern: ein Administrator legt es fest."
+
+#: src/user/apps/userset/userset.c:233
+msgid "The password could not be changed."
+msgstr "Das Passwort konnte nicht geändert werden."
+
+#: src/user/apps/userset/userset.c:243
+#, c-format
+msgid "A new password for %s."
+msgstr "Ein neues Passwort für %s."
+
+#: src/user/apps/userset/userset.c:275
+msgid ""
+"You are an administrator: you may change the accounts. Each change asks for "
+"your password."
+msgstr "Sie sind Administrator: Sie dürfen die Konten ändern. Jede Änderung fragt nach Ihrem Passwort."
+
+#: src/user/apps/userset/userset.c:276
+msgid ""
+"Only an administrator may change the accounts; you may set your own password."
+msgstr "Nur ein Administrator darf die Konten ändern; Ihr eigenes Passwort dürfen Sie festlegen."
+
+#: src/user/apps/userset/userset.c:294
+msgid "Choose a user in the list first."
+msgstr "Wählen Sie zuerst einen Benutzer in der Liste."
+
+#: src/user/apps/userset/userset.ui:10
+msgid "Users"
+msgstr "Benutzer"
+
+#: src/user/apps/userset/userset.ui:30
+msgid "Add..."
+msgstr "Hinzufügen..."
+
+#: src/user/apps/userset/userset.ui:31
+msgid "Remove..."
+msgstr "Entfernen..."
+
+#: src/user/apps/userset/userset.ui:32
+msgid "Set password..."
+msgstr "Passwort festlegen..."
+
+#: src/user/apps/userset/userset.ui:33
+msgid "Make administrator"
+msgstr "Zum Administrator machen"
+
+#: src/user/apps/userset/userset.ui:34
+msgid "Not an administrator"
+msgstr "Kein Administrator"

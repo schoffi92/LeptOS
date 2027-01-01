@@ -1,0 +1,312 @@
+# LeptOS: German translation of the "libprint" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 23:10+0100\n"
+"PO-Revision-Date: 2026-12-30 18:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/printd/printd.c:48
+msgid "Printing"
+msgstr "Drucken"
+
+#: src/user/apps/printd/printd.c:89
+#, c-format
+msgid "Printed on %s"
+msgstr "Gedruckt auf %s"
+
+#: src/user/apps/printd/printd.c:93
+#, c-format
+msgid ""
+"Not printed on %.120s:\n"
+"%.200s"
+msgstr ""
+"Nicht gedruckt auf %.120s:\n"
+"%.200s"
+
+#: src/user/lib/print/ask.c:57
+msgid "Envelope C5"
+msgstr "Umschlag C5"
+
+#: src/user/lib/print/ask.c:57
+msgid "Envelope C6"
+msgstr "Umschlag C6"
+
+#: src/user/lib/print/ask.c:57
+msgid "Envelope DL"
+msgstr "Umschlag DL"
+
+#: src/user/lib/print/ask.c:57
+msgid "Envelope No. 10"
+msgstr "Umschlag Nr. 10"
+
+#: src/user/lib/print/ask.c:58
+msgid "Photo 10 x 15 cm"
+msgstr "Foto 10 x 15 cm"
+
+#: src/user/lib/print/ask.c:58
+msgid "Photo 13 x 18 cm"
+msgstr "Foto 13 x 18 cm"
+
+#: src/user/lib/print/ask.c:165
+msgid ""
+"This printer takes neither PDF nor PWG raster: LeptOS cannot print on it."
+msgstr ""
+"Dieser Drucker nimmt weder PDF noch PWG-Raster an: LeptOS kann nicht auf ihm "
+"drucken."
+
+#: src/user/lib/print/dialog.c:48
+msgid "As the document"
+msgstr "Wie das Dokument"
+
+#: src/user/lib/print/dialog.c:61 src/user/lib/print/dialog.c:202
+#: src/user/lib/print/dialog.c:250
+msgid "Print"
+msgstr "Drucken"
+
+#: src/user/lib/print/dialog.c:61
+msgid "Save..."
+msgstr "Speichern..."
+
+#: src/user/lib/print/dialog.c:63
+msgid "The pages go to a file."
+msgstr "Die Seiten kommen in eine Datei."
+
+#: src/user/lib/print/dialog.c:64
+msgid "The printer is stopped."
+msgstr "Der Drucker ist angehalten."
+
+#: src/user/lib/print/dialog.c:87
+msgid "Asking the printer..."
+msgstr "Der Drucker wird gefragt..."
+
+#: src/user/lib/print/dialog.c:164
+msgid "Which pages? One, as 3, or from-to, as 2-5."
+msgstr "Welche Seiten? Eine, wie 3, oder von-bis, wie 2-5."
+
+#: src/user/lib/print/dialog.c:188
+#, c-format
+msgid "%s is there already. Replace it?"
+msgstr "%s gibt es schon. Ersetzen?"
+
+#: src/user/lib/print/dialog.c:210
+msgid "PDF file"
+msgstr "PDF-Datei"
+
+#: src/user/lib/print/dialog.c:211
+msgid "&Printer:"
+msgstr "&Drucker:"
+
+#: src/user/lib/print/dialog.c:215
+msgid "Pages"
+msgstr "Seiten"
+
+#: src/user/lib/print/dialog.c:216
+#, c-format
+msgid "&All (%d page)"
+msgid_plural "&All (%d pages)"
+msgstr[0] "&Alle (%d Seite)"
+msgstr[1] "&Alle (%d Seiten)"
+
+#: src/user/lib/print/dialog.c:217
+msgid "&All"
+msgstr "&Alle"
+
+#: src/user/lib/print/dialog.c:220
+#, c-format
+msgid "Th&is one (%d)"
+msgstr "D&iese (%d)"
+
+#: src/user/lib/print/dialog.c:224
+msgid "&From-to:"
+msgstr "&Von-bis:"
+
+#: src/user/lib/print/dialog.c:233
+msgid "&Copies:"
+msgstr "&Kopien:"
+
+#: src/user/lib/print/dialog.c:235
+msgid "Pap&er:"
+msgstr "&Papier:"
+
+#: src/user/lib/print/dialog.c:237
+msgid "One side"
+msgstr "Einseitig"
+
+#: src/user/lib/print/dialog.c:238
+msgid "Both sides, turned like a book"
+msgstr "Beidseitig, wie ein Buch gewendet"
+
+#: src/user/lib/print/dialog.c:239
+msgid "Both sides, turned like a calendar"
+msgstr "Beidseitig, wie ein Kalender gewendet"
+
+#: src/user/lib/print/dialog.c:240
+msgid "&Sides:"
+msgstr "&Seiten:"
+
+#: src/user/lib/print/dialog.c:242
+msgid "&Without colour"
+msgstr "&Ohne Farbe"
+
+#: src/user/lib/print/dialog.c:247
+msgid "Printers are added in Settings, Printers."
+msgstr "Drucker werden in Einstellungen, Drucker hinzugefügt."
+
+#: src/user/lib/print/dialog.c:272
+#, c-format
+msgid "It could not be printed: %s."
+msgstr "Es konnte nicht gedruckt werden: %s."
+
+#: src/user/lib/print/dialog.c:272
+msgid "there are no pages"
+msgstr "es gibt keine Seiten"
+
+#: src/user/lib/print/ipp.c:173
+msgid "The printer did not understand the request."
+msgstr "Der Drucker hat die Anfrage nicht verstanden."
+
+#: src/user/lib/print/ipp.c:173 src/user/lib/print/ipp.c:174
+#: src/user/lib/print/ipp.c:326
+msgid "The printer wants a password, which LeptOS cannot give it."
+msgstr "Der Drucker will ein Kennwort, das LeptOS ihm nicht geben kann."
+
+#: src/user/lib/print/ipp.c:174
+msgid "The printer does not let us print."
+msgstr "Der Drucker erlaubt das Drucken nicht."
+
+#: src/user/lib/print/ipp.c:175
+msgid "The document is too large for the printer."
+msgstr "Das Dokument ist zu groß für den Drucker."
+
+#: src/user/lib/print/ipp.c:175 src/user/lib/print/ipp.c:328
+msgid "There is no printer at this address."
+msgstr "Unter dieser Adresse gibt es keinen Drucker."
+
+#: src/user/lib/print/ipp.c:176
+msgid "The printer cannot print it so."
+msgstr "So kann der Drucker es nicht drucken."
+
+#: src/user/lib/print/ipp.c:176 src/user/lib/print/job.c:414
+msgid "The printer does not take this kind of document."
+msgstr "Der Drucker nimmt diese Art Dokument nicht an."
+
+#: src/user/lib/print/ipp.c:177
+msgid "The printer cannot do this."
+msgstr "Der Drucker kann das nicht."
+
+#: src/user/lib/print/ipp.c:177
+msgid "The printer has an error."
+msgstr "Der Drucker hat einen Fehler."
+
+#: src/user/lib/print/ipp.c:178
+msgid "The printer is busy."
+msgstr "Der Drucker ist beschäftigt."
+
+#: src/user/lib/print/ipp.c:178
+msgid "The printer takes no jobs at the moment."
+msgstr "Der Drucker nimmt zurzeit keine Aufträge an."
+
+#: src/user/lib/print/ipp.c:185
+#, c-format
+msgid "The printer refused it (0x%04X)."
+msgstr "Der Drucker hat es abgelehnt (0x%04X)."
+
+#: src/user/lib/print/ipp.c:255
+msgid "Out of memory."
+msgstr "Zu wenig Speicher."
+
+#: src/user/lib/print/ipp.c:255
+msgid "That is not a printer's address."
+msgstr "Das ist keine Druckeradresse."
+
+#: src/user/lib/print/ipp.c:266
+msgid "The job's file is gone."
+msgstr "Die Datei des Auftrags ist weg."
+
+#: src/user/lib/print/ipp.c:323
+msgid "The printer does not answer. Is it switched on?"
+msgstr "Der Drucker antwortet nicht. Ist er eingeschaltet?"
+
+#: src/user/lib/print/ipp.c:327
+msgid "The printer wants an encrypted connection: use an ipps:// address."
+msgstr ""
+"Der Drucker will eine verschlüsselte Verbindung: eine ipps://-Adresse "
+"verwenden."
+
+#: src/user/lib/print/ipp.c:329
+#, c-format
+msgid "The printer answered with an error (HTTP %ld)."
+msgstr "Der Drucker antwortete mit einem Fehler (HTTP %ld)."
+
+#: src/user/lib/print/ipp.c:332
+msgid "What answered there is no printer."
+msgstr "Was dort antwortete, ist kein Drucker."
+
+#: src/user/lib/print/job.c:154
+msgid "Document"
+msgstr "Dokument"
+
+#: src/user/lib/print/job.c:411
+msgid "It is out of paper."
+msgstr "Das Papier ist leer."
+
+#: src/user/lib/print/job.c:411
+msgid "Paper is stuck in it."
+msgstr "Papierstau."
+
+#: src/user/lib/print/job.c:412
+msgid "It is out of ink."
+msgstr "Die Tinte ist leer."
+
+#: src/user/lib/print/job.c:412
+msgid "It is out of toner."
+msgstr "Der Toner ist leer."
+
+#: src/user/lib/print/job.c:412
+msgid "Its cover is open."
+msgstr "Die Abdeckung ist offen."
+
+#: src/user/lib/print/job.c:412
+msgid "Its door is open."
+msgstr "Die Tür ist offen."
+
+#: src/user/lib/print/job.c:413
+msgid "It is paused."
+msgstr "Er ist angehalten."
+
+#: src/user/lib/print/job.c:413
+msgid "Its paper tray is missing."
+msgstr "Das Papierfach fehlt."
+
+#: src/user/lib/print/job.c:413
+msgid "Its tray is full."
+msgstr "Das Ausgabefach ist voll."
+
+#: src/user/lib/print/job.c:414
+msgid "The printer cannot read the document."
+msgstr "Der Drucker kann das Dokument nicht lesen."
+
+#: src/user/lib/print/job.c:415
+msgid "It was cancelled at the printer."
+msgstr "Es wurde am Drucker abgebrochen."
+
+#: src/user/lib/print/job.c:415 src/user/lib/print/job.c:475
+msgid "The printer gave up."
+msgstr "Der Drucker hat aufgegeben."
+
+#: src/user/lib/print/job.c:458
+msgid "The printer took it, and no longer answers."
+msgstr "Der Drucker hat es angenommen und antwortet nicht mehr."
+
+#~ msgid "PDF files (*.pdf)"
+#~ msgstr "PDF-Dateien (*.pdf)"

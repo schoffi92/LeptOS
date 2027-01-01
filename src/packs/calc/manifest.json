@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "name": "calc",
+  "version": "1.0",
+  "title": "Calculator",
+  "title[hu]": "Számológép",
+  "title[de]": "Rechner",
+  "title[fr]": "Calculatrice",
+  "description": "A calculator for everyday sums, written in Lua on the gfx module.",
+  "description[hu]": "Számológép a mindennapi számításokhoz, Luában írva, a gfx modulra.",
+  "description[de]": "Ein Rechner für alltägliche Rechnungen, in Lua mit dem gfx-Modul geschrieben.",
+  "description[fr]": "Une calculatrice pour les calculs de tous les jours, écrite en Lua avec le module gfx.",
+  "company": "LeptOS project",
+  "type": "lua-app",
+  "entry": {
+    "script": "share/calc/calc.lua",
+    "args": []
+  },
+  "lua": {
+    "version": "5.5",
+    "modules": { "gfx": "1.1", "sys": "1.2" }
+  },
+  "files": [
+    { "path": "share/calc/calc.lua", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

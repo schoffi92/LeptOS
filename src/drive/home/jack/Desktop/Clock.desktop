@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Clock
+Name[hu]=Óra
+Name[de]=Uhr
+Name[fr]=Horloge
+Exec=applaunch clock
+Icon=clock

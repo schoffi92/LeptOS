@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Gears
+Name[hu]=Fogaskerekek
+Name[de]=Zahnräder
+Name[fr]=Engrenages
+Exec=applaunch gears
+Icon=gears

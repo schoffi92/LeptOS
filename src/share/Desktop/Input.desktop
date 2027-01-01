@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Input
+Name[hu]=Bevitel
+Name[de]=Eingabe
+Name[fr]=Saisie
+Exec=inputset
+Icon=input

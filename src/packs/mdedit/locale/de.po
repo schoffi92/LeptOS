@@ -1,0 +1,128 @@
+# LeptOS: German translation of the "mdedit" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-16 01:04+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/mdedit/mdedit.c:520
+msgid "Heading 1..."
+msgstr "Überschrift 1..."
+
+#: src/user/apps/mdedit/mdedit.c:521
+msgid "Heading 2..."
+msgstr "Überschrift 2..."
+
+#: src/user/apps/mdedit/mdedit.c:522
+msgid "Heading 3..."
+msgstr "Überschrift 3..."
+
+#: src/user/apps/mdedit/mdedit.c:523
+msgid "Heading 4-6..."
+msgstr "Überschrift 4-6..."
+
+#: src/user/apps/mdedit/mdedit.c:524
+msgid "Paragraph..."
+msgstr "Absatz..."
+
+#: src/user/apps/mdedit/mdedit.c:525
+msgid "List item..."
+msgstr "Listenpunkt..."
+
+#: src/user/apps/mdedit/mdedit.c:526
+msgid "Numbered..."
+msgstr "Nummeriert..."
+
+#: src/user/apps/mdedit/mdedit.c:527
+msgid "Quote..."
+msgstr "Zitat..."
+
+#: src/user/apps/mdedit/mdedit.c:528
+msgid "Code / table..."
+msgstr "Code / Tabelle..."
+
+#: src/user/apps/mdedit/mdedit.c:529
+msgid "Reset to defaults"
+msgstr "Auf Standard zurücksetzen"
+
+#: src/user/apps/mdedit/mdedit.c:750 src/user/apps/mdedit/mdedit.c:865
+msgid "untitled"
+msgstr "unbenannt"
+
+#: src/user/apps/mdedit/mdedit.c:854 src/user/apps/mdedit/mdedit.c:1023
+msgid "Could not open that file."
+msgstr "Die Datei konnte nicht geöffnet werden."
+
+#: src/user/apps/mdedit/mdedit.c:867
+msgid "Could not save to that location."
+msgstr "Dort konnte nicht gespeichert werden."
+
+#: src/user/apps/mdedit/mdedit.c:876
+msgid "Could not save. Try Save As."
+msgstr "Speichern fehlgeschlagen. Versuchen Sie Speichern unter."
+
+#: src/user/apps/mdedit/mdedit.c:883
+msgid "The document has unsaved changes. Close it anyway?"
+msgstr "Das Dokument hat ungespeicherte Änderungen. Trotzdem schließen?"
+
+#: src/user/apps/mdedit/mdedit.c:963
+msgid "Markdown Editor"
+msgstr "Markdown-Editor"
+
+#: src/user/apps/mdedit/mdedit.c:983
+msgid "New"
+msgstr "Neu"
+
+#: src/user/apps/mdedit/mdedit.c:984
+msgid "Open..."
+msgstr "Öffnen..."
+
+#: src/user/apps/mdedit/mdedit.c:985
+msgid "Save"
+msgstr "Speichern"
+
+#: src/user/apps/mdedit/mdedit.c:986
+msgid "Save As..."
+msgstr "Speichern unter..."
+
+#: src/user/apps/mdedit/mdedit.c:988
+msgid "Quit"
+msgstr "Beenden"
+
+#: src/user/apps/mdedit/mdedit.c:989
+msgid "File"
+msgstr "Datei"
+
+#: src/user/apps/mdedit/mdedit.c:992
+msgid "Editor"
+msgstr "Editor"
+
+#: src/user/apps/mdedit/mdedit.c:993
+msgid "Preview"
+msgstr "Vorschau"
+
+#: src/user/apps/mdedit/mdedit.c:999
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+#: src/user/apps/mdedit/mdedit.c:1000
+msgid "View"
+msgstr "Ansicht"
+
+#: src/user/apps/mdedit/mdedit.c:1003
+msgid "Live preview"
+msgstr "Live-Vorschau"
+
+#: src/user/apps/mdedit/mdedit.c:1011
+msgid "Settings"
+msgstr "Einstellungen"

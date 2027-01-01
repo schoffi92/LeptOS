@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Trash
+Name[hu]=Kuka
+Name[de]=Papierkorb
+Name[fr]=Corbeille
+Exec=trash
+Icon=trash

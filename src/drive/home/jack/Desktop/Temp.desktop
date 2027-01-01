@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Directory
+Name=Temp
+Name[hu]=Ideiglenes
+Name[de]=Temporär
+Name[fr]=Temporaire
+Path=/tmp
+Icon=temp

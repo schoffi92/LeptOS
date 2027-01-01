@@ -1,0 +1,2 @@
+# The sources of the calc pack's domain, "calc" (mk/locale.mk).
+src/packs/calc/calc.lua

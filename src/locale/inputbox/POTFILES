@@ -1,0 +1,2 @@
+# The sources of the "inputbox" domain (mk/locale.mk).
+src/user/programs/inputbox/inputbox.c

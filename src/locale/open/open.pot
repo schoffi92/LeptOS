@@ -1,0 +1,47 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the LeptOS package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/open/open.c:284
+#, c-format
+msgid "Open %s with:"
+msgstr ""
+
+#: src/user/apps/open/open.c:286
+#, c-format
+msgid "Always use this app for %s files"
+msgstr ""
+
+#: src/user/apps/open/open.c:288
+msgid "Open With"
+msgstr ""
+
+#: src/user/apps/open/open.c:353
+#, c-format
+msgid "Could not start %s: %s."
+msgstr ""
+
+#: src/user/apps/open/open.c:422
+#, c-format
+msgid "No installed app opens %s files."
+msgstr ""
+
+#: src/user/apps/open/open.c:424
+#, c-format
+msgid "%s has no extension, so there is no app to open it in."
+msgstr ""

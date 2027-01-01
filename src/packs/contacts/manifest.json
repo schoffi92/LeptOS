@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "name": "contacts",
+  "version": "1.0",
+  "title": "Contacts",
+  "title[hu]": "Névjegyek",
+  "title[de]": "Kontakte",
+  "title[fr]": "Contacts",
+  "description": "People's addresses, e-mail addresses and phone numbers, in address books here and on CardDAV servers.",
+  "description[hu]": "Emberek címei, e-mail-címei és telefonszámai, címjegyzékekben ezen a gépen és CardDAV-kiszolgálókon.",
+  "description[de]": "Adressen, E-Mail-Adressen und Telefonnummern, in Adressbüchern hier und auf CardDAV-Servern.",
+  "description[fr]": "Adresses, adresses électroniques et numéros de téléphone, dans des carnets d'adresses ici et sur des serveurs CardDAV.",
+  "company": "LeptOS project",
+  "type": "native-app",
+  "entry": {
+    "exec": "bin/contacts",
+    "args": []
+  },
+  "file_types": [".vcf"],
+  "files": [
+    { "path": "bin/contacts", "mode": "0755", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

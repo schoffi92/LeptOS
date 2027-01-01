@@ -1,0 +1,115 @@
+# LeptOS: French translation of the "monitor" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 17:45+0100\n"
+"PO-Revision-Date: 2026-12-16 00:38+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/user/apps/monitor/monitor.c:242 src/user/apps/monitor/monitor.c:247
+msgid "last minute"
+msgstr "dernière minute"
+
+#: src/user/apps/monitor/monitor.c:298
+#, c-format
+msgid "Memory  %llu / %llu MiB"
+msgstr "Mémoire  %llu / %llu Mio"
+
+#: src/user/apps/monitor/monitor.c:307
+#, c-format
+msgid "Up %llu:%02llu:%02llu   %llu process"
+msgid_plural "Up %llu:%02llu:%02llu   %llu processes"
+msgstr[0] "Actif %llu:%02llu:%02llu   %llu processus"
+msgstr[1] "Actif %llu:%02llu:%02llu   %llu processus"
+
+#: src/user/apps/monitor/monitor.c:314
+#, c-format
+msgid "Sound  %s, %u Hz, %u playing"
+msgstr "Son  %s, %u Hz, %u en lecture"
+
+#: src/user/apps/monitor/monitor.c:317
+#, c-format
+msgid "Sound  %s"
+msgstr "Son  %s"
+
+#: src/user/apps/monitor/monitor.c:317
+msgid "no device"
+msgstr "aucun appareil"
+
+#: src/user/apps/monitor/monitor.c:317
+msgid "no service"
+msgstr "aucun service"
+
+#: src/user/apps/monitor/monitor.c:337
+msgid "new"
+msgstr "nouv."
+
+#: src/user/apps/monitor/monitor.c:338
+msgid "exit"
+msgstr "fin"
+
+#: src/user/apps/monitor/monitor.c:338
+msgid "run"
+msgstr "actif"
+
+#: src/user/apps/monitor/monitor.c:338
+msgid "zombie"
+msgstr "zombie"
+
+#: src/user/apps/monitor/monitor.c:370
+msgid "User"
+msgstr "Util."
+
+#: src/user/apps/monitor/monitor.c:372
+msgid "Time"
+msgstr "Temps"
+
+#: src/user/apps/monitor/monitor.c:373
+msgid "State"
+msgstr "État"
+
+#: src/user/apps/monitor/monitor.c:374
+msgid "Name"
+msgstr "Nom"
+
+#: src/user/apps/monitor/monitor.c:402
+msgid "End process"
+msgstr "Terminer"
+
+#: src/user/apps/monitor/monitor.c:427
+#, c-format
+msgid "End process %llu (%.16s)?"
+msgstr "Terminer le processus %llu (%.16s) ?"
+
+#: src/user/apps/monitor/monitor.c:433
+#, c-format
+msgid "Ended %llu (%.16s)"
+msgstr "Terminé : %llu (%.16s)"
+
+#: src/user/apps/monitor/monitor.c:436
+#, c-format
+msgid "Not allowed: %.16s is another user's"
+msgstr "Non autorisé : %.16s appartient à un autre utilisateur"
+
+#: src/user/apps/monitor/monitor.c:438
+#, c-format
+msgid "Could not end %llu (error %lld)"
+msgstr "Impossible de terminer %llu (erreur %lld)"
+
+#: src/user/apps/monitor/monitor.c:490
+msgid "System Monitor"
+msgstr "Moniteur système"
+
+#: src/user/apps/monitor/monitor.c:499
+#, c-format
+msgid "Select a process to end it"
+msgstr "Choisissez un processus à terminer"

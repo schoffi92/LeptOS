@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "name": "luadlg",
+  "version": "1.0",
+  "type": "lua-app",
+  "entry": { "script": "share/luadlg/main.lua", "args": [] },
+  "lua": { "version": "5.5", "modules": { "gfx": "1.7", "sys": "1.4" } },
+  "title": "Simulator dialog test",
+  "description": "make sim-check: dialogs and the clipboard in the LeptOS simulator.",
+  "company": "LeptOS project",
+  "files": [
+    { "path": "share/luadlg/main.lua", "mode": "0644", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

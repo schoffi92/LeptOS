@@ -1,0 +1,92 @@
+# LeptOS: Hungarian translation of the "lp" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 22:03+0100\n"
+"PO-Revision-Date: 2026-12-30 18:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/lp/lp.c:216
+msgid ""
+"This is neither text nor a picture nor a PDF. The program that made it can "
+"print it."
+msgstr "Ez se nem szöveg, se nem kép, se nem PDF. Az a program tudja kinyomtatni, amelyik készítette."
+
+#: src/user/apps/lp/lp.c:244
+#, c-format
+msgid "lp: there is no printer called %s\n"
+msgstr "lp: nincs %s nevű nyomtató\n"
+
+#: src/user/apps/lp/lp.c:245 src/user/apps/lp/lp.c:258
+msgid "lp: there is no printer yet: Settings, Printers"
+msgstr "lp: még nincs nyomtató: Beállítások, Nyomtatók"
+
+#: src/user/apps/lp/lp.c:258
+msgid "lp: no printer answered"
+msgstr "lp: egy nyomtató sem válaszolt"
+
+#: src/user/apps/lp/lp.c:265
+msgid "cancelled"
+msgstr "megszakítva"
+
+#: src/user/apps/lp/lp.c:265
+msgid "done"
+msgstr "kész"
+
+#: src/user/apps/lp/lp.c:265
+msgid "failed"
+msgstr "nem sikerült"
+
+#: src/user/apps/lp/lp.c:265
+msgid "printing"
+msgstr "nyomtatás"
+
+#: src/user/apps/lp/lp.c:265
+msgid "sending"
+msgstr "küldés"
+
+#: src/user/apps/lp/lp.c:265
+msgid "waiting"
+msgstr "várakozik"
+
+#: src/user/apps/lp/lp.c:295
+msgid ""
+"usage: lp [-d PRINTER] [-n COPIES] [-t TITLE] [-o OPTION] [-O OUT.pdf] [--"
+"dialog] [FILE...]\n"
+"       lp --find | --printers | --queue | --cancel ID\n"
+"options: sides=one-sided|two-sided-long-edge|two-sided-short-edge, media=A4, "
+"gray, pages=2-5\n"
+msgstr ""
+"használat: lp [-d NYOMTATÓ] [-n PÉLDÁNY] [-t CÍM] [-o BEÁLLÍTÁS] [-O KI.pdf] [--dialog] [FÁJL...]\n"
+"       lp --find | --printers | --queue | --cancel AZONOSÍTÓ\n"
+"beállítások: sides=one-sided|two-sided-long-edge|two-sided-short-edge, media=A4, gray, pages=2-5\n"
+
+#: src/user/apps/lp/lp.c:351
+#, c-format
+msgid "lp: the printer has no paper called %s\n"
+msgstr "lp: a nyomtatónak nincs %s nevű papírja\n"
+
+#: src/user/apps/lp/lp.c:359
+msgid "Standard input"
+msgstr "Szabványos bemenet"
+
+#: src/user/apps/lp/lp.c:371
+msgid "a PDF is printed whole, from its file, and without the dialog"
+msgstr "a PDF egészben, a fájljából és párbeszédablak nélkül nyomtatható"
+
+#: src/user/apps/lp/lp.c:371
+msgid "the printer does not take PDF files: print it from the PDF viewer"
+msgstr "a nyomtató nem fogad PDF-fájlt: nyomtassa a PDF-nézőből"
+
+#: src/user/apps/lp/lp.c:388
+msgid "there are no pages"
+msgstr "nincsenek oldalak"

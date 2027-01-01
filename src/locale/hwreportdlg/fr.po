@@ -1,0 +1,52 @@
+# LeptOS: French translation of the "hwreportdlg" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-21 08:45+0100\n"
+"PO-Revision-Date: 2026-12-21 08:50+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/hwreportdlg/hwreportdlg.c:24
+msgid ""
+"A report on this computer's hardware: the processor, the memory, the PCI "
+"devices with the LeptOS driver of each, the ACPI tables and the kernel log.\n"
+"\n"
+"It helps to find out why LeptOS does not work well on a PC. It goes onto a "
+"USB stick (FAT): put one in, then OK.\n"
+"\n"
+"It takes an administrator's password."
+msgstr ""
+"Un rapport sur le matériel de cet ordinateur : le processeur, la mémoire, les périphériques PCI avec le pilote LeptOS de chacun, les tables ACPI et le journal du noyau.\n"
+"\n"
+"Il aide à comprendre pourquoi LeptOS fonctionne mal sur un PC. Il est écrit sur une clé USB (FAT) : insérez-en une, puis OK.\n"
+"\n"
+"Il faut le mot de passe d'un administrateur."
+
+#: src/user/apps/hwreportdlg/hwreportdlg.c:40
+#, c-format
+msgid ""
+"The report is in %s.\n"
+"\n"
+"Eject the stick before you pull it out (the Files window, or Settings > "
+"Disks)."
+msgstr ""
+"Le rapport est dans %s.\n"
+"\n"
+"Éjectez la clé avant de la retirer (dans la fenêtre Fichiers, ou Paramètres > Disques)."
+
+#: src/user/apps/hwreportdlg/hwreportdlg.c:47
+#, c-format
+msgid "Could not run sudo: %s."
+msgstr "Impossible de lancer sudo : %s."
+
+#: src/user/apps/hwreportdlg/hwreportdlg.c:52
+msgid "No report was written."
+msgstr "Aucun rapport n'a été écrit."

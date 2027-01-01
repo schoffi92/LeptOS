@@ -1,0 +1,2 @@
+{ "format": 1, "name": "gluatest", "title": "Lua Test Game", "title[de]": "Lua-Testspiel",
+  "game": true, "achievements": "achievements.json" }

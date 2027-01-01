@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Calculator
+Name[hu]=Számológép
+Name[de]=Rechner
+Name[fr]=Calculatrice
+Exec=applaunch calc
+Icon=calc

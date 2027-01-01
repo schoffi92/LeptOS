@@ -1,0 +1,310 @@
+# LeptOS: Hungarian translation of the "libprint" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 23:10+0100\n"
+"PO-Revision-Date: 2026-12-30 18:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/printd/printd.c:48
+msgid "Printing"
+msgstr "Nyomtatás"
+
+#: src/user/apps/printd/printd.c:89
+#, c-format
+msgid "Printed on %s"
+msgstr "Kinyomtatva: %s"
+
+#: src/user/apps/printd/printd.c:93
+#, c-format
+msgid ""
+"Not printed on %.120s:\n"
+"%.200s"
+msgstr ""
+"Nem sikerült a nyomtatás (%.120s):\n"
+"%.200s"
+
+#: src/user/lib/print/ask.c:57
+msgid "Envelope C5"
+msgstr "C5 boríték"
+
+#: src/user/lib/print/ask.c:57
+msgid "Envelope C6"
+msgstr "C6 boríték"
+
+#: src/user/lib/print/ask.c:57
+msgid "Envelope DL"
+msgstr "DL boríték"
+
+#: src/user/lib/print/ask.c:57
+msgid "Envelope No. 10"
+msgstr "10-es boríték"
+
+#: src/user/lib/print/ask.c:58
+msgid "Photo 10 x 15 cm"
+msgstr "Fotó 10 x 15 cm"
+
+#: src/user/lib/print/ask.c:58
+msgid "Photo 13 x 18 cm"
+msgstr "Fotó 13 x 18 cm"
+
+#: src/user/lib/print/ask.c:165
+msgid ""
+"This printer takes neither PDF nor PWG raster: LeptOS cannot print on it."
+msgstr ""
+"Ez a nyomtató sem PDF-et, sem PWG rasztert nem fogad: a LeptOS nem tud rá "
+"nyomtatni."
+
+#: src/user/lib/print/dialog.c:48
+msgid "As the document"
+msgstr "Mint a dokumentum"
+
+#: src/user/lib/print/dialog.c:61 src/user/lib/print/dialog.c:202
+#: src/user/lib/print/dialog.c:250
+msgid "Print"
+msgstr "Nyomtatás"
+
+#: src/user/lib/print/dialog.c:61
+msgid "Save..."
+msgstr "Mentés..."
+
+#: src/user/lib/print/dialog.c:63
+msgid "The pages go to a file."
+msgstr "Az oldalak fájlba kerülnek."
+
+#: src/user/lib/print/dialog.c:64
+msgid "The printer is stopped."
+msgstr "A nyomtató le van állítva."
+
+#: src/user/lib/print/dialog.c:87
+msgid "Asking the printer..."
+msgstr "A nyomtató lekérdezése..."
+
+#: src/user/lib/print/dialog.c:164
+msgid "Which pages? One, as 3, or from-to, as 2-5."
+msgstr "Mely oldalak? Egy, például 3, vagy tól-ig, például 2-5."
+
+#: src/user/lib/print/dialog.c:188
+#, c-format
+msgid "%s is there already. Replace it?"
+msgstr "%s már létezik. Felülírja?"
+
+#: src/user/lib/print/dialog.c:210
+msgid "PDF file"
+msgstr "PDF-fájl"
+
+#: src/user/lib/print/dialog.c:211
+msgid "&Printer:"
+msgstr "&Nyomtató:"
+
+#: src/user/lib/print/dialog.c:215
+msgid "Pages"
+msgstr "Oldalak"
+
+#: src/user/lib/print/dialog.c:216
+#, c-format
+msgid "&All (%d page)"
+msgid_plural "&All (%d pages)"
+msgstr[0] "&Mind (%d oldal)"
+msgstr[1] "&Mind (%d oldal)"
+
+#: src/user/lib/print/dialog.c:217
+msgid "&All"
+msgstr "&Mind"
+
+#: src/user/lib/print/dialog.c:220
+#, c-format
+msgid "Th&is one (%d)"
+msgstr "&Ez az egy (%d)"
+
+#: src/user/lib/print/dialog.c:224
+msgid "&From-to:"
+msgstr "&Tól-ig:"
+
+#: src/user/lib/print/dialog.c:233
+msgid "&Copies:"
+msgstr "Pé&ldány:"
+
+#: src/user/lib/print/dialog.c:235
+msgid "Pap&er:"
+msgstr "&Papír:"
+
+#: src/user/lib/print/dialog.c:237
+msgid "One side"
+msgstr "Egyoldalas"
+
+#: src/user/lib/print/dialog.c:238
+msgid "Both sides, turned like a book"
+msgstr "Kétoldalas, könyvként lapozva"
+
+#: src/user/lib/print/dialog.c:239
+msgid "Both sides, turned like a calendar"
+msgstr "Kétoldalas, naptárként lapozva"
+
+#: src/user/lib/print/dialog.c:240
+msgid "&Sides:"
+msgstr "&Oldalak:"
+
+#: src/user/lib/print/dialog.c:242
+msgid "&Without colour"
+msgstr "&Színek nélkül"
+
+#: src/user/lib/print/dialog.c:247
+msgid "Printers are added in Settings, Printers."
+msgstr "Nyomtatót a Beállítások, Nyomtatók alatt lehet hozzáadni."
+
+#: src/user/lib/print/dialog.c:272
+#, c-format
+msgid "It could not be printed: %s."
+msgstr "Nem sikerült kinyomtatni: %s."
+
+#: src/user/lib/print/dialog.c:272
+msgid "there are no pages"
+msgstr "nincsenek oldalak"
+
+#: src/user/lib/print/ipp.c:173
+msgid "The printer did not understand the request."
+msgstr "A nyomtató nem értette a kérést."
+
+#: src/user/lib/print/ipp.c:173 src/user/lib/print/ipp.c:174
+#: src/user/lib/print/ipp.c:326
+msgid "The printer wants a password, which LeptOS cannot give it."
+msgstr "A nyomtató jelszót kér, ezt a LeptOS nem tudja megadni."
+
+#: src/user/lib/print/ipp.c:174
+msgid "The printer does not let us print."
+msgstr "A nyomtató nem engedi a nyomtatást."
+
+#: src/user/lib/print/ipp.c:175
+msgid "The document is too large for the printer."
+msgstr "A dokumentum túl nagy a nyomtatónak."
+
+#: src/user/lib/print/ipp.c:175 src/user/lib/print/ipp.c:328
+msgid "There is no printer at this address."
+msgstr "Ezen a címen nincs nyomtató."
+
+#: src/user/lib/print/ipp.c:176
+msgid "The printer cannot print it so."
+msgstr "A nyomtató így nem tudja kinyomtatni."
+
+#: src/user/lib/print/ipp.c:176 src/user/lib/print/job.c:414
+msgid "The printer does not take this kind of document."
+msgstr "A nyomtató nem fogad ilyen dokumentumot."
+
+#: src/user/lib/print/ipp.c:177
+msgid "The printer cannot do this."
+msgstr "A nyomtató erre nem képes."
+
+#: src/user/lib/print/ipp.c:177
+msgid "The printer has an error."
+msgstr "A nyomtató hibát jelez."
+
+#: src/user/lib/print/ipp.c:178
+msgid "The printer is busy."
+msgstr "A nyomtató foglalt."
+
+#: src/user/lib/print/ipp.c:178
+msgid "The printer takes no jobs at the moment."
+msgstr "A nyomtató most nem fogad feladatokat."
+
+#: src/user/lib/print/ipp.c:185
+#, c-format
+msgid "The printer refused it (0x%04X)."
+msgstr "A nyomtató elutasította (0x%04X)."
+
+#: src/user/lib/print/ipp.c:255
+msgid "Out of memory."
+msgstr "Elfogyott a memória."
+
+#: src/user/lib/print/ipp.c:255
+msgid "That is not a printer's address."
+msgstr "Ez nem egy nyomtató címe."
+
+#: src/user/lib/print/ipp.c:266
+msgid "The job's file is gone."
+msgstr "A feladat fájlja eltűnt."
+
+#: src/user/lib/print/ipp.c:323
+msgid "The printer does not answer. Is it switched on?"
+msgstr "A nyomtató nem válaszol. Be van kapcsolva?"
+
+#: src/user/lib/print/ipp.c:327
+msgid "The printer wants an encrypted connection: use an ipps:// address."
+msgstr "A nyomtató titkosított kapcsolatot kér: ipps:// címet adjon meg."
+
+#: src/user/lib/print/ipp.c:329
+#, c-format
+msgid "The printer answered with an error (HTTP %ld)."
+msgstr "A nyomtató hibával válaszolt (HTTP %ld)."
+
+#: src/user/lib/print/ipp.c:332
+msgid "What answered there is no printer."
+msgstr "Ami ott válaszolt, nem nyomtató."
+
+#: src/user/lib/print/job.c:154
+msgid "Document"
+msgstr "Dokumentum"
+
+#: src/user/lib/print/job.c:411
+msgid "It is out of paper."
+msgstr "Kifogyott belőle a papír."
+
+#: src/user/lib/print/job.c:411
+msgid "Paper is stuck in it."
+msgstr "Elakadt benne a papír."
+
+#: src/user/lib/print/job.c:412
+msgid "It is out of ink."
+msgstr "Kifogyott belőle a tinta."
+
+#: src/user/lib/print/job.c:412
+msgid "It is out of toner."
+msgstr "Kifogyott belőle a toner."
+
+#: src/user/lib/print/job.c:412
+msgid "Its cover is open."
+msgstr "Nyitva van a fedele."
+
+#: src/user/lib/print/job.c:412
+msgid "Its door is open."
+msgstr "Nyitva van az ajtaja."
+
+#: src/user/lib/print/job.c:413
+msgid "It is paused."
+msgstr "Szünetel."
+
+#: src/user/lib/print/job.c:413
+msgid "Its paper tray is missing."
+msgstr "Hiányzik a papírtálcája."
+
+#: src/user/lib/print/job.c:413
+msgid "Its tray is full."
+msgstr "Megtelt a tálcája."
+
+#: src/user/lib/print/job.c:414
+msgid "The printer cannot read the document."
+msgstr "A nyomtató nem tudja olvasni a dokumentumot."
+
+#: src/user/lib/print/job.c:415
+msgid "It was cancelled at the printer."
+msgstr "A nyomtatón megszakították."
+
+#: src/user/lib/print/job.c:415 src/user/lib/print/job.c:475
+msgid "The printer gave up."
+msgstr "A nyomtató feladta."
+
+#: src/user/lib/print/job.c:458
+msgid "The printer took it, and no longer answers."
+msgstr "A nyomtató átvette, és többé nem válaszol."
+
+#~ msgid "PDF files (*.pdf)"
+#~ msgstr "PDF-fájlok (*.pdf)"

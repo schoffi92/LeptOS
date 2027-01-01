@@ -1,0 +1,21 @@
+{
+  "format": 1,
+  "name": "devkit",
+  "version": "1.0",
+  "title": "DevKit",
+  "description": "Downloads the LeptOS DevKit's ports and examples, builds them on this computer and installs them.",
+  "description[hu]": "Letölti a LeptOS DevKit portjait és példáit, lefordítja őket ezen a gépen, és telepíti.",
+  "description[de]": "Lädt die Portierungen und Beispiele des LeptOS-DevKits, baut sie auf diesem Computer und installiert sie.",
+  "description[fr]": "Télécharge les portages et les exemples du DevKit de LeptOS, les compile sur cet ordinateur et les installe.",
+  "company": "LeptOS project",
+  "type": "native-app",
+  "entry": {
+    "exec": "bin/devkitwin",
+    "args": []
+  },
+  "files": [
+    { "path": "bin/devkitwin", "mode": "0755", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

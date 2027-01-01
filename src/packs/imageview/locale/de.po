@@ -1,0 +1,108 @@
+# LeptOS: German translation of the "imageview" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-17 20:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/packs/imageview/main.lua:89
+msgid "Loading..."
+msgstr "Wird geladen..."
+
+#: src/packs/imageview/main.lua:94
+msgid "cannot be read"
+msgstr "kann nicht gelesen werden"
+
+#: src/packs/imageview/main.lua:130 src/packs/imageview/main.lua:202
+msgid "No pictures in this folder"
+msgstr "Keine Bilder in diesem Ordner"
+
+#: src/packs/imageview/main.lua:193
+#, lua-format
+msgid "Move %s to the Trash?"
+msgstr "%s in den Papierkorb verschieben?"
+
+#: src/packs/imageview/main.lua:197
+#, lua-format
+msgid ""
+"%s could not be moved to the Trash:\n"
+"%s"
+msgstr ""
+"%s konnte nicht in den Papierkorb verschoben werden:\n"
+"%s"
+
+#: src/packs/imageview/main.lua:227
+msgid "Fit"
+msgstr "Einpassen"
+
+#: src/packs/imageview/main.lua:230
+msgid "Turn"
+msgstr "Drehen"
+
+#: src/packs/imageview/main.lua:231
+msgid "Slideshow"
+msgstr "Diashow"
+
+#: src/packs/imageview/main.lua:232
+msgid "Delete"
+msgstr "Löschen"
+
+#: src/packs/imageview/main.lua:253
+msgid "(turned)"
+msgstr "(gedreht)"
+
+#: src/packs/imageview/main.lua:254
+msgid "slideshow"
+msgstr "Diashow"
+
+#: src/packs/imageview/main.lua:260
+msgid "Left, Right, PgUp, PgDn: previous / next picture"
+msgstr "Links, Rechts, Bild auf, Bild ab: vorheriges / nächstes Bild"
+
+#: src/packs/imageview/main.lua:261
+msgid "Home, End: first / last"
+msgstr "Pos1, Ende: erstes / letztes"
+
+#: src/packs/imageview/main.lua:262
+msgid "Wheel, + and -: zoom; 0 or F: fit; 1: actual size"
+msgstr "Mausrad, + und -: Zoom; 0 oder F: einpassen; 1: Originalgröße"
+
+#: src/packs/imageview/main.lua:263
+msgid "Drag, arrows: move a zoomed picture"
+msgstr "Ziehen, Pfeiltasten: ein vergrößertes Bild verschieben"
+
+#: src/packs/imageview/main.lua:264
+msgid "R, Shift+R: turn right / left; H, V: mirror"
+msgstr "R, Umschalt+R: nach rechts / links drehen; H, V: spiegeln"
+
+#: src/packs/imageview/main.lua:265
+msgid "S: slideshow; Del: move to the Trash"
+msgstr "S: Diashow; Entf: in den Papierkorb"
+
+#: src/packs/imageview/main.lua:266
+msgid "Ctrl+C: copy the picture"
+msgstr "Strg+C: das Bild kopieren"
+
+#: src/packs/imageview/main.lua:267
+msgid "Ctrl+O: open; Alt+Enter: properties; Esc: close"
+msgstr "Strg+O: öffnen; Alt+Eingabe: Eigenschaften; Esc: schließen"
+
+#: src/packs/imageview/main.lua:385
+msgid "The picture could not be copied: the clipboard holds at most 32 MB."
+msgstr ""
+"Das Bild konnte nicht kopiert werden: Die Zwischenablage fasst höchstens 32 "
+"MB."
+
+#: src/packs/imageview/main.lua:453
+msgid "Image Viewer"
+msgstr "Bildbetrachter"

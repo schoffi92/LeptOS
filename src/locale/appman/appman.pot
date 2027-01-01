@@ -1,0 +1,171 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the LeptOS package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: src/user/programs/appman/appman.c:307
+msgid "No sudo service or terminal service."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:319
+msgid "The sudo service failed."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:321
+msgid ""
+"Only an administrator may install or remove apps\n"
+"(Settings, Users)."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:322
+msgid "Wrong password."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:323
+msgid "The sudo service could not start pkg."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:410
+msgid "Could not install that pack."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:413
+msgid ""
+"Could not install that pack: its files do not match its\n"
+"checksums (SHA256SUMS). It is damaged or was changed."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:417
+msgid ""
+"Could not install that pack: it is not signed.\n"
+"Only packs signed by a trusted key are installed\n"
+"(as root: pkg install --allow-untrusted installs it anyway)."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:422
+msgid ""
+"Could not install that pack: it is signed by a key\n"
+"this system does not trust (see pkg keys and /etc/pkg/keys)."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:427
+msgid ""
+"Could not install that pack: its signature does not match.\n"
+"It was changed after it was signed."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:431
+msgid ""
+"Could not install that pack: it needs a library that is\n"
+"not installed, or is too old. Install or update its\n"
+"library pack first (the system log says which)."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:436
+msgid ""
+"Could not install that library pack: it would replace\n"
+"a library of the system or of another pack."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:440
+msgid ""
+"Could not install that pack.\n"
+"It may be invalid.\n"
+"See the system log for why."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:453
+#, c-format
+msgid "Remove the app \"%s\"? Its files will be deleted."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:460
+msgid ""
+"Could not remove that pack: other apps need its libraries.\n"
+"Remove them first (the system log says which)."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:463
+msgid "Could not remove that app."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:465
+msgid ""
+"Could not remove that app.\n"
+"See the system log for why."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:484
+msgid "Could not start the app. See the system log for why."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:575
+msgid "(no apps installed)"
+msgstr ""
+
+#: src/user/programs/appman/appman.c:577
+#, c-format
+msgid "%d app installed. Installing and removing ask for your password."
+msgid_plural ""
+"%d apps installed. Installing and removing ask for your password."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/user/programs/appman/appman.c:613
+msgid "App Manager: too many apps for its window."
+msgstr ""
+
+#: src/user/programs/appman/appman.c:678
+msgid "The App Manager cannot reach the registry (regd)."
+msgstr ""
+
+#: src/user/programs/appman/appman.ui:14
+msgid "App Manager"
+msgstr ""
+
+#: src/user/programs/appman/appman.ui:28
+msgid "Search:"
+msgstr ""
+
+#: src/user/programs/appman/appman.ui:35
+msgid "Type to search"
+msgstr ""
+
+#: src/user/programs/appman/appman.ui:68
+msgid "Company: {company}"
+msgstr ""
+
+#: src/user/programs/appman/appman.ui:94
+msgid "Size: {size}"
+msgstr ""
+
+#: src/user/programs/appman/appman.ui:150
+msgid "Type: {type}"
+msgstr ""
+
+#: src/user/programs/appman/appman.ui:160
+msgid "Launch"
+msgstr ""
+
+#: src/user/programs/appman/appman.ui:192
+msgid "Remove"
+msgstr ""
+
+#: src/user/programs/appman/appman.ui:210
+msgid "Install..."
+msgstr ""

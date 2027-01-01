@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "name": "sysmon",
+  "version": "1.0",
+  "title": "sysmon (terminal top)",
+  "title[hu]": "sysmon (terminálos top)",
+  "title[de]": "sysmon (Terminal-top)",
+  "title[fr]": "sysmon (top en terminal)",
+  "description": "A text-mode process monitor for the terminal, like top.",
+  "description[hu]": "Szöveges folyamatfigyelő a terminálhoz, mint a top.",
+  "description[de]": "Ein Prozessmonitor im Textmodus für das Terminal, wie top.",
+  "description[fr]": "Un moniteur de processus en mode texte pour le terminal, comme top.",
+  "company": "LeptOS project",
+  "type": "native-app",
+  "entry": {
+    "exec": "bin/sysmon",
+    "args": []
+  },
+  "files": [
+    { "path": "bin/sysmon", "mode": "0755", "uid": 0, "gid": 0 }
+  ],
+  "permissions": [],
+  "needs": []
+}

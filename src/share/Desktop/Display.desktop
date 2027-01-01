@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Display
+Name[hu]=Kijelző
+Name[de]=Anzeige
+Name[fr]=Affichage
+Exec=displayset
+Icon=display

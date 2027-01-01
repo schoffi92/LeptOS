@@ -1,0 +1,255 @@
+# LeptOS: German translation of the "filer" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2027-01-01 06:09+0100\n"
+"PO-Revision-Date: 2026-12-16 00:38+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/filer/fileops.c:223
+msgid "it is no longer there"
+msgstr "es ist nicht mehr da"
+
+#: src/user/apps/filer/fileops.c:225
+msgid "you may not do that"
+msgstr "das dürfen Sie nicht"
+
+#: src/user/apps/filer/fileops.c:226
+msgid "the disk is full"
+msgstr "der Datenträger ist voll"
+
+#: src/user/apps/filer/fileops.c:227
+msgid "the disk cannot be written to"
+msgstr "der Datenträger ist schreibgeschützt"
+
+#: src/user/apps/filer/fileops.c:228
+msgid "the name would be too long"
+msgstr "der Name würde zu lang"
+
+#: src/user/apps/filer/fileops.c:229
+msgid "a folder cannot go into itself"
+msgstr "ein Ordner kann nicht in sich selbst"
+
+#: src/user/apps/filer/fileops.c:230
+msgid "it is in use"
+msgstr "es wird gerade benutzt"
+
+#: src/user/apps/filer/fileops.c:232
+msgid "the disk reported an error"
+msgstr "der Datenträger meldete einen Fehler"
+
+#: src/user/apps/filer/filer.c:186
+#, c-format
+msgid ""
+"\n"
+"(and %d more)"
+msgid_plural ""
+"\n"
+"(and %d more)"
+msgstr[0] ""
+"\n"
+"(und %d weitere)"
+msgstr[1] ""
+"\n"
+"(und %d weitere)"
+
+#: src/user/apps/filer/filer.c:228
+msgid "That folder cannot be opened."
+msgstr "Dieser Ordner kann nicht geöffnet werden."
+
+#: src/user/apps/filer/filer.c:304
+msgid "Not everything could be moved to the trash."
+msgstr "Nicht alles konnte in den Papierkorb gelegt werden."
+
+#: src/user/apps/filer/filer.c:425
+msgid ""
+"That is too much for the clipboard: it holds 256 files or folders at once."
+msgstr ""
+"Das ist zu viel für die Zwischenablage: Sie fasst 256 Dateien oder Ordner "
+"auf einmal."
+
+#: src/user/apps/filer/filer.c:426
+msgid "There is no clipboard."
+msgstr "Es gibt keine Zwischenablage."
+
+#: src/user/apps/filer/filer.c:466
+msgid "Not everything could be copied."
+msgstr "Nicht alles konnte kopiert werden."
+
+#: src/user/apps/filer/filer.c:466
+msgid "Not everything could be moved."
+msgstr "Nicht alles konnte verschoben werden."
+
+#: src/user/apps/filer/filer.c:472
+msgid "Pasted text.txt"
+msgstr "Eingefügter Text.txt"
+
+#: src/user/apps/filer/filer.c:473
+msgid "Pasted picture.png"
+msgstr "Eingefügtes Bild.png"
+
+#: src/user/apps/filer/filer.c:473
+msgid "Pasted sound.wav"
+msgstr "Eingefügter Ton.wav"
+
+#: src/user/apps/filer/filer.c:499
+msgid "The clipboard could not be pasted."
+msgstr "Die Zwischenablage konnte nicht eingefügt werden."
+
+#: src/user/apps/filer/filer.c:565
+msgid "The USB stick can be pulled out."
+msgstr "Der USB-Stick kann abgezogen werden."
+
+#: src/user/apps/filer/filer.c:565
+msgid "The disc can be taken out."
+msgstr "Die Disc kann entnommen werden."
+
+#: src/user/apps/filer/filer.c:568
+msgid ""
+"Files on the disc are open: close the programs using them, then eject it "
+"again."
+msgstr ""
+"Auf der Disc sind Dateien geöffnet: Schließen Sie die Programme, die sie "
+"verwenden, und werfen Sie sie dann erneut aus."
+
+#: src/user/apps/filer/filer.c:569
+msgid "Only the user at the screen may eject the disc."
+msgstr "Nur der Benutzer am Bildschirm darf die Disc auswerfen."
+
+#: src/user/apps/filer/filer.c:570
+msgid "The disc could not be ejected."
+msgstr "Die Disc konnte nicht ausgeworfen werden."
+
+#: src/user/apps/filer/filer.c:572
+msgid ""
+"Files on the USB stick are open: close the programs using them, then eject "
+"it again."
+msgstr ""
+"Auf dem USB-Stick sind Dateien geöffnet: Schließen Sie die Programme, die "
+"sie verwenden, und werfen Sie ihn dann erneut aus."
+
+#: src/user/apps/filer/filer.c:573
+msgid "Only the user at the screen may eject the USB stick."
+msgstr "Nur der Benutzer am Bildschirm darf den USB-Stick auswerfen."
+
+#: src/user/apps/filer/filer.c:574
+msgid "The USB stick could not be ejected."
+msgstr "Der USB-Stick konnte nicht ausgeworfen werden."
+
+#: src/user/apps/filer/filer.c:599
+#, c-format
+msgid "This folder cannot be read: %s"
+msgstr "Dieser Ordner kann nicht gelesen werden: %s"
+
+#: src/user/apps/filer/filer.c:611
+#, c-format
+msgid "%d selected"
+msgid_plural "%d selected"
+msgstr[0] "%d ausgewählt"
+msgstr[1] "%d ausgewählt"
+
+#: src/user/apps/filer/filer.c:618
+#, c-format
+msgid "%s%s   directory"
+msgstr "%s%s   Ordner"
+
+#: src/user/apps/filer/filer.c:619
+msgid " (up)"
+msgstr " (hoch)"
+
+#: src/user/apps/filer/filer.c:626
+msgid "empty"
+msgstr "leer"
+
+#: src/user/apps/filer/filer.c:758 src/user/apps/filer/filer.c:836
+msgid "New file"
+msgstr "Neue Datei"
+
+#: src/user/apps/filer/filer.c:758 src/user/apps/filer/filer.c:837
+msgid "New folder"
+msgstr "Neuer Ordner"
+
+#: src/user/apps/filer/filer.c:762
+msgid "A name cannot hold a '/'."
+msgstr "Ein Name darf kein '/' enthalten."
+
+#: src/user/apps/filer/filer.c:776
+msgid "It could not be made."
+msgstr "Es konnte nicht angelegt werden."
+
+#: src/user/apps/filer/filer.c:838
+msgid "Paste"
+msgstr "Einfügen"
+
+#: src/user/apps/filer/filer.c:839
+msgid "Show hidden files"
+msgstr "Versteckte Dateien zeigen"
+
+#: src/user/apps/filer/filer.c:843 src/user/apps/filer/filer.c:858
+#: src/user/apps/filer/filer.c:871 src/user/apps/filer/filer.c:878
+msgid "Properties"
+msgstr "Eigenschaften"
+
+#: src/user/apps/filer/filer.c:846 src/user/apps/filer/filer.c:865
+msgid "Eject"
+msgstr "Auswerfen"
+
+#: src/user/apps/filer/filer.c:848 src/user/apps/filer/filer.c:855
+#: src/user/apps/filer/filer.c:866 src/user/apps/filer/filer.c:875
+msgid "Cut"
+msgstr "Ausschneiden"
+
+#: src/user/apps/filer/filer.c:849 src/user/apps/filer/filer.c:856
+#: src/user/apps/filer/filer.c:867 src/user/apps/filer/filer.c:876
+msgid "Copy"
+msgstr "Kopieren"
+
+#: src/user/apps/filer/filer.c:850 src/user/apps/filer/filer.c:857
+#: src/user/apps/filer/filer.c:870 src/user/apps/filer/filer.c:877
+msgid "Delete"
+msgstr "Löschen"
+
+#: src/user/apps/filer/filer.c:852 src/user/apps/filer/filer.c:863
+#: src/user/apps/filer/filer.c:873
+msgid "Open"
+msgstr "Öffnen"
+
+#: src/user/apps/filer/filer.c:854
+msgid "Execute"
+msgstr "Ausführen"
+
+#: src/user/apps/filer/filer.c:868
+msgid "Paste into"
+msgstr "Hineinfügen"
+
+#: src/user/apps/filer/filer.c:874
+msgid "Open with..."
+msgstr "Öffnen mit..."
+
+#: src/user/apps/filer/filer.c:1111
+msgid "Files"
+msgstr "Dateien"
+
+#: src/user/apps/filer/filer.c:1125
+msgid "Name"
+msgstr "Name"
+
+#: src/user/apps/filer/filer.c:1126
+msgid "Size"
+msgstr "Größe"
+
+#: src/user/apps/filer/filer.c:1127
+msgid "Modified"
+msgstr "Geändert"
+
+#~ msgid "Enter = create   Esc = cancel"
+#~ msgstr "Enter = anlegen   Esc = abbrechen"

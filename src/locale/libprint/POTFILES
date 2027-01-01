@@ -1,0 +1,6 @@
+# The sources of the "libprint" domain (mk/locale.mk): the library, and printd.
+src/user/lib/print/ask.c
+src/user/lib/print/dialog.c
+src/user/lib/print/ipp.c
+src/user/lib/print/job.c
+src/user/apps/printd/printd.c

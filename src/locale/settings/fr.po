@@ -1,0 +1,189 @@
+# LeptOS: French translation of the "settings" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 22:03+0100\n"
+"PO-Revision-Date: 2026-12-18 04:30+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/user/apps/settings/settings.c:49
+msgid "Appearance"
+msgstr "Apparence"
+
+#: src/user/apps/settings/settings.c:50
+msgid "The theme, colours and font of the desktop, and the language."
+msgstr "Le thème, les couleurs et la police du bureau, et la langue."
+
+#: src/user/apps/settings/settings.c:51
+msgid "Display"
+msgstr "Affichage"
+
+#: src/user/apps/settings/settings.c:52
+msgid ""
+"The screen's resolution, and how soon the screen locks when you are away."
+msgstr ""
+"La résolution de l'écran, et le délai avant son verrouillage en votre "
+"absence."
+
+#: src/user/apps/settings/settings.c:53
+msgid "Keyboard and Mouse"
+msgstr "Clavier et souris"
+
+#: src/user/apps/settings/settings.c:54
+msgid "The keyboard layout, the mouse's speed and its primary button."
+msgstr ""
+"La disposition du clavier, la vitesse de la souris et son bouton principal."
+
+#: src/user/apps/settings/settings.c:55
+msgid "Game Controllers"
+msgstr "Manettes de jeu"
+
+#: src/user/apps/settings/settings.c:56
+msgid ""
+"Game pads: a live test, dead zones, calibration, the buttons' layout, rumble."
+msgstr ""
+"Manettes : un test en direct, zones mortes, calibrage, la disposition des "
+"boutons, vibration."
+
+#: src/user/apps/settings/settings.c:57
+msgid "Sound"
+msgstr "Son"
+
+#: src/user/apps/settings/settings.c:58
+msgid "The volume of the whole system and of each app."
+msgstr "Le volume de tout le système et de chaque application."
+
+#: src/user/apps/settings/settings.c:59
+msgid "Sound Links"
+msgstr "Liens sonores"
+
+#: src/user/apps/settings/settings.c:60
+msgid ""
+"Which sound goes where: programs, effects, the microphone and the speakers."
+msgstr "Quel son va où : programmes, effets, microphone et haut-parleurs."
+
+#: src/user/apps/settings/settings.c:61
+msgid "Network"
+msgstr "Réseau"
+
+#: src/user/apps/settings/settings.c:62
+msgid "The network connection: its address, and DHCP or a fixed address."
+msgstr "La connexion réseau : son adresse, et DHCP ou une adresse fixe."
+
+#: src/user/apps/settings/settings.c:63
+msgid "Date and Time"
+msgstr "Date et heure"
+
+#: src/user/apps/settings/settings.c:64
+msgid "The time zone, the clock's format, and setting the time."
+msgstr "Le fuseau horaire, le format de l'horloge et le réglage de l'heure."
+
+#: src/user/apps/settings/settings.c:65
+msgid "Printers"
+msgstr "Imprimantes"
+
+#: src/user/apps/settings/settings.c:66
+msgid "The printers on your network, the usual one, a test page, and the jobs."
+msgstr "Les imprimantes de votre réseau, l'habituelle, une page de test et les travaux."
+
+#: src/user/apps/settings/settings.c:67
+msgid "Users"
+msgstr "Utilisateurs"
+
+#: src/user/apps/settings/settings.c:68
+msgid "The people who use this computer: their accounts and passwords."
+msgstr ""
+"Les personnes qui utilisent cet ordinateur : leurs comptes et mots de passe."
+
+#: src/user/apps/settings/settings.c:69
+msgid "Disks"
+msgstr "Disques"
+
+#: src/user/apps/settings/settings.c:70
+msgid "Disks and partitions: new partitions, formatting, mounting."
+msgstr "Disques et partitions : nouvelles partitions, formatage, montage."
+
+#: src/user/apps/settings/settings.c:71
+msgid "Daemons"
+msgstr "Démons"
+
+#: src/user/apps/settings/settings.c:72
+msgid ""
+"The system's daemons: start, stop, pause them, whether they start at boot, "
+"their logs."
+msgstr ""
+"Les démons du système : les démarrer, les arrêter, les mettre en pause, "
+"s'ils démarrent avec le système, leurs journaux."
+
+#: src/user/apps/settings/settings.c:73
+msgid "Firewall"
+msgstr "Pare-feu"
+
+#: src/user/apps/settings/settings.c:74
+msgid ""
+"Which connections may come in and go out: on or off, the rules, recent "
+"blocks."
+msgstr ""
+"Quelles connexions peuvent entrer et sortir : activé ou non, les règles, les "
+"blocages récents."
+
+#: src/user/apps/settings/settings.c:75
+msgid "Apps"
+msgstr "Applications"
+
+#: src/user/apps/settings/settings.c:76
+msgid "The installed apps: start, install and remove them."
+msgstr ""
+"Les applications installées : les lancer, les installer et les supprimer."
+
+#: src/user/apps/settings/settings.c:77
+msgid "System Update"
+msgstr "Mise à jour du système"
+
+#: src/user/apps/settings/settings.c:78
+msgid ""
+"System patches: apply one, undo the last, and the keys they are signed with."
+msgstr ""
+"Correctifs système : en appliquer un, annuler le dernier, et les clés qui "
+"les signent."
+
+#: src/user/apps/settings/settings.c:79
+msgid "Hardware Report"
+msgstr "Rapport matériel"
+
+#: src/user/apps/settings/settings.c:80
+msgid ""
+"A report on this computer's hardware, onto a USB stick: for when LeptOS does "
+"not work well on it."
+msgstr ""
+"Un rapport sur le matériel de cet ordinateur, sur une clé USB : pour quand "
+"LeptOS y fonctionne mal."
+
+#: src/user/apps/settings/settings.c:143
+msgid "(no settings panels)"
+msgstr "(aucun panneau de réglages)"
+
+#: src/user/apps/settings/settings.c:156
+#, c-format
+msgid "Could not start %s: %s."
+msgstr "Impossible de lancer %s : %s."
+
+#: src/user/apps/settings/settings.c:172
+msgid "Settings: too many panels for its window."
+msgstr "Réglages : trop de panneaux pour la fenêtre."
+
+#: src/user/apps/settings/settings.ui:14
+msgid "Settings"
+msgstr "Réglages"
+
+#: src/user/apps/settings/settings.ui:112
+msgid "Open"
+msgstr "Ouvrir"

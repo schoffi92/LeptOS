@@ -1,0 +1,12 @@
+# /etc/os-release - which operating system this is (the os-release format
+# of freedesktop.org, as on Ubuntu): KEY=value lines, quotes around values
+# with spaces. Programs read it instead of guessing from other files.
+#
+# Versions count by year: 2027.1 is the first of 2027. Each release has a
+# hare-themed codename; ID and VERSION_CODENAME are lowercase, for scripts.
+PRETTY_NAME="LeptOS 2027.1 (Whisker)"
+NAME="LeptOS"
+VERSION_ID="2027.1"
+VERSION="2027.1 (Whisker)"
+VERSION_CODENAME=whisker
+ID=lept

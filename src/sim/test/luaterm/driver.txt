@@ -1,0 +1,12 @@
+# simdriver's script for luaterm (main.lua): a line, then a key.
+rm /tmp/luaterm.out
+rm /tmp/luaterm.key
+wait
+type jack
+key enter
+sleep 800
+file /tmp/luaterm.out true size JACK
+shot term
+type x
+sleep 500
+file /tmp/luaterm.key x

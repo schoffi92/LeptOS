@@ -1,0 +1,123 @@
+# LeptOS: French translation of the "archives" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-17 20:22+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/packs/archives/archives.lua:259
+msgid "Give the archive a name ending in .zip, .tar.gz, .tgz or .tar"
+msgstr "Le nom de l'archive doit finir par .zip, .tar.gz, .tgz ou .tar"
+
+#: src/packs/archives/archives.lua:313
+msgid "not an archive, or damaged"
+msgstr "pas une archive, ou endommagée"
+
+#: src/packs/archives/archives.lua:322
+#, lua-format
+msgid "%d files, %s unpacked"
+msgstr "%d fichiers, %s une fois extraits"
+
+#: src/packs/archives/archives.lua:357
+msgid "Open..."
+msgstr "Ouvrir..."
+
+#: src/packs/archives/archives.lua:358
+msgid "Extract all"
+msgstr "Tout extraire"
+
+#: src/packs/archives/archives.lua:359
+msgid "Extract"
+msgstr "Extraire"
+
+#: src/packs/archives/archives.lua:360
+msgid "New..."
+msgstr "Nouveau..."
+
+#: src/packs/archives/archives.lua:390
+msgid "Name"
+msgstr "Nom"
+
+#: src/packs/archives/archives.lua:391
+msgid "Size"
+msgstr "Taille"
+
+#: src/packs/archives/archives.lua:392
+msgid "Modified"
+msgstr "Modifié"
+
+#: src/packs/archives/archives.lua:420
+msgid "Open an archive: zip, tar, tar.gz or gz"
+msgstr "Ouvrez une archive : zip, tar, tar.gz ou gz"
+
+#: src/packs/archives/archives.lua:471
+#, lua-format
+msgid ""
+"%d of these files are already in %s.\n"
+"Replace them?"
+msgstr ""
+"%d de ces fichiers sont déjà dans %s.\n"
+"Les remplacer ?"
+
+#: src/packs/archives/archives.lua:474 src/packs/archives/archives.lua:490
+msgid "Extracting..."
+msgstr "Extraction..."
+
+#: src/packs/archives/archives.lua:477
+#, lua-format
+msgid "Extracted to %s"
+msgstr "Extrait dans %s"
+
+#: src/packs/archives/archives.lua:479
+msgid "Extracting failed"
+msgstr "L'extraction a échoué"
+
+#: src/packs/archives/archives.lua:480
+#, lua-format
+msgid ""
+"Not everything could be extracted:\n"
+"%s"
+msgstr ""
+"Tout n'a pas pu être extrait :\n"
+"%s"
+
+#: src/packs/archives/archives.lua:496
+#, lua-format
+msgid ""
+"%s could not be extracted:\n"
+"%s"
+msgstr ""
+"%s n'a pas pu être extrait :\n"
+"%s"
+
+#: src/packs/archives/archives.lua:512
+#, lua-format
+msgid "%s is already there. Replace it?"
+msgstr "%s existe déjà. Le remplacer ?"
+
+#: src/packs/archives/archives.lua:515
+msgid "Packing..."
+msgstr "Compression..."
+
+#: src/packs/archives/archives.lua:518 src/packs/archives/archives.lua:767
+#, lua-format
+msgid ""
+"%s could not be made:\n"
+"%s"
+msgstr ""
+"%s n'a pas pu être créé :\n"
+"%s"
+
+#: src/packs/archives/archives.lua:637
+msgid "Archives"
+msgstr "Archives"

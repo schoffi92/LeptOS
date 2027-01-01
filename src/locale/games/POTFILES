@@ -1,0 +1,4 @@
+# The sources of the "games" domain (mk/locale.mk).
+src/user/apps/games/games.c
+src/user/apps/games/couch.c
+src/user/apps/games/postdlg.c

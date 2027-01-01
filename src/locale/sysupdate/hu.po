@@ -1,0 +1,274 @@
+# LeptOS: Hungarian translation of the "sysupdate" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 16:21+0100\n"
+"PO-Revision-Date: 2026-12-17 12:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/programs/sysupdate/sysupdate.c:300
+msgid "No sudo service or terminal service."
+msgstr "Nincs sudo szolgáltatás vagy terminálszolgáltatás."
+
+#: src/user/programs/sysupdate/sysupdate.c:306
+msgid "Asking for your password..."
+msgstr "A jelszavadat kérem..."
+
+#: src/user/programs/sysupdate/sysupdate.c:313
+msgid "The sudo service failed."
+msgstr "A sudo szolgáltatás hibát jelzett."
+
+#: src/user/programs/sysupdate/sysupdate.c:314
+msgid "Only members of wheel may change the system."
+msgstr "Csak a wheel csoport tagjai módosíthatják a rendszert."
+
+#: src/user/programs/sysupdate/sysupdate.c:315
+msgid "Wrong password."
+msgstr "Hibás jelszó."
+
+#: src/user/programs/sysupdate/sysupdate.c:316
+msgid "Cancelled."
+msgstr "Megszakítva."
+
+#: src/user/programs/sysupdate/sysupdate.c:317
+#: src/user/programs/sysupdate/sysupdate.c:432
+msgid "lpatch could not be started."
+msgstr "Az lpatch nem indítható."
+
+#: src/user/programs/sysupdate/sysupdate.c:333
+msgid "Applying the patch. Do not switch the computer off."
+msgstr "A javítás telepítése folyik. Ne kapcsold ki a számítógépet."
+
+#: src/user/programs/sysupdate/sysupdate.c:334
+msgid "Undoing the last patch. Do not switch the computer off."
+msgstr "Az utolsó javítás visszavonása folyik. Ne kapcsold ki a számítógépet."
+
+#: src/user/programs/sysupdate/sysupdate.c:335
+msgid "Working..."
+msgstr "Dolgozom..."
+
+#: src/user/programs/sysupdate/sysupdate.c:391
+msgid "The Software Center could not be started."
+msgstr "A Szoftverközpont nem indítható el."
+
+#: src/user/programs/sysupdate/sysupdate.c:434
+msgid "Checking the patch..."
+msgstr "A javítás ellenőrzése..."
+
+#: src/user/programs/sysupdate/sysupdate.c:456
+msgid "The patch is damaged: its contents do not match its checksums."
+msgstr "A javítás sérült: a tartalma nem egyezik az ellenőrzőösszegekkel."
+
+#: src/user/programs/sysupdate/sysupdate.c:457
+msgid "The patch is not signed."
+msgstr "A javítás nincs aláírva."
+
+#: src/user/programs/sysupdate/sysupdate.c:458
+msgid "The patch is signed by a key this system does not trust (see Keys)."
+msgstr ""
+"A javítást olyan kulcs írta alá, amelyben ez a rendszer nem bízik (lásd "
+"Kulcsok)."
+
+#: src/user/programs/sysupdate/sysupdate.c:459
+msgid "The patch's signature does not match: it was changed after signing."
+msgstr "A javítás aláírása nem egyezik: aláírás után módosították."
+
+#: src/user/programs/sysupdate/sysupdate.c:460
+msgid "The signature is for another patch."
+msgstr "Az aláírás egy másik javításhoz tartozik."
+
+#: src/user/programs/sysupdate/sysupdate.c:461
+#: src/user/programs/sysupdate/sysupdate.c:511
+msgid "This patch is for another version of LeptOS."
+msgstr "Ez a javítás a LeptOS egy másik verziójához készült."
+
+#: src/user/programs/sysupdate/sysupdate.c:462
+msgid "Files it would change were changed on this system."
+msgstr "Az általa módosítandó fájlokat ezen a rendszeren már megváltoztatták."
+
+#: src/user/programs/sysupdate/sysupdate.c:463
+msgid "Only root may do that."
+msgstr "Ezt csak a root teheti meg."
+
+#: src/user/programs/sysupdate/sysupdate.c:464
+msgid "There is not enough room on the disk."
+msgstr "Nincs elég hely a lemezen."
+
+#: src/user/programs/sysupdate/sysupdate.c:465
+msgid "This system cannot take it: it does not start from an installed disk."
+msgstr "Ez a rendszer nem fogadhatja: nem telepített lemezről indul."
+
+#: src/user/programs/sysupdate/sysupdate.c:466
+msgid "lpatch could not do it (see above)."
+msgstr "Az lpatch nem tudta elvégezni (lásd fent)."
+
+#: src/user/programs/sysupdate/sysupdate.c:509
+msgid "lpatch did not say what the patch is."
+msgstr "Az lpatch nem mondta meg, mi ez a javítás."
+
+#: src/user/programs/sysupdate/sysupdate.c:513
+msgid "Signed by a trusted key. Apply it when you are ready."
+msgstr "Megbízható kulccsal aláírva. Telepítsd, amikor készen állsz."
+
+#: src/user/programs/sysupdate/sysupdate.c:519
+msgid "Restart now?"
+msgstr "Újraindítod most?"
+
+#: src/user/programs/sysupdate/sysupdate.c:527
+msgid "The restart was refused. Restart from the desktop's menu."
+msgstr "Az újraindítást elutasították. Indítsd újra az asztal menüjéből."
+
+#: src/user/programs/sysupdate/sysupdate.c:562
+msgid "It did not finish (see above)."
+msgstr "Nem fejeződött be (lásd fent)."
+
+#: src/user/programs/sysupdate/sysupdate.c:564
+msgid "The last patch is undone."
+msgstr "Az utolsó javítás visszavonva."
+
+#: src/user/programs/sysupdate/sysupdate.c:564
+msgid "The patch is applied."
+msgstr "A javítás telepítve."
+
+#: src/user/programs/sysupdate/sysupdate.c:606
+#, c-format
+msgid "Apply %s? LeptOS %s becomes %s. It can be undone later (History)."
+msgstr ""
+"Telepíted: %s? A LeptOS %s ebből %s lesz. Később visszavonható (Előzmények)."
+
+#: src/user/programs/sysupdate/sysupdate.c:619
+msgid "Undo the last patch? Its files are put back as they were before it."
+msgstr ""
+"Visszavonod az utolsó javítást? A fájljai visszaállnak a korábbi állapotukra."
+
+#: src/user/programs/sysupdate/sysupdate.c:639
+#, c-format
+msgid "Stop trusting %s? Patches signed with it will be refused."
+msgstr ""
+"Nem bízol tovább ebben: %s? Az ezzel aláírt javítások elutasításra kerülnek."
+
+#: src/user/programs/sysupdate/sysupdate.c:740
+msgid "Open a patch (.lpatch) to see what it changes."
+msgstr "Nyiss meg egy javítást (.lpatch), hogy lásd, mit módosít."
+
+#: src/user/programs/sysupdate/sysupdate.c:741
+msgid "Patches come signed: only those signed with a trusted key are taken."
+msgstr ""
+"A javítások aláírva érkeznek: csak a megbízható kulccsal aláírtakat fogadja "
+"el."
+
+#: src/user/programs/sysupdate/sysupdate.c:742
+msgid "Files opens .lpatch files here too."
+msgstr "A Fájlok is ide nyitja a .lpatch fájlokat."
+
+#: src/user/programs/sysupdate/sysupdate.c:755
+msgid "Version:"
+msgstr "Verzió:"
+
+#: src/user/programs/sysupdate/sysupdate.c:756
+msgid "This system:"
+msgstr "Ez a rendszer:"
+
+#: src/user/programs/sysupdate/sysupdate.c:757
+msgid "Signed by key:"
+msgstr "Aláíró kulcs:"
+
+#: src/user/programs/sysupdate/sysupdate.c:760
+#, c-format
+msgid "%ld files (%s), %ld boot modules"
+msgstr "%ld fájl (%s), %ld rendszerindító modul"
+
+#: src/user/programs/sysupdate/sysupdate.c:762
+#, c-format
+msgid "%ld files (%s)"
+msgstr "%ld fájl (%s)"
+
+#: src/user/programs/sysupdate/sysupdate.c:763
+msgid "Changes:"
+msgstr "Módosít:"
+
+#: src/user/programs/sysupdate/sysupdate.c:764
+msgid "Restart:"
+msgstr "Újraindítás:"
+
+#: src/user/programs/sysupdate/sysupdate.c:764
+msgid "needed afterwards"
+msgstr "utána szükséges"
+
+#: src/user/programs/sysupdate/sysupdate.c:764
+msgid "not needed"
+msgstr "nem szükséges"
+
+#: src/user/programs/sysupdate/sysupdate.c:778
+msgid "Patches applied on this system, newest first:"
+msgstr "Ezen a rendszeren telepített javítások, a legújabb elöl:"
+
+#: src/user/programs/sysupdate/sysupdate.c:783
+msgid "None yet."
+msgstr "Még egy sincs."
+
+#: src/user/programs/sysupdate/sysupdate.c:793
+msgid "Patches must be signed with one of these keys:"
+msgstr "A javításokat ezek egyikével kell aláírni:"
+
+#: src/user/programs/sysupdate/sysupdate.c:800
+msgid "None: no patch can be applied."
+msgstr "Egy sincs: semmilyen javítás nem telepíthető."
+
+#: src/user/programs/sysupdate/sysupdate.c:821
+#: src/user/programs/sysupdate/sysupdate.c:932
+msgid "System Update"
+msgstr "Rendszerfrissítés"
+
+#: src/user/programs/sysupdate/sysupdate.c:822
+msgid "Signed patches take LeptOS from one version to the next."
+msgstr "Aláírt javítások viszik a LeptOS-t egyik verzióról a következőre."
+
+#: src/user/programs/sysupdate/sysupdate.c:826
+msgid "Update"
+msgstr "Frissítés"
+
+#: src/user/programs/sysupdate/sysupdate.c:827
+msgid "History"
+msgstr "Előzmények"
+
+#: src/user/programs/sysupdate/sysupdate.c:828
+msgid "Keys"
+msgstr "Kulcsok"
+
+#: src/user/programs/sysupdate/sysupdate.c:853
+msgid "Close"
+msgstr "Bezárás"
+
+#: src/user/programs/sysupdate/sysupdate.c:857
+msgid "Apply"
+msgstr "Telepítés"
+
+#: src/user/programs/sysupdate/sysupdate.c:860
+msgid "Open patch..."
+msgstr "Javítás megnyitása..."
+
+#: src/user/programs/sysupdate/sysupdate.c:862
+msgid "Software Center"
+msgstr "Szoftverközpont"
+
+#: src/user/programs/sysupdate/sysupdate.c:865
+msgid "Undo last patch"
+msgstr "Utolsó visszavonása"
+
+#: src/user/programs/sysupdate/sysupdate.c:868
+msgid "Remove"
+msgstr "Eltávolítás"
+
+#: src/user/programs/sysupdate/sysupdate.c:871
+msgid "Add key..."
+msgstr "Kulcs hozzáadása..."

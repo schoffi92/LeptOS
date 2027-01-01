@@ -1,0 +1,208 @@
+# LeptOS: Hungarian translation of the "installer" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 16:21+0100\n"
+"PO-Revision-Date: 2026-12-16 00:07+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/programs/installer/installer.c:255
+msgid "No disks found."
+msgstr "Nem található lemez."
+
+#: src/user/programs/installer/installer.c:255
+msgid "Pick the disk to install on."
+msgstr "Válassza ki a lemezt, amelyre telepít."
+
+#: src/user/programs/installer/installer.c:264
+msgid "Installed. Remove the ISO or USB stick, then restart."
+msgstr "Telepítve. Vegye ki az ISO-t vagy a pendrive-ot, majd indítsa újra."
+
+#: src/user/programs/installer/installer.c:265
+msgid "The installation did not finish (see above)."
+msgstr "A telepítés nem fejeződött be (lásd fent)."
+
+#: src/user/programs/installer/installer.c:285
+msgid "No sudo service or terminal service."
+msgstr "Nincs sudo- vagy terminálszolgáltatás."
+
+#: src/user/programs/installer/installer.c:300
+msgid "Asking for your password..."
+msgstr "A jelszavát kérjük..."
+
+#: src/user/programs/installer/installer.c:307
+msgid "The sudo service failed."
+msgstr "A sudo szolgáltatás hibát jelzett."
+
+#: src/user/programs/installer/installer.c:308
+msgid "Only members of wheel may install."
+msgstr "Csak a wheel csoport tagjai telepíthetnek."
+
+#: src/user/programs/installer/installer.c:309
+msgid "Wrong password."
+msgstr "Hibás jelszó."
+
+#: src/user/programs/installer/installer.c:310
+msgid "Cancelled."
+msgstr "Megszakítva."
+
+#: src/user/programs/installer/installer.c:311
+msgid "leptinstall could not be started."
+msgstr "A leptinstall nem indítható."
+
+#: src/user/programs/installer/installer.c:331
+msgid "Reading the disks..."
+msgstr "A lemezek beolvasása..."
+
+#: src/user/programs/installer/installer.c:332
+msgid "Installing. Do not switch the computer off."
+msgstr "Telepítés. Ne kapcsolja ki a számítógépet."
+
+#: src/user/programs/installer/installer.c:393
+msgid "The computer's name:"
+msgstr "A számítógép neve:"
+
+#: src/user/programs/installer/installer.c:399
+msgid ""
+"The computer's name can have letters, digits and hyphens, at most 63, and no "
+"hyphen at either end."
+msgstr ""
+"A számítógép neve betűkből, számjegyekből és kötőjelekből állhat, legfeljebb "
+"63 lehet, és egyik végén sem állhat kötőjel."
+
+#: src/user/programs/installer/installer.c:414
+#, c-format
+msgid ""
+"Install LeptOS on %s? Its boot partition is written anew; the files on the "
+"disk are kept."
+msgstr ""
+"Telepíti a LeptOS-t erre: %s? A rendszerindító partíció újraíródik; a "
+"lemezen lévő fájlok megmaradnak."
+
+#: src/user/programs/installer/installer.c:422
+msgid "In use: restart with \"LeptOS from RAM, disks untouched\"."
+msgstr ""
+"Használatban: indítsa újra a „LeptOS from RAM, disks untouched” bejegyzéssel."
+
+#: src/user/programs/installer/installer.c:428
+#, c-format
+msgid "Type %lu to erase %s:"
+msgstr "Írja be: %lu, a(z) %s törléséhez:"
+
+#: src/user/programs/installer/installer.c:440
+#, c-format
+msgid "That is not %s's size: nothing was done."
+msgstr "Ez nem a(z) %s mérete: semmi sem történt."
+
+#: src/user/programs/installer/installer.c:491
+msgid "Apps to install (click to leave one out):"
+msgstr "Telepítendő alkalmazások (kattintással kihagyható):"
+
+#: src/user/programs/installer/installer.c:534
+#, c-format
+msgid "%d of %d apps, %s"
+msgstr "%d / %d alkalmazás, %s"
+
+#: src/user/programs/installer/installer.c:541
+#: src/user/programs/installer/installer.c:550
+msgid "ERASED: everything on it is lost, then LeptOS is copied onto it."
+msgstr "TÖRLŐDIK: minden elvész róla, majd a LeptOS rámásolódik."
+
+#: src/user/programs/installer/installer.c:543
+msgid "LeptOS is on it (MBR, BIOS only): it is updated; files stay."
+msgstr "Rajta van a LeptOS (MBR, csak BIOS): frissül; a fájlok maradnak."
+
+#: src/user/programs/installer/installer.c:545
+msgid "LeptOS is on it: its boot partition and GRUB are written; files stay."
+msgstr ""
+"Rajta van a LeptOS: a rendszerindító partíció és a GRUB íródik; a fájlok "
+"maradnak."
+
+#: src/user/programs/installer/installer.c:547
+msgid ""
+"The running system uses it: restart \"from RAM, disks untouched\" first."
+msgstr ""
+"A futó rendszer használja: előbb indítsa újra „from RAM, disks untouched” "
+"módban."
+
+#: src/user/programs/installer/installer.c:549
+msgid "It is blank: it is laid out and LeptOS copied onto it."
+msgstr "Üres: felosztásra kerül, és a LeptOS rámásolódik."
+
+#: src/user/programs/installer/installer.c:558
+#: src/user/programs/installer/installer.c:710
+msgid "Install LeptOS"
+msgstr "A LeptOS telepítése"
+
+#: src/user/programs/installer/installer.c:559
+msgid "Copies this system to a disk, so the computer starts it alone."
+msgstr "Lemezre másolja ezt a rendszert, hogy a számítógép önállóan indítsa."
+
+#: src/user/programs/installer/installer.c:565
+msgid "Reading the disks needs your password (sudo)."
+msgstr "A lemezek beolvasásához a jelszava kell (sudo)."
+
+#: src/user/programs/installer/installer.c:566
+msgid "Booted from the ISO, a blank disk is laid out already;"
+msgstr "Az ISO-ról indítva az üres lemez már fel van osztva;"
+
+#: src/user/programs/installer/installer.c:567
+msgid "installing then adds what starts it (GRUB)."
+msgstr "a telepítés ehhez adja hozzá az indítót (GRUB)."
+
+#: src/user/programs/installer/installer.c:568
+msgid "The disk starts with UEFI or with a BIOS (legacy, CSM)."
+msgstr "A lemez UEFI-vel és BIOS-szal (legacy, CSM) is elindul."
+
+#: src/user/programs/installer/installer.c:569
+msgid "With UEFI, turn Secure Boot off in the firmware setup:"
+msgstr "UEFI esetén kapcsolja ki a Secure Bootot a firmware beállításaiban:"
+
+#: src/user/programs/installer/installer.c:570
+msgid "LeptOS is not signed, and the firmware would refuse it."
+msgstr "a LeptOS nincs aláírva, és a firmware elutasítaná."
+
+#: src/user/programs/installer/installer.c:583
+msgid " (in use)"
+msgstr " (használatban)"
+
+#: src/user/programs/installer/installer.c:592
+msgid "Erase it and install fresh (files, apps and accounts on it are lost)"
+msgstr "Törlés és új telepítés (fájlok, alkalmazások, fiókok elvesznek róla)"
+
+#: src/user/programs/installer/installer.c:604
+msgid "Computer name:"
+msgstr "Számítógép neve:"
+
+#: src/user/programs/installer/installer.c:614
+msgid "click to change"
+msgstr "kattintson a módosításhoz"
+
+#: src/user/programs/installer/installer.c:619
+msgid "stays as it is on that disk"
+msgstr "azon a lemezen marad, ami volt"
+
+#: src/user/programs/installer/installer.c:634
+msgid "The first start then asks for your name and a password."
+msgstr "Az első indulás kéri majd a nevét és egy jelszót."
+
+#: src/user/programs/installer/installer.c:643
+msgid "Find disks"
+msgstr "Lemezek keresése"
+
+#: src/user/programs/installer/installer.c:645
+msgid "Install"
+msgstr "Telepítés"
+
+#: src/user/programs/installer/installer.c:647
+msgid "Close"
+msgstr "Bezárás"

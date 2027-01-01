@@ -1,0 +1,2 @@
+# The sources of the "volumemixerdlg" domain (mk/locale.mk).
+src/user/programs/volumemixerdlg/volumemixerdlg.c

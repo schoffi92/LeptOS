@@ -1,0 +1,578 @@
+# LeptOS: German translation of the "fwset" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-30 17:45+0100\n"
+"PO-Revision-Date: 2026-12-26 06:00+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/user/apps/fwset/blocks.ui:7
+msgid "Recent blocks"
+msgstr "Zuletzt blockiert"
+
+#: src/user/apps/fwset/fwset.c:43 src/user/apps/fwset/fwset.c:109
+#: src/user/apps/fwset/fwset.ui:33 src/user/apps/fwset/fwset.ui:43
+#: src/user/apps/fwset/rule.ui:19
+msgid "Allow"
+msgstr "Erlauben"
+
+#: src/user/apps/fwset/fwset.c:43 src/user/apps/fwset/fwset.ui:34
+#: src/user/apps/fwset/fwset.ui:44 src/user/apps/fwset/rule.ui:20
+msgid "Drop (silently)"
+msgstr "Verwerfen (still)"
+
+#: src/user/apps/fwset/fwset.c:43 src/user/apps/fwset/fwset.ui:35
+#: src/user/apps/fwset/fwset.ui:45 src/user/apps/fwset/rule.ui:21
+msgid "Reject (refuse)"
+msgstr "Ablehnen (zurückweisen)"
+
+#: src/user/apps/fwset/fwset.c:44 src/user/apps/fwset/rule.ui:29
+msgid "Coming in, from outside"
+msgstr "Eingehend, von außen"
+
+#: src/user/apps/fwset/fwset.c:44 src/user/apps/fwset/rule.ui:30
+msgid "Going out, from this computer"
+msgstr "Ausgehend, von diesem Computer"
+
+#: src/user/apps/fwset/fwset.c:45 src/user/apps/fwset/fwset.c:48
+#: src/user/apps/fwset/rule.ui:38 src/user/apps/fwset/rule.ui:67
+msgid "Any"
+msgstr "Beliebig"
+
+#: src/user/apps/fwset/fwset.c:48 src/user/apps/fwset/rule.ui:69
+msgid "Echo reply"
+msgstr "Echo-Antwort"
+
+#: src/user/apps/fwset/fwset.c:48 src/user/apps/fwset/rule.ui:68
+msgid "Echo request (ping)"
+msgstr "Echo-Anfrage (Ping)"
+
+#: src/user/apps/fwset/fwset.c:48 src/user/apps/fwset/rule.ui:71
+msgid "Time exceeded"
+msgstr "Zeit überschritten"
+
+#: src/user/apps/fwset/fwset.c:48 src/user/apps/fwset/rule.ui:70
+msgid "Unreachable"
+msgstr "Unerreichbar"
+
+#: src/user/apps/fwset/fwset.c:52 src/user/apps/fwset/rule.ui:81
+msgid "A program file's"
+msgstr "Einer Programmdatei"
+
+#: src/user/apps/fwset/fwset.c:52 src/user/apps/fwset/rule.ui:82
+msgid "A user's"
+msgstr "Eines Benutzers"
+
+#: src/user/apps/fwset/fwset.c:52 src/user/apps/fwset/rule.ui:80
+msgid "An app's"
+msgstr "Einer App"
+
+#: src/user/apps/fwset/fwset.c:52 src/user/apps/fwset/rule.ui:79
+msgid "Any program's"
+msgstr "Jedes Programms"
+
+#: src/user/apps/fwset/fwset.c:109
+msgid "Drop"
+msgstr "Verwerfen"
+
+#: src/user/apps/fwset/fwset.c:109
+msgid "Reject"
+msgstr "Ablehnen"
+
+#: src/user/apps/fwset/fwset.c:117
+#, c-format
+msgid "ICMP type %d"
+msgstr "ICMP-Typ %d"
+
+#: src/user/apps/fwset/fwset.c:119
+msgid "any protocol"
+msgstr "jedes Protokoll"
+
+#: src/user/apps/fwset/fwset.c:122
+msgid "port"
+msgstr "Port"
+
+#: src/user/apps/fwset/fwset.c:124
+msgid "ports"
+msgstr "Ports"
+
+#: src/user/apps/fwset/fwset.c:130
+#, c-format
+msgid "from %s"
+msgstr "von %s"
+
+#: src/user/apps/fwset/fwset.c:130
+#, c-format
+msgid "to %s"
+msgstr "nach %s"
+
+#: src/user/apps/fwset/fwset.c:132
+msgid "from anyone"
+msgstr "von überall"
+
+#: src/user/apps/fwset/fwset.c:132
+msgid "to anywhere"
+msgstr "überallhin"
+
+#: src/user/apps/fwset/fwset.c:134
+msgid "app"
+msgstr "App"
+
+#: src/user/apps/fwset/fwset.c:135
+msgid "program"
+msgstr "Programm"
+
+#: src/user/apps/fwset/fwset.c:136
+msgid "user"
+msgstr "Benutzer"
+
+#: src/user/apps/fwset/fwset.c:140
+#, c-format
+msgid "decided %llu time"
+msgid_plural "decided %llu times"
+msgstr[0] "%llu-mal entschieden"
+msgstr[1] "%llu-mal entschieden"
+
+#: src/user/apps/fwset/fwset.c:144
+msgid "not applied yet"
+msgstr "noch nicht übernommen"
+
+#: src/user/apps/fwset/fwset.c:146
+msgid "in"
+msgstr "ein"
+
+#: src/user/apps/fwset/fwset.c:146
+msgid "out"
+msgstr "aus"
+
+#: src/user/apps/fwset/fwset.c:217
+#, c-format
+msgid ""
+"%s is not right (line %d: %s). The window starts from the defaults; Apply "
+"writes them."
+msgstr ""
+"%s ist nicht in Ordnung (Zeile %d: %s). Das Fenster beginnt mit den "
+"Vorgaben; Übernehmen schreibt sie."
+
+#: src/user/apps/fwset/fwset.c:312
+msgid "Choose the app."
+msgstr "Wählen Sie die App."
+
+#: src/user/apps/fwset/fwset.c:313
+msgid "Type the program's file, its whole path (/bin/git)."
+msgstr "Geben Sie die Programmdatei mit ganzem Pfad ein (/bin/git)."
+
+#: src/user/apps/fwset/fwset.c:314
+msgid "Type the user's name."
+msgstr "Geben Sie den Namen des Benutzers ein."
+
+#: src/user/apps/fwset/fwset.c:343
+#, c-format
+msgid "Could not write %s: %s."
+msgstr "%s konnte nicht geschrieben werden: %s."
+
+#: src/user/apps/fwset/fwset.c:358
+#, c-format
+msgid "Could not run sudo: %s."
+msgstr "sudo konnte nicht gestartet werden: %s."
+
+#: src/user/apps/fwset/fwset.c:360
+msgid "sudo refused."
+msgstr "sudo hat abgelehnt."
+
+#: src/user/apps/fwset/fwset.c:362
+msgid "The change was not made."
+msgstr "Die Änderung wurde nicht vorgenommen."
+
+#: src/user/apps/fwset/fwset.c:380
+msgid "The network service (netd) does not answer."
+msgstr "Der Netzwerkdienst (netd) antwortet nicht."
+
+#: src/user/apps/fwset/fwset.c:392
+#, c-format
+msgid "ICMP type %d from %s"
+msgstr "ICMP-Typ %d von %s"
+
+#: src/user/apps/fwset/fwset.c:392
+#, c-format
+msgid "ICMP type %d to %s"
+msgstr "ICMP-Typ %d nach %s"
+
+#: src/user/apps/fwset/fwset.c:395
+#, c-format
+msgid "%s from %s:%u to port %u"
+msgstr "%s von %s:%u an Port %u"
+
+#: src/user/apps/fwset/fwset.c:397
+#, c-format
+msgid "%s to %s:%u"
+msgstr "%s nach %s:%u"
+
+#: src/user/apps/fwset/fwset.c:398
+#, c-format
+msgid "rule %d"
+msgstr "Regel %d"
+
+#: src/user/apps/fwset/fwset.c:399
+msgid "pings are not answered"
+msgstr "Pings werden nicht beantwortet"
+
+#: src/user/apps/fwset/fwset.c:400
+msgid "no rule allows it"
+msgstr "keine Regel erlaubt es"
+
+#: src/user/apps/fwset/fwset.c:403
+#, c-format
+msgid " by %s"
+msgstr " durch %s"
+
+#: src/user/apps/fwset/fwset.c:406
+#, c-format
+msgid "%u s ago: %s, %s (%s)\n"
+msgstr "vor %u s: %s, %s (%s)\n"
+
+#: src/user/apps/fwset/fwset.c:407
+msgid "dropped"
+msgstr "verworfen"
+
+#: src/user/apps/fwset/fwset.c:407
+msgid "rejected"
+msgstr "abgelehnt"
+
+#: src/user/apps/fwset/fwset.c:411
+msgid "Nothing was blocked lately."
+msgstr "In letzter Zeit wurde nichts blockiert."
+
+#: src/user/apps/fwset/fwset.c:413
+msgid "The last connections the firewall blocked, the newest first:"
+msgstr ""
+"Die zuletzt von der Firewall blockierten Verbindungen, die neueste zuerst:"
+
+#: src/user/apps/fwset/fwset.c:439
+msgid "(no rules)"
+msgstr "(keine Regeln)"
+
+#: src/user/apps/fwset/fwset.c:442
+msgid "The network service (netd) is not running."
+msgstr "Der Netzwerkdienst (netd) läuft nicht."
+
+#: src/user/apps/fwset/fwset.c:444
+msgid "The firewall is off: every connection is allowed."
+msgstr "Die Firewall ist aus: jede Verbindung ist erlaubt."
+
+#: src/user/apps/fwset/fwset.c:446
+#, c-format
+msgid "The firewall is on. Blocked since it started: %llu."
+msgstr "Die Firewall ist an. Seit dem Start blockiert: %llu."
+
+#: src/user/apps/fwset/fwset.c:449
+msgid "There are changes that are not applied yet: press Apply."
+msgstr "Es gibt noch nicht übernommene Änderungen: Übernehmen drücken."
+
+#: src/user/apps/fwset/fwset.c:450
+msgid "Only an administrator may change it."
+msgstr "Nur ein Administrator darf sie ändern."
+
+#: src/user/apps/fwset/fwset.c:451
+msgid "Changes take effect when you press Apply, which asks for your password."
+msgstr ""
+"Änderungen gelten, wenn Sie Übernehmen drücken; dabei wird Ihr Passwort "
+"abgefragt."
+
+#: src/user/apps/fwset/fwset.c:458
+msgid "Apply the changes before closing?"
+msgstr "Die Änderungen vor dem Schließen übernehmen?"
+
+#: src/user/apps/fwset/fwset.c:489
+msgid "New connections a second is a number from 0 (no limit) to 10000."
+msgstr ""
+"Neue Verbindungen pro Sekunde ist eine Zahl von 0 (keine Grenze) bis 10000."
+
+#: src/user/apps/fwset/fwset.c:494 src/user/apps/fwset/fwset.c:510
+msgid "Only an administrator may change the firewall."
+msgstr "Nur ein Administrator darf die Firewall ändern."
+
+#: src/user/apps/fwset/fwset.c:515
+msgid "Nothing has changed."
+msgstr "Es hat sich nichts geändert."
+
+#: src/user/apps/fwset/fwset.c:517
+msgid "The firewall uses the new settings."
+msgstr "Die Firewall verwendet die neuen Einstellungen."
+
+#: src/user/apps/fwset/fwset.c:522
+msgid "There are 64 rules already, the most there may be."
+msgstr "Es gibt schon 64 Regeln, mehr sind nicht möglich."
+
+#: src/user/apps/fwset/fwset.c:540
+msgid "Choose a rule in the list first."
+msgstr "Wählen Sie zuerst eine Regel in der Liste."
+
+#: src/user/apps/fwset/fwset.ui:11
+msgid "Firewall"
+msgstr "Firewall"
+
+#: src/user/apps/fwset/fwset.ui:23
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: src/user/apps/fwset/fwset.ui:26
+msgid "The firewall is on"
+msgstr "Die Firewall ist an"
+
+#: src/user/apps/fwset/fwset.ui:29
+msgid "New connections from outside"
+msgstr "Neue Verbindungen von außen"
+
+#: src/user/apps/fwset/fwset.ui:39
+msgid "New connections from this computer"
+msgstr "Neue Verbindungen von diesem Computer"
+
+#: src/user/apps/fwset/fwset.ui:49
+msgid "Write blocked connections to the system log"
+msgstr "Blockierte Verbindungen ins Systemprotokoll schreiben"
+
+#: src/user/apps/fwset/fwset.ui:52
+msgid "Answer pings that no rule decides about"
+msgstr "Pings beantworten, über die keine Regel entscheidet"
+
+#: src/user/apps/fwset/fwset.ui:55
+msgid "Notice port scans, and tell me"
+msgstr "Portscans bemerken und mir melden"
+
+#: src/user/apps/fwset/fwset.ui:58
+msgid "New connections a second from one computer"
+msgstr "Neue Verbindungen pro Sekunde von einem Computer"
+
+#: src/user/apps/fwset/fwset.ui:62
+msgid "0: no limit"
+msgstr "0: keine Grenze"
+
+#: src/user/apps/fwset/fwset.ui:71
+msgid ""
+"Rules: the first that matches a new connection decides; when none does, the "
+"setting above does."
+msgstr ""
+"Regeln: die erste, die auf eine neue Verbindung passt, entscheidet; passt "
+"keine, gilt die Einstellung oben."
+
+#: src/user/apps/fwset/fwset.ui:85
+msgid "Add..."
+msgstr "Hinzufügen..."
+
+#: src/user/apps/fwset/fwset.ui:86
+msgid "Edit..."
+msgstr "Bearbeiten..."
+
+#: src/user/apps/fwset/fwset.ui:87
+msgid "Remove"
+msgstr "Entfernen"
+
+#: src/user/apps/fwset/fwset.ui:88
+msgid "Move up"
+msgstr "Nach oben"
+
+#: src/user/apps/fwset/fwset.ui:89
+msgid "Move down"
+msgstr "Nach unten"
+
+#: src/user/apps/fwset/fwset.ui:90
+msgid "Recent blocks..."
+msgstr "Zuletzt blockiert..."
+
+#: src/user/apps/fwset/fwset.ui:91
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+#: src/user/apps/fwset/fwset.ui:99
+msgid "Apply"
+msgstr "Übernehmen"
+
+#: src/user/apps/fwset/rule.ui:9
+msgid "A firewall rule"
+msgstr "Eine Firewall-Regel"
+
+#: src/user/apps/fwset/rule.ui:15
+msgid "What to do"
+msgstr "Was geschieht"
+
+#: src/user/apps/fwset/rule.ui:25
+msgid "Connections"
+msgstr "Verbindungen"
+
+#: src/user/apps/fwset/rule.ui:34
+msgid "Protocol"
+msgstr "Protokoll"
+
+#: src/user/apps/fwset/rule.ui:45
+msgid "The other computer"
+msgstr "Der andere Computer"
+
+#: src/user/apps/fwset/rule.ui:49
+msgid "empty: any (or 192.168.1.0/24)"
+msgstr "leer: beliebig (oder 192.168.1.0/24)"
+
+#: src/user/apps/fwset/rule.ui:54
+msgid "Port (TCP, UDP)"
+msgstr "Port (TCP, UDP)"
+
+#: src/user/apps/fwset/rule.ui:58
+msgid "empty: any (or 22, or 5000-5100)"
+msgstr "leer: beliebig (oder 22, oder 5000-5100)"
+
+#: src/user/apps/fwset/rule.ui:63
+msgid "ICMP message"
+msgstr "ICMP-Nachricht"
+
+#: src/user/apps/fwset/rule.ui:75
+msgid "Whose connections"
+msgstr "Wessen Verbindungen"
+
+#: src/user/apps/fwset/rule.ui:86
+msgid "The app"
+msgstr "Die App"
+
+#: src/user/apps/fwset/rule.ui:94
+msgid "The file, or the user"
+msgstr "Die Datei oder der Benutzer"
+
+#: src/user/apps/fwset/rule.ui:98
+msgid "/bin/git, or a user's name"
+msgstr "/bin/git oder ein Benutzername"
+
+#: src/user/apps/fwset/rule.ui:104
+msgid ""
+"The port is the service's: this computer's for connections coming in, the "
+"other one's for connections going out. Only the start of a connection meets "
+"the rules; the rest of it follows. Whose: the program that starts a "
+"connection going out, or listens for one coming in."
+msgstr ""
+"Der Port ist der des Dienstes: bei eingehenden Verbindungen der dieses "
+"Computers, bei ausgehenden der des anderen. Nur der Beginn einer Verbindung "
+"trifft auf die Regeln; der Rest folgt. Wessen: das Programm, das eine "
+"ausgehende Verbindung beginnt oder auf eine eingehende wartet."
+
+#: src/user/lib/fwconf.c:116
+msgid "The protocol is given twice."
+msgstr "Das Protokoll ist zweimal angegeben."
+
+#: src/user/lib/fwconf.c:120
+msgid "A word is missing at the end of the rule."
+msgstr "Am Ende der Regel fehlt ein Wort."
+
+#: src/user/lib/fwconf.c:123
+msgid "The address is given twice."
+msgstr "Die Adresse ist zweimal angegeben."
+
+#: src/user/lib/fwconf.c:125
+msgid "A rule for in names the other side with from."
+msgstr "Eine Regel für in nennt die Gegenseite mit from."
+
+#: src/user/lib/fwconf.c:126
+msgid "A rule for out names the other side with to."
+msgstr "Eine Regel für out nennt die Gegenseite mit to."
+
+#: src/user/lib/fwconf.c:129
+msgid "That is not an address (10.0.0.0/8)."
+msgstr "Das ist keine Adresse (10.0.0.0/8)."
+
+#: src/user/lib/fwconf.c:131
+msgid "The port is given twice."
+msgstr "Der Port ist zweimal angegeben."
+
+#: src/user/lib/fwconf.c:133
+msgid "A port is a number from 1 to 65535, or a range (5000-5100)."
+msgstr "Ein Port ist eine Zahl von 1 bis 65535 oder ein Bereich (5000-5100)."
+
+#: src/user/lib/fwconf.c:137
+msgid "The ICMP type is given twice."
+msgstr "Der ICMP-Typ ist zweimal angegeben."
+
+#: src/user/lib/fwconf.c:143
+msgid "That is not an ICMP type."
+msgstr "Das ist kein ICMP-Typ."
+
+#: src/user/lib/fwconf.c:147
+msgid "A rule names one app, program or user."
+msgstr "Eine Regel nennt eine App, ein Programm oder einen Benutzer."
+
+#: src/user/lib/fwconf.c:150
+msgid "A program is its file's whole path (/bin/git)."
+msgstr "Ein Programm ist der ganze Pfad seiner Datei (/bin/git)."
+
+#: src/user/lib/fwconf.c:156
+msgid "That is not a user's name."
+msgstr "Das ist kein Benutzername."
+
+#: src/user/lib/fwconf.c:156
+msgid "That is not an app's name."
+msgstr "Das ist kein App-Name."
+
+#: src/user/lib/fwconf.c:165
+msgid "A rule has a word it does not know."
+msgstr "Die Regel enthält ein unbekanntes Wort."
+
+#: src/user/lib/fwconf.c:170
+msgid "Pings from outside are netd's to answer, no program's."
+msgstr "Pings von außen beantwortet netd, kein Programm."
+
+#: src/user/lib/fwconf.c:174
+msgid "A port needs tcp or udp."
+msgstr "Ein Port braucht tcp oder udp."
+
+#: src/user/lib/fwconf.c:178
+msgid "A type needs icmp."
+msgstr "Ein Typ braucht icmp."
+
+#: src/user/lib/fwconf.c:214
+msgid "The line is too long."
+msgstr "Die Zeile ist zu lang."
+
+#: src/user/lib/fwconf.c:222
+msgid "There are too many rules (64 at most)."
+msgstr "Es sind zu viele Regeln (höchstens 64)."
+
+#: src/user/lib/fwconf.c:224
+msgid "After the action comes in or out."
+msgstr "Nach der Aktion kommt in oder out."
+
+#: src/user/lib/fwconf.c:235
+msgid "A setting is a name and a value."
+msgstr "Eine Einstellung ist ein Name und ein Wert."
+
+#: src/user/lib/fwconf.c:237
+msgid "enabled is yes or no."
+msgstr "enabled ist yes oder no."
+
+#: src/user/lib/fwconf.c:239
+msgid "log is yes or no."
+msgstr "log ist yes oder no."
+
+#: src/user/lib/fwconf.c:241
+msgid "ping is yes or no."
+msgstr "ping ist yes oder no."
+
+#: src/user/lib/fwconf.c:243
+msgid "scans is yes or no."
+msgstr "scans ist yes oder no."
+
+#: src/user/lib/fwconf.c:246
+msgid "flood is a number from 0 (no limit) to 10000."
+msgstr "flood ist eine Zahl von 0 (keine Grenze) bis 10000."
+
+#: src/user/lib/fwconf.c:250
+msgid "A default is allow, drop or reject."
+msgstr "Eine Vorgabe ist allow, drop oder reject."
+
+#: src/user/lib/fwconf.c:253
+msgid "The line is neither a setting nor a rule."
+msgstr "Die Zeile ist weder eine Einstellung noch eine Regel."

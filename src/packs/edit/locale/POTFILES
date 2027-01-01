@@ -1,0 +1,2 @@
+# The sources of the edit pack's domain, "edit" (mk/locale.mk).
+src/packs/edit/edit.lua

@@ -1,0 +1,235 @@
+# LeptOS: Hungarian translation of the "edit" domain.
+# Written with Claude (machine translation); to be checked by a native speaker.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: LeptOS 2027.1\n"
+"Report-Msgid-Bugs-To: the LeptOS repository\n"
+"POT-Creation-Date: 2026-12-31 22:40+0100\n"
+"PO-Revision-Date: 2026-12-17 21:44+0100\n"
+"Last-Translator: LeptOS\n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/packs/edit/edit.lua:251
+msgid "Nothing to redo"
+msgstr "Nincs mit újra végrehajtani"
+
+#: src/packs/edit/edit.lua:251
+msgid "Nothing to undo"
+msgstr "Nincs mit visszavonni"
+
+#: src/packs/edit/edit.lua:303
+msgid "Cannot open: "
+msgstr "Nem nyitható meg: "
+
+#: src/packs/edit/edit.lua:310 src/packs/edit/edit.lua:1089
+msgid "New file"
+msgstr "Új fájl"
+
+#: src/packs/edit/edit.lua:321
+#, lua-format
+msgid "%q, %d line"
+msgid_plural "%q, %d lines"
+msgstr[0] "%q, %d sor"
+msgstr[1] "%q, %d sor"
+
+#: src/packs/edit/edit.lua:327
+msgid "untitled"
+msgstr "névtelen"
+
+#: src/packs/edit/edit.lua:331
+msgid "No file name"
+msgstr "Nincs fájlnév"
+
+#: src/packs/edit/edit.lua:331
+msgid "Not saved"
+msgstr "Nincs mentve"
+
+#: src/packs/edit/edit.lua:343
+msgid "Cannot save: "
+msgstr "Nem menthető: "
+
+#: src/packs/edit/edit.lua:347
+#, lua-format
+msgid "Wrote %d byte to %s"
+msgid_plural "Wrote %d bytes to %s"
+msgstr[0] "%d bájt kiírva ide: %s"
+msgstr[1] "%d bájt kiírva ide: %s"
+
+#: src/packs/edit/edit.lua:640
+msgid "Text Editor keys"
+msgstr "A Szövegszerkesztő billentyűi"
+
+#: src/packs/edit/edit.lua:642
+msgid ""
+"Arrows, Home, End, PgUp, PgDn   move;  Ctrl: by word, to the start or end"
+msgstr ""
+"Nyilak, Home, End, PgUp, PgDn   mozgás;  Ctrl: szavanként, az elejére vagy "
+"végére"
+
+#: src/packs/edit/edit.lua:643
+msgid "Shift + a move                  select;  Ctrl+A  select all"
+msgstr "Shift + mozgás                  kijelölés;  Ctrl+A  mind kijelölése"
+
+#: src/packs/edit/edit.lua:644
+msgid ""
+"Ctrl+C, Ctrl+X, Ctrl+V          copy, cut, paste (no selection: the line)"
+msgstr ""
+"Ctrl+C, Ctrl+X, Ctrl+V          másolás, kivágás, beillesztés (kijelölés "
+"nélkül: a sor)"
+
+#: src/packs/edit/edit.lua:645
+msgid "Ctrl+Z, Ctrl+Y                  undo, redo"
+msgstr "Ctrl+Z, Ctrl+Y                  visszavonás, újra"
+
+#: src/packs/edit/edit.lua:646
+msgid "Tab, Shift+Tab                  indent, unindent"
+msgstr "Tab, Shift+Tab                  behúzás, behúzás vissza"
+
+#: src/packs/edit/edit.lua:647
+msgid "Ctrl+F, F3, Shift+F3            find, next, previous"
+msgstr "Ctrl+F, F3, Shift+F3            keresés, következő, előző"
+
+#: src/packs/edit/edit.lua:648
+msgid "Ctrl+R                          replace"
+msgstr "Ctrl+R                          csere"
+
+#: src/packs/edit/edit.lua:649
+msgid "Ctrl+G                          go to a line"
+msgstr "Ctrl+G                          ugrás sorra"
+
+#: src/packs/edit/edit.lua:650
+msgid "Ctrl+L                          line numbers"
+msgstr "Ctrl+L                          sorszámok"
+
+#: src/packs/edit/edit.lua:651
+msgid "Ctrl+S, F12, Ctrl+O             save, save as, open"
+msgstr "Ctrl+S, F12, Ctrl+O             mentés, mentés másként, megnyitás"
+
+#: src/packs/edit/edit.lua:652
+msgid "Ctrl+P                          print"
+msgstr "Ctrl+P                          nyomtatás"
+
+#: src/packs/edit/edit.lua:653
+msgid "Ctrl+Q                          quit"
+msgstr "Ctrl+Q                          kilépés"
+
+#: src/packs/edit/edit.lua:655
+msgid "Press any key."
+msgstr "Nyomj meg egy billentyűt."
+
+#: src/packs/edit/edit.lua:696
+msgid "[no name]"
+msgstr "[névtelen]"
+
+#: src/packs/edit/edit.lua:698
+msgid "Ln"
+msgstr "Sor"
+
+#: src/packs/edit/edit.lua:876
+#, lua-format
+msgid "Cut %d line"
+msgid_plural "Cut %d lines"
+msgstr[0] "%d sor kivágva"
+msgstr[1] "%d sor kivágva"
+
+#: src/packs/edit/edit.lua:877
+#, lua-format
+msgid "Copied %d line"
+msgid_plural "Copied %d lines"
+msgstr[0] "%d sor másolva"
+msgstr[1] "%d sor másolva"
+
+#: src/packs/edit/edit.lua:879
+msgid " (too long for other programs)"
+msgstr " (más programoknak túl hosszú)"
+
+#: src/packs/edit/edit.lua:885
+msgid "The clipboard is empty"
+msgstr "A vágólap üres"
+
+#: src/packs/edit/edit.lua:977
+msgid "Nothing to find: Ctrl+F"
+msgstr "Nincs mit keresni: Ctrl+F"
+
+#: src/packs/edit/edit.lua:983
+#, lua-format
+msgid "%q not found"
+msgstr "%q nem található"
+
+#: src/packs/edit/edit.lua:991
+msgid "[any case]"
+msgstr "[kis/nagybetű mindegy]"
+
+#: src/packs/edit/edit.lua:991
+msgid "[match case]"
+msgstr "[kis/nagybetű számít]"
+
+#: src/packs/edit/edit.lua:1007
+msgid "Find (Ctrl+T case)"
+msgstr "Keresés (Ctrl+T betűméret)"
+
+#: src/packs/edit/edit.lua:1034
+msgid "Replace (Ctrl+T case)"
+msgstr "Csere (Ctrl+T betűméret)"
+
+#: src/packs/edit/edit.lua:1037
+#, lua-format
+msgid "Replace %q with: "
+msgstr "%q cseréje erre: "
+
+#: src/packs/edit/edit.lua:1048
+msgid "Replace this one? (y)es, (n)o, (a)ll, (q)uit: "
+msgstr "Ezt cseréled? (y) igen, (n) nem, (a) mind, (q) kilépés: "
+
+#: src/packs/edit/edit.lua:1063
+#, lua-format
+msgid "Replaced %d time"
+msgid_plural "Replaced %d times"
+msgstr[0] "%d csere"
+msgstr[1] "%d csere"
+
+#: src/packs/edit/edit.lua:1075
+msgid "Go to line (or line:column): "
+msgstr "Ugrás sorra (vagy sor:oszlop): "
+
+#: src/packs/edit/edit.lua:1078
+msgid "A line number, please"
+msgstr "Kérek egy sorszámot"
+
+#: src/packs/edit/edit.lua:1088
+msgid "No display: cannot print from here"
+msgstr "Nincs kijelző: innen nem lehet nyomtatni"
+
+#: src/packs/edit/edit.lua:1091
+msgid "Could not start /bin/lp"
+msgstr "A /bin/lp nem indult el"
+
+#: src/packs/edit/edit.lua:1093
+msgid "It was not printed"
+msgstr "Nem lett kinyomtatva"
+
+#: src/packs/edit/edit.lua:1097
+msgid "No display: cannot ask for a file"
+msgstr "Nincs kijelző: nem lehet fájlt kérdezni"
+
+#: src/packs/edit/edit.lua:1100
+msgid "Unsaved changes! Press Ctrl+O again to open another file."
+msgstr ""
+"Mentetlen változások! Nyomd meg újra a Ctrl+O-t egy másik fájl megnyitásához."
+
+#: src/packs/edit/edit.lua:1138
+msgid "Unsaved changes! Press Ctrl+Q again to quit."
+msgstr "Mentetlen változások! Nyomd meg újra a Ctrl+Q-t a kilépéshez."
+
+#: src/packs/edit/edit.lua:1415
+msgid "New file. F1 keys, Ctrl+S save, Ctrl+Q quit."
+msgstr "Új fájl. F1 billentyűk, Ctrl+S mentés, Ctrl+Q kilépés."
+
+#~ msgid "Cannot write: "
+#~ msgstr "Nem írható: "

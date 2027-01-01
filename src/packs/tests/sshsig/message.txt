@@ -1,0 +1,1 @@
+A message signed by ssh-keygen -Y sign -n file.

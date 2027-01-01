@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Paint
+Name[hu]=Rajzoló
+Name[de]=Malen
+Name[fr]=Dessin
+Exec=applaunch paint
+Icon=paint
