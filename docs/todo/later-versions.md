@@ -176,24 +176,20 @@ With the 5% for root, the system's own files have room as well.
 
 - [ ] **A maximum size**: 10% of the disk, but at most 1 GB, for each disk.
       Nothing is set aside for it: an empty trash takes no room.
-- [ ] **A command that cleans up**: it deletes the oldest files for good,
+- [ ] **A command that cleans up**, `trashrat`: it deletes the oldest files for good,
       until the trash is within its size, and more when less than 5% of the
       disk is free. By hand it also shows what it would delete.
-- [ ] **A daemon that runs it** (`/etc/daemons`): when the trash grows, when
+- [ ] **A daemon that runs it**, `trashratd` (`/etc/daemons`), on from the
+      first start: when the trash grows, when
       the disk fills, and on a schedule (every day, or every Monday). It is
       turned on and off in Settings, Daemons; the size, the schedule and the
       age are set in the same place.
 - [ ] **What was just deleted stays**: nothing younger than 24 hours goes by
       itself. If that leaves too little room, a notification offers to empty
       the trash. Another says what was deleted and how much came free.
-- [ ] **A file larger than the whole trash** may hold: Files asks whether to
+- [ ] **A file larger than the trash may hold**: Files asks whether to
       delete it for good.
 - [ ] **Restore**: the trash remembers where a file was, and puts it back.
-
-To settle before starting:
-
-- Whether the daemon is on from the first start. Proposed: yes, as what is in
-  the trash was thrown away already, and a full disk is worse.
 
 ## 2027.2a: finding duplicate files
 
