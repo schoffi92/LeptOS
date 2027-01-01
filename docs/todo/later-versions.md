@@ -3,11 +3,11 @@
 | Version | |
 |---|---|
 | 2027.1a to 2027.2 | real hardware, by a system patch ([release-2027.1.md](release-2027.1.md)) |
-| 2027.1a | the SATA driver's flush |
+| 2027.1a | the SATA driver's flush; a trash for each user |
 | 2027.1a or 2027.1b | TRIM; RatFS writes less often |
 | 2027.1b | Wi-Fi and Bluetooth through USB adapters |
 | 2027.2 | POSIX.1-1996 |
-| 2027.2a | RAID 0, RAID 1 and RAID 10; RatFS version 12: label, UUID, space for root, checksums, hard links; a full disk; finding duplicate files |
+| 2027.2a | RAID 0, RAID 1 and RAID 10; RatFS version 12: label, UUID, space for root, checksums, hard links; a full disk; the trash's size and emptying; finding duplicate files |
 | 2027.4 | POSIX.1-2001 |
 | 2027.8 | POSIX.1-2008; a swap partition for hibernation and fast boot |
 
@@ -27,6 +27,12 @@
 
 Which physical block is written is the SSD's own work (wear levelling), not
 the file system's.
+
+## 2027.1a: a trash for each user
+
+- [ ] **Each user has a trash of their own, on each disk.** Today there is
+      one, `/trash`, on the system's disk: a file deleted on another disk is
+      copied there first, and is not deleted when there is no room for it.
 
 ## 2027.1b: USB Wi-Fi and Bluetooth
 
@@ -165,6 +171,29 @@ program to another uses shared memory instead:
       a file dialog, delete a file.
 
 With the 5% for root, the system's own files have room as well.
+
+## 2027.2a: the trash's size and emptying
+
+- [ ] **A maximum size**: 10% of the disk, but at most 1 GB, for each disk.
+      Nothing is set aside for it: an empty trash takes no room.
+- [ ] **A command that cleans up**: it deletes the oldest files for good,
+      until the trash is within its size, and more when less than 5% of the
+      disk is free. By hand it also shows what it would delete.
+- [ ] **A daemon that runs it** (`/etc/daemons`): when the trash grows, when
+      the disk fills, and on a schedule (every day, or every Monday). It is
+      turned on and off in Settings, Daemons; the size, the schedule and the
+      age are set in the same place.
+- [ ] **What was just deleted stays**: nothing younger than 24 hours goes by
+      itself. If that leaves too little room, a notification offers to empty
+      the trash. Another says what was deleted and how much came free.
+- [ ] **A file larger than the whole trash** may hold: Files asks whether to
+      delete it for good.
+- [ ] **Restore**: the trash remembers where a file was, and puts it back.
+
+To settle before starting:
+
+- Whether the daemon is on from the first start. Proposed: yes, as what is in
+  the trash was thrown away already, and a full disk is worse.
 
 ## 2027.2a: finding duplicate files
 
