@@ -116,8 +116,8 @@ Also decided on 1 January 2027. An inode has 4 unused bytes left: 2 for the
 number of links and 2 for the checksum. So inodes stay at 64 bytes, and
 volumes of version 8 to 11 are upgraded without a new format.
 
-- [ ] **5% of the blocks kept for root**, as on ext2: when users have filled
-      the disk, the system can still write. `mkfs.ratfs -m` sets another
+- [ ] **5% of the blocks kept for root, but at most 2 GB**: when users have
+      filled the disk, the system can still write. `mkfs.ratfs -m` sets another
       share; `df` shows users what is free for them.
 - [ ] **Three kinds of feature flags**: one a server may ignore, one that
       allows reading only, one that refuses the volume. Today every unknown
@@ -135,7 +135,6 @@ may change the format too: best in the same version, so that it changes once.
 
 To settle before starting:
 
-- Whether the 5% have an upper limit: of 1 TB they are 50 GB.
 - Whether an older volume gets a UUID when it is first mounted to write, or
   only when somebody sets one. Without a label its place would change from
   `/mnt/part1` to `/mnt/<uuid>`.
