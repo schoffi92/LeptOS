@@ -7,6 +7,7 @@
 | 2027.1a or 2027.1b | TRIM; RatFS writes less often |
 | 2027.1b | Wi-Fi and Bluetooth through USB adapters |
 | 2027.2 | POSIX.1-1996 |
+| 2027.2a | RAID 0 and RAID 1 |
 | 2027.4 | POSIX.1-2001 |
 | 2027.8 | POSIX.1-2008; a swap partition for hibernation and fast boot |
 
@@ -42,6 +43,39 @@ To settle before starting:
 - Which adapters: the chips to support first, and one of each to test with.
 - Firmware: many of these chips need a file from their maker. Whether its
   licence lets LeptOS ship it decides which chips are possible.
+
+## 2027.2a: RAID 0 and RAID 1
+
+Several disks or partitions used as one, by LeptOS itself (software RAID).
+
+- [ ] **RAID 1** (mirror): the same data on each disk. It goes on when one
+      disk fails, says so, and copies everything to a new disk while it is
+      in use.
+- [ ] **RAID 0** (stripes): the disks' space together, and faster. When one
+      disk fails, all of it is lost: the Disks window has to say so before
+      it makes one.
+- [ ] **A RAID service** between the disk drivers and the file systems: it
+      serves the set as one more block device, so RatFS and ext2 need no
+      change, and it claims its disks, so nothing else writes to them.
+- [ ] **Making and watching a set**: a command and the Disks window; its
+      state, a notification when a disk fails, replacing a disk.
+- [ ] **Tests** in a virtual machine with several disks: a disk taken away,
+      a power cut in the middle of a write, a rebuild cut off.
+
+Needs the SATA driver's flush first (2027.1a): without it, the disks of a
+mirror may differ after a power cut and nobody knows.
+
+To settle before starting:
+
+- The format on the disks: LeptOS's own, or that of Linux (`md`), so that
+  Linux can read the set too.
+- Whether the system's root may be on a RAID, or only data volumes at first.
+  For the root, the installer, GRUB and the start of the kernel have to know
+  it.
+- After a power cut: which copy of a mirror counts, and how to compare only
+  what was being written and not the whole disk.
+
+RAID is no backup: a deleted file is gone from both disks.
 
 ## 2027.8: hibernation and fast boot
 
