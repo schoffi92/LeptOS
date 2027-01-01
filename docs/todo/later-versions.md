@@ -127,17 +127,16 @@ format of RatFS stays as it is.
       comes), every day, or every Monday, as the Software Center's update
       check. It runs as the user, in the user's own folder, when the computer
       has little else to do, and a notification says what it found.
+- [ ] **What the regular search skips** (decided on 1 January 2027): files
+      under 1 MB, hidden folders, and git projects (a folder with a `.git`
+      in it, and all below). The command skips the same, unless an option
+      says otherwise.
 - [ ] **A window with the results**: choose which copies to delete; one of
       each always stays.
 
 Not part of this: files that share blocks on the disk. That needs a count of
 users for every block, a copy before a shared block is changed, a checker
 that knows both, and a journal for all metadata.
-
-To settle before starting:
-
-- What the regular search leaves out: small files, hidden folders, projects
-  with their own copies (git).
 
 ## 2027.8: hibernation and fast boot
 
