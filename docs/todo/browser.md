@@ -47,18 +47,21 @@ can. LeptOS would supply the window, the tabs and the downloads.
 ## Needed first
 
 For the compatibility layer and any native port, and useful to many other
-programs ([posix.md](../posix.md), "What is missing"):
+programs ([posix.md](../posix.md), "What is missing"). The version each is
+planned for is in [later-versions.md](later-versions.md):
 
 - [ ] shared memory between any processes (only a program and the children it
       forks can have it), and `mmap` of a file with `MAP_SHARED` and
-      `PROT_WRITE`
-- [ ] synchronisation between processes (futexes work within one only)
+      `PROT_WRITE` (2027.1c; the files 2027.1e)
+- [ ] synchronisation between processes (futexes work within one only;
+      2027.1c)
 - [ ] local sockets (`AF_UNIX`), which can also pass descriptors on
-- [ ] `epoll`, or something like it
+      (2027.1d)
+- [ ] `epoll`, or something like it (2027.1b)
 - [ ] more open files: a program has 32 (`MAX_FDS`,
-      `src/user/posix/syscalls.c`), a browser needs hundreds
+      `src/user/posix/syscalls.c`), a browser needs hundreds (2027.1a)
 - [ ] perhaps more child processes: 64 for each program
-      (`PROCESS_MAX_CHILDREN`, `src/kernel/process/process.h`)
+      (`PROCESS_MAX_CHILDREN`, `src/kernel/process/process.h`) (2027.1a)
 
 ## Recommendation
 

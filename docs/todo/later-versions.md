@@ -2,15 +2,21 @@
 
 | Version | |
 |---|---|
-| 2027.1a | the SATA driver's flush; a trash for each user; the C++ library on the ISO |
-| 2027.1a or 2027.1b | TRIM; RatFS writes less often |
-| 2027.1b | Wi-Fi and Bluetooth through USB adapters |
-| 2027.1c | the Drosophila Scheduler: commands at a set time |
-| 2027.2 | POSIX.1-1996 |
-| 2027.2a | RAID 0, RAID 1 and RAID 10; RatFS 0.12: label, UUID, space for root, checksums, hard links; a full disk; the trash's size and emptying; finding duplicate files |
-| 2027.3 | real hardware: LeptOS on real PCs; RatFS 1.0 |
-| 2027.4 | POSIX.1-2001 |
+| 2027.1a | **the C++ library on the ISO**; more child processes, open files and network connections; the SATA driver's flush; a trash for each user |
+| 2027.1b | **Wi-Fi through USB adapters**; `epoll`; TRIM |
+| 2027.1c | **memory and locks shared between programs**; the Drosophila Scheduler: commands at a set time |
+| 2027.1d | **local sockets** (`AF_UNIX`) |
+| 2027.1e | **shared writable file mappings** |
+| 2027.2 | **POSIX.1-1996** |
+| 2027.2a | **RatFS 0.12**: a journal for all metadata, label, UUID, space for root, checksums, hard links; a full disk; the trash's size and emptying; finding duplicate files |
+| 2027.2b | **RAID 0, RAID 1 and RAID 10** |
+| 2027.2c | **Bluetooth through USB adapters** |
+| 2027.3 | **real hardware**: LeptOS on real PCs; RatFS 1.0 |
+| 2027.4 | **POSIX.1-2001** |
 | 2027.8 | POSIX.1-2008; a swap partition for hibernation and fast boot |
+
+**Bold** is a version's large change. Decided on 1 January 2027: a version has
+one large change at most. What is next to it is small, or of medium size.
 
 ## 2027.1a and 2027.1b: disks and SSDs
 
@@ -18,13 +24,8 @@
       have the disk write out its own cache when data must be safe, or a
       power cut loses what LeptOS took for saved. `nvmed` flushes after
       every write.
-- [ ] **TRIM**: tell an SSD which blocks are free (SATA, NVMe), by a command
-      run now and then rather than at every delete.
-- [ ] **RatFS writes less often**: changed blocks stay in the cache and go
-      out together after some seconds, at once for `fsync` and a shutdown.
-      Today 100 bytes added to a file write two blocks of 4 KB. First the
-      journal must cover all metadata, not only renames and cut files, or a
-      power cut could damage the volume.
+- [ ] **TRIM** (2027.1b): tell an SSD which blocks are free (SATA, NVMe), by
+      a command run now and then rather than at every delete.
 
 Which physical block is written is the SSD's own work (wear levelling), not
 the file system's.
@@ -34,6 +35,34 @@ the file system's.
 - [ ] **Each user has a trash of their own, on each disk.** Today there is
       one, `/trash`, on the system's disk: a file deleted on another disk is
       copied there first, and is not deleted when there is no room for it.
+
+## 2027.1a to 2027.1e: what a browser needs first
+
+From [browser.md](browser.md), "Needed first", from the smallest to the
+largest. Many other programs need the same (`posix.md`, "What is missing").
+
+- [ ] **2027.1a, small: more child processes** for one program: 64 today
+      (`PROCESS_MAX_CHILDREN`), and 256 for all of a user's.
+- [ ] **2027.1a, small: more open files** in one program: 32 today
+      (`MAX_FDS`); 1024, and `select` with it.
+- [ ] **2027.1a, small: more network connections**: 16 for all programs
+      together today (`CONNS` in `netd`); 256 or more, with memory taken only
+      when one is used.
+- [ ] **2027.1b, medium: `epoll`**, and `eventfd` and `timerfd`, which are
+      used with it.
+- [ ] **2027.1c, large: memory and locks shared between any processes**:
+      `shm_open`, futexes that work between processes, then
+      `PTHREAD_PROCESS_SHARED` and `sem_open`. They are part of POSIX.1-1996,
+      so 2027.2 has less to do.
+- [ ] **2027.1d, large: local sockets** (`AF_UNIX`): a service, names in the
+      file system, `socketpair`; then passing descriptors to another program
+      (`SCM_RIGHTS`), shared memory among them (hence after 2027.1c).
+- [ ] **2027.1e, large: `mmap` of a file with `MAP_SHARED` and `PROT_WRITE`**,
+      and `msync`: the kernel and the file servers keep the pages in step.
+
+After 2027.1e a native port of WebKit or another browser can begin; it is a
+project of its own and has no version yet. Firefox in the Linux app (the
+DevKit) needs none of it but more connections.
 
 ## 2027.1a: the C++ library on the ISO
 
@@ -63,11 +92,11 @@ To settle before starting:
 
 There is no C++ compiler on LeptOS: TinyCC is for C.
 
-## 2027.1b: USB Wi-Fi and Bluetooth
+## 2027.1b and 2027.2c: USB Wi-Fi and Bluetooth
 
-- [ ] **USB Wi-Fi adapters**, with WPA2/WPA3 and a list of networks in the
+- [ ] **USB Wi-Fi adapters** (2027.1b), with WPA2/WPA3 and a list of networks in the
       Network panel.
-- [ ] **USB Bluetooth adapters**: keyboards, mice and gamepads, then
+- [ ] **USB Bluetooth adapters** (2027.2c): keyboards, mice and gamepads, then
       headphones.
 
 Both can be tried in a virtual machine, with the adapter passed through to
@@ -106,47 +135,6 @@ search and `trashratd` (2027.2a) need it.
 To settle before starting:
 
 - Whether a user's jobs run only while that user is logged in, or always.
-
-## 2027.2a: RAID 0, RAID 1 and RAID 10
-
-Several disks or partitions used as one, by LeptOS itself (software RAID).
-
-- [ ] **RAID 1** (mirror): the same data on each disk. It goes on when one
-      disk fails, says so, and copies everything to a new disk while it is
-      in use.
-- [ ] **RAID 0** (stripes): the disks' space together, and faster. When one
-      disk fails, all of it is lost: the Disks window has to say so before
-      it makes one.
-- [ ] **A RAID service** between the disk drivers and the file systems: it
-      serves the set as one more block device, so RatFS and ext2 need no
-      change, and it claims its disks, so nothing else writes to them. A
-      set can be a member of another set: RAID 10 needs that.
-- [ ] **Making and watching a set**: a command and the Disks window; its
-      state, a notification when a disk fails, replacing a disk.
-- [ ] **Tests** in a virtual machine with several disks: a disk taken away,
-      a power cut in the middle of a write, a rebuild cut off.
-- [ ] **RAID 10**, last: a RAID 0 of RAID 1 pairs, from 4 disks on, with half
-      their space. Reading, writing and copying to a new disk are those of
-      the two above. New are the order at the start (the mirrors first, also
-      with a disk missing), making it in one step, and showing it as one
-      set. Tests: a failed disk in each of two pairs (it goes on), and both
-      disks of one pair (the data is lost, and it says so). Linux's own
-      "raid10" layout is not part of this.
-
-Needs the SATA driver's flush first (2027.1a): without it, the disks of a
-mirror may differ after a power cut and nobody knows.
-
-To settle before starting:
-
-- The format on the disks: LeptOS's own, or that of Linux (`md`), so that
-  Linux can read the set too.
-- Whether the system's root may be on a RAID, or only data volumes at first.
-  For the root, the installer, GRUB and the start of the kernel have to know
-  it.
-- After a power cut: which copy of a mirror counts, and how to compare only
-  what was being written and not the whole disk.
-
-RAID is no backup: a deleted file is gone from both disks.
 
 ## 2027.2a: RatFS 0.12
 
@@ -193,8 +181,14 @@ volumes of version 8 to 11 are upgraded without a new format.
       checker counts the names, as on ext2, and no longer takes a second name
       for damage.
 
-The journal for all metadata, which "RatFS writes less often" needs (above),
-may change the format too: best in the same version, so that it changes once.
+### Journal, and fewer writes
+
+- [ ] **The journal covers all metadata**, not only renames and cut files. It
+      may change the format, so it comes in this version.
+- [ ] **RatFS writes less often**: changed blocks stay in the cache and go
+      out together after some seconds, at once for `fsync` and a shutdown.
+      Today 100 bytes added to a file write two blocks of 4 KB. This needs
+      the journal above, or a power cut could damage the volume.
 
 To settle before starting:
 
@@ -272,6 +266,47 @@ format of RatFS stays as it is.
 Not part of this: files that share blocks on the disk. That needs a count of
 users for every block, a copy before a shared block is changed, a checker
 that knows both, and a journal for all metadata.
+
+## 2027.2b: RAID 0, RAID 1 and RAID 10
+
+Several disks or partitions used as one, by LeptOS itself (software RAID).
+
+- [ ] **RAID 1** (mirror): the same data on each disk. It goes on when one
+      disk fails, says so, and copies everything to a new disk while it is
+      in use.
+- [ ] **RAID 0** (stripes): the disks' space together, and faster. When one
+      disk fails, all of it is lost: the Disks window has to say so before
+      it makes one.
+- [ ] **A RAID service** between the disk drivers and the file systems: it
+      serves the set as one more block device, so RatFS and ext2 need no
+      change, and it claims its disks, so nothing else writes to them. A
+      set can be a member of another set: RAID 10 needs that.
+- [ ] **Making and watching a set**: a command and the Disks window; its
+      state, a notification when a disk fails, replacing a disk.
+- [ ] **Tests** in a virtual machine with several disks: a disk taken away,
+      a power cut in the middle of a write, a rebuild cut off.
+- [ ] **RAID 10**, last: a RAID 0 of RAID 1 pairs, from 4 disks on, with half
+      their space. Reading, writing and copying to a new disk are those of
+      the two above. New are the order at the start (the mirrors first, also
+      with a disk missing), making it in one step, and showing it as one
+      set. Tests: a failed disk in each of two pairs (it goes on), and both
+      disks of one pair (the data is lost, and it says so). Linux's own
+      "raid10" layout is not part of this.
+
+Needs the SATA driver's flush first (2027.1a): without it, the disks of a
+mirror may differ after a power cut and nobody knows.
+
+To settle before starting:
+
+- The format on the disks: LeptOS's own, or that of Linux (`md`), so that
+  Linux can read the set too.
+- Whether the system's root may be on a RAID, or only data volumes at first.
+  For the root, the installer, GRUB and the start of the kernel have to know
+  it.
+- After a power cut: which copy of a mirror counts, and how to compare only
+  what was being written and not the whole disk.
+
+RAID is no backup: a deleted file is gone from both disks.
 
 ## 2027.3: real hardware
 

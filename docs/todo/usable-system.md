@@ -55,7 +55,7 @@ cable, not on any laptop.
 - [ ] **Editing text documents:** DOCX and ODT can be viewed, not edited
       ([office.md](../office.md)).
 - [ ] **A Bluetooth driver**: USB adapters first, then keyboards, mice,
-      gamepads and headphones. Planned for 2027.1b.
+      gamepads and headphones. Planned for 2027.2c.
 - [ ] **Accelerated 3D graphics:** OpenGL is drawn by the processor.
 - [ ] **A screen reader.**
 
