@@ -17,6 +17,7 @@ It needs Python 3.8 and the patch command (Git for Windows has one, too).
 import argparse
 import concurrent.futures
 import hashlib
+import http.client
 import io
 import json
 import os
@@ -25,6 +26,7 @@ import subprocess
 import sys
 import tarfile
 import tempfile
+import time
 import urllib.request
 import zipfile
 
@@ -75,12 +77,13 @@ def download(package, number, source):
             return data
     errors = []
     for url, digest in source["urls"]:
-        for _ in range(2):
+        for attempt in range(4):
+            time.sleep(2 * attempt)
             try:
                 request = urllib.request.Request(url, headers={"User-Agent": "fetch.py"})
                 with urllib.request.urlopen(request, timeout=60) as answer:
                     data = answer.read()
-            except (OSError, ValueError) as e:
+            except (OSError, ValueError, http.client.HTTPException) as e:   # the last: it broke off
                 errors.append("%s: %s" % (url, e))
                 continue
             if digest and sha256(data) != digest:
