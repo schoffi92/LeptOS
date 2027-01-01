@@ -7,7 +7,7 @@
 | 2027.1a or 2027.1b | TRIM; RatFS writes less often |
 | 2027.1b | Wi-Fi and Bluetooth through USB adapters |
 | 2027.2 | POSIX.1-1996 |
-| 2027.2a | RAID 0 and RAID 1 |
+| 2027.2a | RAID 0, RAID 1 and RAID 10 |
 | 2027.4 | POSIX.1-2001 |
 | 2027.8 | POSIX.1-2008; a swap partition for hibernation and fast boot |
 
@@ -44,7 +44,7 @@ To settle before starting:
 - Firmware: many of these chips need a file from their maker. Whether its
   licence lets LeptOS ship it decides which chips are possible.
 
-## 2027.2a: RAID 0 and RAID 1
+## 2027.2a: RAID 0, RAID 1 and RAID 10
 
 Several disks or partitions used as one, by LeptOS itself (software RAID).
 
@@ -56,11 +56,19 @@ Several disks or partitions used as one, by LeptOS itself (software RAID).
       it makes one.
 - [ ] **A RAID service** between the disk drivers and the file systems: it
       serves the set as one more block device, so RatFS and ext2 need no
-      change, and it claims its disks, so nothing else writes to them.
+      change, and it claims its disks, so nothing else writes to them. A
+      set can be a member of another set: RAID 10 needs that.
 - [ ] **Making and watching a set**: a command and the Disks window; its
       state, a notification when a disk fails, replacing a disk.
 - [ ] **Tests** in a virtual machine with several disks: a disk taken away,
       a power cut in the middle of a write, a rebuild cut off.
+- [ ] **RAID 10**, last: a RAID 0 of RAID 1 pairs, from 4 disks on, with half
+      their space. Reading, writing and copying to a new disk are those of
+      the two above. New are the order at the start (the mirrors first, also
+      with a disk missing), making it in one step, and showing it as one
+      set. Tests: a failed disk in each of two pairs (it goes on), and both
+      disks of one pair (the data is lost, and it says so). Linux's own
+      "raid10" layout is not part of this.
 
 Needs the SATA driver's flush first (2027.1a): without it, the disks of a
 mirror may differ after a power cut and nobody knows.
