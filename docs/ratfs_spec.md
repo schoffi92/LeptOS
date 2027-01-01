@@ -24,6 +24,11 @@ and 0x1007A would be 1.122. This document writes 0.x without the "0.".
 - **0.x:** a new version may be incompatible with the ones before it.
 - **From 1.0 on:** changes are optional or backward compatible. Every later
   1.x handler reads and writes a 1.0 volume.
+- **1.0 is the 0.x of its day:** the version 0.x that is current at LeptOS
+  2027.3 becomes 1.0, with the same format.
+- **0.x may go on after that**, to try what is new. So a higher number is not
+  always the newer format: a 0.x made after 1.0 is not an older 1.0, and a
+  handler must not take it for one.
 
 ---
 

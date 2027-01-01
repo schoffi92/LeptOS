@@ -8,7 +8,7 @@
 | 2027.1c | the Drosophila Scheduler: commands at a set time |
 | 2027.2 | POSIX.1-1996 |
 | 2027.2a | RAID 0, RAID 1 and RAID 10; RatFS 0.12: label, UUID, space for root, checksums, hard links; a full disk; the trash's size and emptying; finding duplicate files |
-| 2027.3 | real hardware: LeptOS on real PCs |
+| 2027.3 | real hardware: LeptOS on real PCs; RatFS 1.0 |
 | 2027.4 | POSIX.1-2001 |
 | 2027.8 | POSIX.1-2008; a swap partition for hibernation and fast boot |
 
@@ -291,16 +291,21 @@ RAID 1 is good to have by then, but not needed for it.
 
 **RatFS 1.0** (0x10000 in the superblock) is the format that stays: changes
 after it are optional or backward compatible (`ratfs_spec.md`, "Version
-numbers"). 0.x may still change in ways an older LeptOS cannot read.
+numbers"). Decided on 1 January 2027: the 0.x that is current at 2027.3 becomes
+1.0. New 0.x versions may come after it, to try what is new; they may change
+in ways another LeptOS cannot read.
 
 - [ ] Programs show the version as 0.12 and 1.0, not 12 and 65536 (`fsinfo`,
       `fs`, `fsck.ratfs`).
 - [ ] From 1.0 on a server refuses only another major number, or a feature
       flag that says so; today it refuses every newer version.
-
-To settle before starting:
-
-- When 1.0 comes. Proposed: with 2027.3, before people keep files on real PCs.
+- [ ] **The step to 1.0**: a volume of the 0.x that became 1.0, or an older
+      one, is upgraded when it is mounted to write. A later 0.x never is: its
+      format is another.
+- [ ] `mkfs.ratfs`, `diskinit` and the installer make 1.x. A later 0.x only by
+      an option of `mkfs.ratfs`, with a warning, and never for the system's
+      root.
+- [ ] What proves itself in 0.x comes into 1.x as an optional feature.
 
 ## 2027.8: hibernation and fast boot
 
