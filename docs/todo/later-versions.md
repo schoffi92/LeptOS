@@ -7,7 +7,7 @@
 | 2027.1a or 2027.1b | TRIM; RatFS writes less often |
 | 2027.1b | Wi-Fi and Bluetooth through USB adapters |
 | 2027.2 | POSIX.1-1996 |
-| 2027.2a | RAID 0, RAID 1 and RAID 10; RatFS version 12: label, UUID, space for root, checksums, hard links; `/tmp` in memory; finding duplicate files |
+| 2027.2a | RAID 0, RAID 1 and RAID 10; RatFS version 12: label, UUID, space for root, checksums, hard links; a full disk; finding duplicate files |
 | 2027.4 | POSIX.1-2001 |
 | 2027.8 | POSIX.1-2008; a swap partition for hibernation and fast boot |
 
@@ -148,16 +148,14 @@ dialogs pass their answers through it: with a full disk a file dialog's answer
 is lost, and a settings window opens with the defaults in place of the user's
 values.
 
-Space set aside on the disk for temporary files could be filled as well.
-Better is not to need the disk:
+Decided on 1 January 2027: `/tmp` stays on the disk, where large files have
+room (`init` empties it at every start). What is small and only goes from one
+program to another uses shared memory instead:
 
-- [ ] **`/tmp` in memory**, a small file system of its own, empty at every
-      start. Programs need no change. It also spares an SSD many writes.
-- [ ] **Limits**, as it takes memory: a share of the memory for all of it, a
-      smaller one for each user, and a part only root can use.
-- [ ] **Large temporary files** go to the disk: `/var/tmp`, or `~/.tmp` of the
-      user. Look through the programs that write such files to `/tmp` (mail,
-      archives, the C compiler).
+- [ ] **Dialogs and settings windows without `/tmp`**: a form's values and a
+      dialog's answer go through shared memory. Most of it is in one place
+      (`src/user/lib/gfx.c`); the settings programs write their values files
+      themselves.
 - [ ] **A warning** when the disk is nearly full, with a way to the trash and
       to the duplicate files (below).
 - [ ] **Settings are saved whole or not at all**: check that every program
@@ -167,11 +165,6 @@ Better is not to need the disk:
       a file dialog, delete a file.
 
 With the 5% for root, the system's own files have room as well.
-
-To settle before starting:
-
-- How much memory: proposed, a quarter of it at most, and half of that for
-  one user.
 
 ## 2027.2a: finding duplicate files
 
