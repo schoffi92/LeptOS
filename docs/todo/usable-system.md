@@ -27,7 +27,8 @@ cable, not on any laptop.
       but a browser such as Chromium or Firefox also needs most of the calls
       in the next section.
 - [ ] **Laptops:** sleep, battery status, touchpads on I2C. None of these was
-      found in the source.
+      found in the source. Planned for 2027.2d to 2027.2v
+      ([later-versions.md](later-versions.md)).
 
 ## Needed to run more software
 
@@ -50,8 +51,8 @@ cable, not on any laptop.
 - [ ] **Updates over the internet.** The Software Center installs and
       updates apps, and brings system updates, from signed sources. LeptOS's
       own, <https://leptos.schoffi.hu/>, is built in; the site is not up yet.
-- [ ] **Disk encryption.**
-- [ ] **Secure Boot:** LeptOS is unsigned.
+- [ ] **Disk encryption.** Planned for 2027.2m.
+- [ ] **Secure Boot:** LeptOS is unsigned. Planned for 2027.2u.
 - [ ] **Editing text documents:** DOCX and ODT can be viewed, not edited
       ([office.md](../office.md)).
 - [ ] **A Bluetooth driver**: USB adapters first, then keyboards, mice,

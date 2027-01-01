@@ -11,6 +11,26 @@
 | 2027.2a | **RatFS 0.12**: a journal for all metadata, label, UUID, space for root, checksums, hard links; a full disk; the trash's size and emptying; finding duplicate files |
 | 2027.2b | **RAID 0, RAID 1 and RAID 10** |
 | 2027.2c | **Bluetooth through USB adapters** |
+| 2027.2d | **An ACPI interpreter**; the power button of laptops |
+| 2027.2e | **Touchpads on I2C**; gestures on PS/2 touchpads; a Touchpad page in Settings |
+| 2027.2f | **Built-in Wi-Fi: Intel**; the aeroplane key; networks with a login page |
+| 2027.2g | **Battery, lid and brightness**; the sound moves between loudspeakers and headphones |
+| 2027.2h | **Saving power**; power profiles in the tray |
+| 2027.2i | **Sleep (S3)**; what closing the lid does, in Settings |
+| 2027.2j | **Sleep on newer laptops (S0ix)** |
+| 2027.2k | **Scaling for sharp screens** |
+| 2027.2l | **Several screens**; the screen key (Super+P) |
+| 2027.2m | **Disk encryption** |
+| 2027.2n | **Built-in Wi-Fi: Realtek, MediaTek** |
+| 2027.2o | **Built-in sound of newer laptops**; a key that mutes the microphone |
+| 2027.2p | **Webcams**; the Camera app; the tray shows who watches |
+| 2027.2q | **USB-C docks and network over USB** |
+| 2027.2r | **AMD graphics** |
+| 2027.2s | **Card readers and eMMC** |
+| 2027.2t | **Touchscreens and pens**; a keyboard on the screen |
+| 2027.2u | **Secure Boot** |
+| 2027.2v | **VPN (WireGuard)** |
+| 2027.2w to 2027.2z | free: for what the trials on laptops show |
 | 2027.3 | **real hardware**: LeptOS on real PCs; RatFS 1.0 |
 | 2027.4 | **POSIX.1-2001** |
 | 2027.8 | POSIX.1-2008; a swap partition for hibernation and fast boot |
@@ -307,6 +327,175 @@ To settle before starting:
   what was being written and not the whole disk.
 
 RAID is no backup: a deleted file is gone from both disks.
+
+## 2027.2d to 2027.2z: laptops
+
+Decided on 2 January 2027: what a laptop needs, one large change for each
+version. The order is by what needs what, then by how much a laptop misses it.
+
+### 2027.2d: an ACPI interpreter
+
+- [ ] **The interpreter** for the firmware's own programs (AML). Today LeptOS
+      reads tables only, and takes one value, for switching off, out of the
+      DSDT. Battery, lid, touchpad, brightness keys and sleep are all
+      described in AML: the versions after this one need it.
+- [ ] **Events from the firmware** (the SCI, GPEs), and the embedded
+      controller, through which most laptops tell them.
+- [ ] Small: the power button where it is a device in AML.
+
+### 2027.2e: touchpads on I2C
+
+- [ ] **The I2C controllers** of Intel's and AMD's chipsets, and the GPIO pins
+      touchpads use for interrupts.
+- [ ] **HID over I2C**: touchpads, and keyboards connected so. The HID parser
+      of the gamepads is there.
+- [ ] **Gestures**: tap to click, two fingers to scroll and for the right
+      button, and ignoring the palm while typing.
+- [ ] Medium: the same for PS/2 touchpads (Synaptics, Elan), which are plain
+      mice today.
+- [ ] Settings: speed, direction of scrolling, tapping, off while a mouse is
+      there.
+
+### 2027.2f: built-in Wi-Fi: Intel
+
+- [ ] **Intel's Wi-Fi cards** (PCI Express), the most common in laptops, on
+      the Wi-Fi part made for USB adapters in 2027.1b.
+- [ ] Small: the aeroplane key and switch, for Wi-Fi and Bluetooth.
+- [ ] Small: a network that wants a login page (hotels, trains): say so and
+      open it.
+
+### 2027.2g: battery, lid and brightness
+
+- [ ] **Battery**: level, time left and charging in the tray; a warning when
+      low; before it is empty, save and switch off. `SDL_GetPowerInfo` and the
+      Lua module get it too.
+- [ ] **Lid**: opened and closed; locks the screen until there is sleep.
+- [ ] **Brightness**: the keys, and a slider in the Display panel (Intel
+      graphics; others through ACPI).
+- [ ] Small: headphones switch the loudspeakers off. Today every output with
+      a way to the converter is on.
+
+### 2027.2h: saving power
+
+- [ ] **The processor slower and deeper asleep when idle**: its own frequency
+      control (HWP, CPPC) and the deep idle states. Today idle is `hlt`.
+- [ ] **No tick when nothing happens**: it comes 100 times a second today.
+- [ ] **Devices asleep** when unused: USB, sound, network, NVMe and SATA links.
+- [ ] **Heat**: temperatures, fans where the system has to set them, slowing
+      down before the processor gets too hot.
+- [ ] Small: saving, balanced, fast, in the tray.
+
+### 2027.2i: sleep (S3)
+
+- [ ] **Every driver puts its device to sleep and sets it up again.** The
+      largest part. Hibernation (2027.8) needs the same.
+- [ ] **The kernel** saves the processors and comes back from the firmware.
+- [ ] **When**: the lid, a key, the menu, after some minutes; wake by lid, key
+      and power button. The screen is locked when it wakes.
+
+### 2027.2j: sleep on newer laptops (S0ix)
+
+- [ ] Many laptops since about 2020 have no S3: LeptOS stays on, with all
+      devices in their deepest state. It needs 2027.2h and 2027.2i, and one
+      device that stays awake empties the battery.
+
+### 2027.2k: scaling for sharp screens
+
+- [ ] **Everything 1.25 to 2 times as large**: windows, icons, pointer and
+      text, in the Display panel. Today only the text can be larger. Apps that
+      do not know about it are enlarged by the display.
+
+### 2027.2l: several screens
+
+- [ ] **A monitor or projector beside the panel**: the same picture, or a
+      larger desktop, each with its own size and scale. The Intel driver has
+      to set a mode from nothing, which it does not do today.
+- [ ] **Plugging in and out** while it runs; windows come back to the screen
+      that is left.
+- [ ] Small: a key to choose (Super+P).
+
+### 2027.2m: disk encryption
+
+- [ ] **A lost laptop gives nothing away**: the root and the home folders
+      encrypted, a passphrase at the start, in the installer. Made and opened
+      by a service between disk and file system, like RAID.
+- [ ] ext2 volumes, and a second passphrase to recover.
+
+### 2027.2n: built-in Wi-Fi: Realtek, MediaTek
+
+- [ ] The cards of the other common makers, one family at a time.
+
+### 2027.2o: built-in sound of newer laptops
+
+- [ ] **Sound behind a signal processor** (Intel SOF, AMD ACP): newer laptops
+      have loudspeakers and microphones there and not on HD Audio. The
+      processor needs firmware.
+- [ ] Small: a key that mutes the microphone, with its lamp.
+
+### 2027.2p: webcams
+
+- [ ] **USB video** (UVC), which built-in webcams are as well: isochronous
+      transfers inwards for video.
+- [ ] **Who may watch**: a program asks, and the tray shows it, as for the
+      microphone.
+- [ ] Small: a Camera app; SDL2's and FFmpeg's input.
+
+### 2027.2q: USB-C docks and network over USB
+
+- [ ] **Network over USB**: adapters (CDC, Realtek, ASIX) and a phone's
+      tethering.
+- [ ] **USB-C**: screens through it, charging shown, docks plugged in and out.
+
+### 2027.2r: AMD graphics
+
+- [ ] **AMD Radeon**: modes, brightness, several screens, sleep. Until then
+      such a laptop runs on the firmware's picture, without these.
+
+### 2027.2s: card readers and eMMC
+
+- [ ] **SD host controllers** (SDHCI) and Realtek's card readers on PCI
+      Express. Readers on USB work already.
+- [ ] **eMMC**, the only disk of many cheap laptops: also for the installer
+      and as the system's disk.
+
+### 2027.2t: touchscreens and pens
+
+- [ ] **Touch and pen** through I2C and USB: taps, scrolling, pressure in
+      Paint; MGF gets touch events.
+- [ ] Medium: a keyboard on the screen; the picture turns with the laptop.
+
+### 2027.2u: Secure Boot
+
+- [ ] LeptOS starts without switching Secure Boot off: a signed first step,
+      then only kernels signed by LeptOS. Needs a signature from outside the
+      project (Microsoft's, for the first step), or the user's own key in the
+      firmware.
+
+### 2027.2v: VPN (WireGuard)
+
+- [ ] WireGuard in `netd`, with a page in the Network panel, for work in
+      networks one does not trust.
+
+### For all of them
+
+To settle before starting:
+
+- **A laptop to test with.** Virtual machines show only a part: VirtualBox has
+  a battery, QEMU can sleep (S3), and USB devices can be passed through.
+  Touchpads on I2C, built-in Wi-Fi, brightness and saving power need the real
+  thing. So a first trial on a laptop without files that matter would come
+  before 2027.3, from 2027.2d on. Choose one common model and finish it first.
+- **Firmware**: Wi-Fi cards, sound processors and AMD's graphics need files
+  from their makers. Whether the licence lets LeptOS ship them is to be
+  checked for each; the public repository only says where they are.
+- **The ACPI interpreter**: our own, or one of the free ones (ACPICA, uACPI).
+  Proposed: one of those. Firmware has many faults that they know how to
+  live with.
+- Bluetooth in laptops is mostly connected as a USB device inside, so the
+  driver of 2027.2c should do for it.
+
+Not planned: fingerprint readers (few have documents), and modems for mobile
+networks.
 
 ## 2027.3: real hardware
 
