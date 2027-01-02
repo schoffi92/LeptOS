@@ -39,6 +39,37 @@
 **Bold** is a version's large change. Decided on 1 January 2027: a version has
 one large change at most. What is next to it is small, or of medium size.
 
+## For every 2027.x: apps made for 2027.1 keep running
+
+Decided on 2 January 2027: an app made for 2027.1 runs on every later 2027.x,
+as it is: not built again, not packed again. New things are added beside the
+old ones. So these stay as they are in 2027.1, or only grow:
+
+- **System calls**: numbers, arguments, results, and the structures in
+  `rat/abi.h`. A longer structure needs a new call, or its size in the call.
+- **The system's services** (files, display, sound, network, input and the
+  rest): their messages. Static programs have the 2027.1 side built in.
+- **The libraries in `/lib`**: functions, structures, constants. An
+  incompatible change gets a new soname, and the old library stays on the
+  system beside it (`docs/shared_libraries.md`, "Versions"). That goes for
+  other projects' libraries too, when a new release of theirs comes in.
+- **The C library's types**: `struct stat`, `time_t`, `sigset_t`, `fd_set`,
+  `pthread_mutex_t` and so on. POSIX 1996, 2001 and 2008 must fit in.
+- **Lua**: the language's version (5.x) and the functions of our modules.
+- **Packs**: the manifest's fields, signatures, the folders an app finds its
+  files and settings in, and the commands scripts use, with their options.
+
+- [ ] **Keep the 2027.1 devkit and packs** made with it: C, C++, Lua, static
+      and shared, with a window, sound, network, threads; some of the DevKit's
+      ports, clang among them.
+- [ ] **A test for each release**: these packs, unchanged, are installed and
+      run on it. One that fails holds the release back.
+- [ ] **A check while building**: the sizes of public structures, the call
+      numbers and the libraries' functions against a list from 2027.1.
+
+The exception is a security hole that cannot be closed otherwise; the release
+notes then name what stops working.
+
 ## 2027.1a and 2027.1b: disks and SSDs
 
 - [ ] **SATA flush** (2027.1a). No flush was found in `ahcid`: check, and

@@ -60,6 +60,10 @@ Software Center. The wider list is in [usable-system.md](usable-system.md).
       compiler. Tried on 2 January: the kernel refused programs over 16 MiB
       (clang is 94; now 256 MiB at most), and the packs of clang and CMake
       from December crash, as said above. Each needs its licence texts.
+- [ ] **What apps see is final with 2027.1**: every later 2027.x must run
+      the apps made for it (`later-versions.md`). An incompatible change to
+      a library, a call or a structure comes before the release or not in
+      2027.x. Keep the release's devkit and packs for the later tests.
 - [ ] **All tests on the release build**: the boot tests, the checks on the
       build machine, the simulator's and the DevKit's.
 - [x] **A new user's first hour**, from the ISO, 31 December 2026, in
