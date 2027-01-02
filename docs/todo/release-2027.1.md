@@ -91,11 +91,12 @@ Software Center. The wider list is in [usable-system.md](usable-system.md).
 - [x] **Licences**: the exception for programs, in `LICENSE`, confirmed on
       31 December 2026: apps for LeptOS may be closed source.
 - [ ] **Release notes** (draft: [release-notes-2027.1.md](../release-notes-2027.1.md);
-      open: the ISO's address and its SHA-256): what LeptOS is, what it needs, how to try it, and
+      open: the ISO's SHA-256): what LeptOS is, what it needs, how to try it, and
       what does not work: no Wi-Fi, no Bluetooth, no browser with
       JavaScript; that it is tested in virtual machines and meant for them.
 
-- [ ] **The source on GitHub**, the ISO on the author's site. `pack_release.bat`
+- [ ] **The source on GitHub**, the ISO at
+      <https://leptos.schoffi.hu/leptos-2027.1.iso>. `pack_release.bat`
       makes `release\leptos-2027.1.iso` and its `.sha256`.
       - [x] No bought or downloaded artwork in the repository or the ISO:
         the Retro theme's icons are drawn by `tools/retroicons` now;

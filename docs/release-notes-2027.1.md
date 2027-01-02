@@ -103,7 +103,7 @@ LeptOS comes without any warranty. Keep a copy of files that matter to you.
 
 ## Download and contact
 
-- Download: `leptos-2027.1.iso`, from *(address on the author's site)*
+- Download: <https://leptos.schoffi.hu/leptos-2027.1.iso>
 - Its SHA-256: *(from the final build)*
 - Source code: <https://github.com/schoffi92/LeptOS>
 - Source code of GRUB, which starts LeptOS (Debian's, version

@@ -378,7 +378,9 @@ makes the folder to upload (`mk/site.mk`): the ISO's packs without the test
 packs, the patches named, and the signed list. Upload `packs/` and `patches/`
 first, `index.json` and `index.json.minisig` last: until then visitors have the
 old list. The list is good for 90 days (`SITE_DAYS`); make and upload it anew
-before they are over. An app is offered as an update only if the version in its
+before they are over. The release's ISO is on the same server, beside
+`index.json`: `build/site/` does not hold it, so an upload must not delete what
+else is there. An app is offered as an update only if the version in its
 manifest is higher.
 
 Who builds LeptOS with keys of their own needs a site of their own, or none:
