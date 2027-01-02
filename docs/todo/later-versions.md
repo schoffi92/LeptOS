@@ -7,6 +7,7 @@
 | 2027.1c | **memory and locks shared between programs**; the Drosophila Scheduler: commands at a set time |
 | 2027.1d | **local sockets** (`AF_UNIX`) |
 | 2027.1e | **shared writable file mappings** |
+| 2027.1f | names of computers: `/etc/hosts`, and more to choose for DNS |
 | 2027.2 | **POSIX.1-1996** |
 | 2027.2a | **RatFS 0.12**: a journal for all metadata, label, UUID, space for root, checksums, hard links; a full disk; the trash's size and emptying; finding duplicate files |
 | 2027.2b | **RAID 0, RAID 1 and RAID 10** |
@@ -155,6 +156,36 @@ search and `trashratd` (2027.2a) need it.
 To settle before starting:
 
 - Whether a user's jobs run only while that user is logged in, or always.
+
+## 2027.1f: `/etc/hosts` and DNS
+
+Today names are looked up only at one DNS server, the network's (DHCP) or the
+one set in `/etc/network`. Only `localhost` is known without it. Of medium
+size: most of it is in `netd`, so every program has it at once.
+
+- [ ] **`/etc/hosts`**: lines `address name other-names`, looked at before
+      DNS. The file as shipped has `localhost` and the computer's own name.
+      Only root changes it, and `netd` takes a change at once.
+- [ ] **Names for addresses** too: `getnameinfo` and `gethostbyaddr` look in
+      the file first, then ask DNS.
+- [ ] **Several DNS servers** (up to three), by hand or from DHCP, which often
+      names two: the next is asked when one does not answer.
+- [ ] **A search domain**, by hand or from DHCP: `printer` finds
+      `printer.home.example`.
+- [ ] **The Network panel**: DNS from the network or one's own servers, the
+      search domain, and a page for the names in `/etc/hosts`.
+- [ ] **`netcfg`**: `dns` with several addresses, `search`, and `flush` to
+      forget the answers kept. A lookup command that answers as programs see
+      it, with `/etc/hosts`: `nslookup` asks the DNS server only.
+- [ ] **Longer answers**: DNS over TCP when an answer does not fit into one
+      datagram.
+- [ ] **Tests**: `/etc/hosts` before DNS, a wrong line, a server that does not
+      answer, a change while it runs.
+
+To settle before starting:
+
+- Encrypted DNS (DNS over TLS or HTTPS), so that the network does not see
+  which names are looked up. Proposed: later, it is a larger change.
 
 ## 2027.2a: RatFS 0.12
 

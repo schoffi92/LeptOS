@@ -78,10 +78,11 @@ Software Center. The wider list is in [usable-system.md](usable-system.md).
 - [ ] **The update source**, <https://leptos.schoffi.hu/>.
       - [x] On the ISO as the Software Center's first source, with the build's
         keys (`patching.md`, "The update source").
-      - [ ] The name in DNS, and a web server with a certificate: on 1 January
-        2027 the name did not exist yet.
-      - [ ] A signed list there, made with the final keys, and tried from
-        LeptOS. Its time is limited (90 days): renew it before.
+      - [x] The name in DNS, and a web server with a certificate.
+      - [x] Tried from LeptOS on 2 January 2027: the list, two apps installed
+        (the largest among them), the window.
+      - [ ] The list and packs of the release there, made with the final keys
+        (`make update-site`). Its time is limited (90 days): renew it before.
       - [x] Apps that came with LeptOS are updated from it too, if the
         source's own key signed them.
       - [x] `make update-site` makes the folder to upload.

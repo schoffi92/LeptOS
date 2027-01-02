@@ -50,7 +50,7 @@ cable, not on any laptop.
 
 - [ ] **Updates over the internet.** The Software Center installs and
       updates apps, and brings system updates, from signed sources. LeptOS's
-      own, <https://leptos.schoffi.hu/>, is built in; the site is not up yet.
+      own, <https://leptos.schoffi.hu/>, is built in.
 - [ ] **Disk encryption.** Planned for 2027.2m.
 - [ ] **Secure Boot:** LeptOS is unsigned. Planned for 2027.2u.
 - [ ] **Editing text documents:** DOCX and ODT can be viewed, not edited
