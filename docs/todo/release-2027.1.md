@@ -55,6 +55,11 @@ Software Center. The wider list is in [usable-system.md](usable-system.md).
       fresh sources, installed and tried on 1 January 2027: 24 ports and
       the examples; again with the release candidate. Not built since:
       Linux, clang, Rust (ripgrep, fd, bat, hexyl), V8, Node.
+- [ ] **The ports' packs on the update site**, signed with the release's pack
+      key, so that Software Center offers them: above all clang, a C and C++
+      compiler. Tried on 2 January: the kernel refused programs over 16 MiB
+      (clang is 94; now 256 MiB at most), and the packs of clang and CMake
+      from December crash, as said above. Each needs its licence texts.
 - [ ] **All tests on the release build**: the boot tests, the checks on the
       build machine, the simulator's and the DevKit's.
 - [x] **A new user's first hour**, from the ISO, 31 December 2026, in

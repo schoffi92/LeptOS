@@ -37,7 +37,7 @@ struct task;
 #define PROCESS_USER_WATCHERS 8     /* of them for programs that are not root's:
                                        the rest is the system services' */
 #define PROCESS_MAX_PER_USER 256    /* not root's */
-#define SPAWN_IMAGE_MAX ((uint64_t)16 << 20)   /* 16 MiB: fits large packaged apps (e.g. Doom) */
+#define SPAWN_IMAGE_MAX ((uint64_t)256 << 20)  /* 256 MiB: clang is 94, CMake and Node over 30 */
 
 struct interrupt_frame;
 
