@@ -8,6 +8,8 @@
 #       and patches/ first, index.json and index.json.minisig last.
 #       SITE_PATCHES="<a.lpatch> ..."   the system patches to offer
 #       SITE_DAYS=90                    how long the list is good
+#       SITE_NEEDS_OS=2027.1            the oldest LeptOS the packs run on: this
+#                                       one, unless they were tried on an older
 #
 # The home page is src/site/index.html. It offers the ISO once
 # pack_release.bat has made release/leptos-<version>.iso and its .sha256, and
@@ -19,6 +21,7 @@
 SITE_DIR   := $(OUT_DIR)/site
 SITE_WORK  := $(BUILD_DIR)/site
 SITE_DAYS  ?= 90
+SITE_NEEDS_OS ?= $(LEPTOS_VERSION)
 SITE_ISO   := release/leptos-$(LEPTOS_VERSION).iso
 SITE_PACKS := $(filter-out $(BUILD_DIR)/tests.lapp $(BUILD_DIR)/greet.lapp,$(ISO_PACKS))
 
@@ -40,8 +43,8 @@ update-site: src/site/index.html $(SITE_PACKS) $(SITE_PATCHES) $(MKREPO) $(HOST_
 	mkdir -p $(SITE_WORK)/packs $(SITE_WORK)/patches $(SITE_DIR)
 	cp $(SITE_PACKS) $(SITE_WORK)/packs/
 	$(if $(strip $(SITE_PATCHES)),cp $(SITE_PATCHES) $(SITE_WORK)/patches/)
-	printf '{ "id": "leptos", "title": "LeptOS", "days": %s,\n  "app_key": "%s", "app_pub": "%s", "system_pub": "%s" }\n' \
-	    '$(SITE_DAYS)' '$(PACK_KEY)' '$(abspath $(PACK_PUB))' '$(abspath $(PATCH_PUB))' > $(SITE_WORK)/repo.json
+	printf '{ "id": "leptos", "title": "LeptOS", "days": %s, "needs_os": "%s",\n  "app_key": "%s", "app_pub": "%s", "system_pub": "%s" }\n' \
+	    '$(SITE_DAYS)' '$(SITE_NEEDS_OS)' '$(PACK_KEY)' '$(abspath $(PACK_PUB))' '$(abspath $(PATCH_PUB))' > $(SITE_WORK)/repo.json
 	PATH="$(abspath $(dir $(HOST_MINISIGN))):$$PATH" $(MKREPO) $(SITE_WORK)
 	cp -r $(SITE_WORK)/packs $(SITE_WORK)/patches $(SITE_WORK)/index.json $(SITE_WORK)/index.json.minisig $(SITE_DIR)/
 	drop() { set -- "$$@" -e "/<!--$$1-->/,/<!--\/$$1-->/d"; shift; sed "$$@"; }; \

@@ -386,6 +386,12 @@ before they are over. The release's ISO is on the same server, beside
 else is there. An app is offered as an update only if the version in its
 manifest is higher.
 
+Each app in the list has `"needs_os"`, the oldest LeptOS it runs on: the one
+the packs were built with, or `SITE_NEEDS_OS=2027.1` if they were tried on
+that. An older LeptOS shows the app, but neither installs it nor announces it
+as an update. There is no newest version: apps made for 2027.1 run on every
+later 2027.x.
+
 Who builds LeptOS with keys of their own needs a site of their own, or none:
 
 ```
