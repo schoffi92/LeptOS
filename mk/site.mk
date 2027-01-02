@@ -6,6 +6,11 @@
 #       (mk/drive.mk): the packs of the ISO, without the test packs, and
 #       their list, signed with PACK_KEY, and the home page. Upload packs/
 #       and patches/ first, index.json and index.json.minisig last.
+#         packs/2027.1/      the oldest LeptOS these packs run on
+#         patches/2027.1/    the LeptOS these patches are put on
+#       Packs of releases before, in release/packs/<version>/ (copied there
+#       from build/site/packs/ after each release), are offered too: an
+#       older LeptOS goes on getting its apps.
 #       SITE_PATCHES="<a.lpatch> ..."   the system patches to offer
 #       SITE_DAYS=90                    how long the list is good
 #       SITE_NEEDS_OS=2027.1            the oldest LeptOS the packs run on: this
@@ -41,8 +46,13 @@ $(HOST_MINISIGN): src/user/apps/minisign/minisign.c $(HOST_SIGN_SRC) src/user/li
 update-site: src/site/index.html $(SITE_PACKS) $(SITE_PATCHES) $(MKREPO) $(HOST_MINISIGN) $(PACK_PUB) $(PATCH_PUB)
 	rm -rf $(SITE_WORK)/packs $(SITE_WORK)/patches $(SITE_DIR)
 	mkdir -p $(SITE_WORK)/packs $(SITE_WORK)/patches $(SITE_DIR)
-	cp $(SITE_PACKS) $(SITE_WORK)/packs/
-	$(if $(strip $(SITE_PATCHES)),cp $(SITE_PATCHES) $(SITE_WORK)/patches/)
+	mkdir -p $(SITE_WORK)/packs/$(SITE_NEEDS_OS)
+	cp $(SITE_PACKS) $(SITE_WORK)/packs/$(SITE_NEEDS_OS)/
+	for d in release/packs/*/; do \
+	    if [ -d "$$d" ] && [ "$$(basename "$$d")" != '$(SITE_NEEDS_OS)' ]; then cp -r "$$d" $(SITE_WORK)/packs/ || exit 1; fi; done
+	for p in $(SITE_PATCHES); do \
+	    v=$$(python3 -c 'import json, sys, zipfile; print(json.loads(zipfile.ZipFile(sys.argv[1]).read("manifest.json"))["from"])' "$$p") && \
+	    mkdir -p "$(SITE_WORK)/patches/$$v" && cp "$$p" "$(SITE_WORK)/patches/$$v/" || exit 1; done
 	printf '{ "id": "leptos", "title": "LeptOS", "days": %s, "needs_os": "%s",\n  "app_key": "%s", "app_pub": "%s", "system_pub": "%s" }\n' \
 	    '$(SITE_DAYS)' '$(SITE_NEEDS_OS)' '$(PACK_KEY)' '$(abspath $(PACK_PUB))' '$(abspath $(PATCH_PUB))' > $(SITE_WORK)/repo.json
 	PATH="$(abspath $(dir $(HOST_MINISIGN))):$$PATH" $(MKREPO) $(SITE_WORK)

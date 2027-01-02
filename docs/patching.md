@@ -386,11 +386,17 @@ before they are over. The release's ISO is on the same server, beside
 else is there. An app is offered as an update only if the version in its
 manifest is higher.
 
-Each app in the list has `"needs_os"`, the oldest LeptOS it runs on: the one
-the packs were built with, or `SITE_NEEDS_OS=2027.1` if they were tried on
-that. An older LeptOS shows the app, but neither installs it nor announces it
-as an update. There is no newest version: apps made for 2027.1 run on every
-later 2027.x.
+The folders are by version: `packs/2027.1/` has the packs whose oldest LeptOS
+is 2027.1, `patches/2027.1/` the patches put on 2027.1. In the list that is
+each app's `"needs_os"`. It is the version the packs were built with, or
+`SITE_NEEDS_OS=2027.1` if they were tried on that. An older LeptOS shows such an
+app, but neither installs it nor announces it as an update.
+
+After a release, copy its `build/site/packs/<version>` to `release/packs/`: the
+next lists then offer these packs too, and each LeptOS takes the newest that
+run on it. Apps made for 2027.1 run on every later 2027.x. On 2028.1 they may
+not: from another year's LeptOS they come with a warning, or not at all if
+`info/` names their `"last_os"` (`software-center.md` in the DevKit).
 
 Who builds LeptOS with keys of their own needs a site of their own, or none:
 
