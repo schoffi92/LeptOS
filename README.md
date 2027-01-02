@@ -24,7 +24,7 @@ the image, `/usr/share/licenses`).
 ### Kernel
 
 - Boot (long mode setup, Multiboot2 info parsing)
-- Interrupt handling (IDT, the PIC, the local APIC, MSI and MSI-X for PCI devices; `docs/interrupts.md`); the clock from the HPET or ACPI PM timer, the tick from the local APIC timer; a relocatable kernel using all the RAM; a panic screen and a crash record that survives a restart (`docs/boot.md`); every processor core started at boot and running user threads, under a big kernel lock (`ncpus=`, `/proc/cpuinfo`; `docs/smp.md`)
+- Interrupt handling (IDT, the PIC, the local APIC, MSI and MSI-X for PCI devices; `docs/interrupts.md`); drivers as programs outside the kernel, and how to write one (`docs/driver_development.md`); the clock from the HPET or ACPI PM timer, the tick from the local APIC timer; a relocatable kernel using all the RAM; a panic screen and a crash record that survives a restart (`docs/boot.md`); every processor core started at boot and running user threads, under a big kernel lock (`ncpus=`, `/proc/cpuinfo`; `docs/smp.md`)
 - ACPI tables from the boot loader (UEFI) or the BIOS area; restart through the ACPI reset register
 - Memory management (physical memory, paging, heap)
 - Scheduler, system calls, IPC; threads, with each thread's x87, SSE and AVX registers saved at every switch (XSAVE where the CPU has it; `docs/threads.md`)

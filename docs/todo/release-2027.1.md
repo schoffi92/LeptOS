@@ -60,6 +60,11 @@ Software Center. The wider list is in [usable-system.md](usable-system.md).
       compiler. Tried on 2 January: the kernel refused programs over 16 MiB
       (clang is 94; now 256 MiB at most), and the packs of clang and CMake
       from December crash, as said above. Each needs its licence texts.
+      Built anew the same day and tried in LeptOS: clang builds C and C++
+      programs, also with Make, Ninja and CMake; 19 others and the four
+      Rust tools start. `make update-site` takes them from
+      `release/ports/`. Linux needs nested paging, which VirtualBox does
+      not pass on: it only installs there.
 - [ ] **What apps see is final with 2027.1**: every later 2027.x must run
       the apps made for it (`later-versions.md`). An incompatible change to
       a library, a call or a structure comes before the release or not in
