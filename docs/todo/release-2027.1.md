@@ -65,8 +65,10 @@ Software Center. The wider list is in [usable-system.md](usable-system.md).
       Rust tools start, V8 and Node run a script. `make update-site` takes them from
       `release/ports/`. Linux needs nested paging, which VirtualBox does
       not pass on: it only installs there. Node and clang were installed
-      by the Software Center from the finished folder (56 apps). Left: the
-      upload, and all of them again with the release candidate.
+      by the Software Center from the finished folder (56 apps). Uploaded on
+      2 January: every pack on the site is the one in the signed list, and
+      clang installed from there. Left: all of them again with the release
+      candidate.
 - [ ] **What apps see is final with 2027.1**: every later 2027.x must run
       the apps made for it (`later-versions.md`). An incompatible change to
       a library, a call or a structure comes before the release or not in

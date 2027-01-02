@@ -142,7 +142,62 @@ To settle before starting:
 - The release of libc++: 12.0.1 (2021) was chosen for GCC 9. The build machine
   has GCC 14, so a newer one is possible, with more of C++20 and 23.
 
-There is no C++ compiler on LeptOS: TinyCC is for C.
+The ISO has no C++ compiler (TinyCC is for C); clang comes from the Software
+Center.
+
+## In the DevKit, after the release of 2027.1: MGF for Rust
+
+Decided on 2 January 2027: a Rust crate, `mgf`, becomes a part of the DevKit,
+so that developers can release apps with windows for LeptOS in Rust. Nothing
+in LeptOS changes for it, so it waits for no version. Tried the same day: a
+Rust program with a window, a label and a button, whose handler is a closure,
+ran on LeptOS with functions of `mgf.h` declared by hand.
+
+- [ ] **`leptos-cargo` links it by itself**: today a program needs
+      `--allow-shlib-undefined`, since `libmgf.so` uses other libraries.
+- [ ] **The raw layer**: every function, type and constant of `mgf.h`, made
+      from the header by a script, so that a new devkit renews it.
+- [ ] **The safe layer**: windows, widgets, menus, lists and dialogs as types,
+      handlers as closures. A program without `unsafe` must not be able to
+      use a widget MGF has destroyed, or MGF from a second thread; a panic
+      in a handler must not pass through C.
+- [ ] **For a whole app**: translations (`libintl`), the system's file dialogs,
+      a pack with its licence texts.
+- [ ] A template, a guide, an example, and tests on LeptOS itself.
+- [ ] It keeps the rule above: an app made with it for 2027.1 runs on every
+      later 2027.x. It uses only what `mgf.h` of 2027.1 has, or says what
+      needs a newer one.
+
+Rust programs are made on Linux until the compiler runs on LeptOS: the next
+section.
+
+## In the DevKit, after 2027.1a: the Rust compiler on LeptOS
+
+Decided on 2 January 2027: `rustc` and `cargo` become a package for LeptOS, in
+the Software Center, as a port in the DevKit (beside `ports/rust`, which runs on
+Linux and makes programs for LeptOS, as `ports/clang-native` is beside
+`ports/clang`). With it an app in Rust can be written and built on LeptOS.
+
+The compiler is large: on Linux its own library is 149 MB and LLVM's 208. It
+loads procedural macros (`serde`'s, `clap`'s) as shared libraries. Hence:
+
+- [ ] **First 2027.1a**: panics through shared libraries need
+      `dl_iterate_phdr`; `cargo` needs more than 32 open files. Without the
+      first, a compiler in one piece may do; macros are to be tried then.
+- [ ] **More arguments for a started program**: 64, and 4096 bytes with the
+      environment, today. `cargo` gives `rustc` more than that, so LeptOS's
+      limit grows, or `cargo` puts them into a file.
+- [ ] **Starting large programs faster**: clang, 94 MB, takes some 4 seconds
+      each time, as all of its file is read first. `cargo` starts `rustc` once
+      for every crate.
+- [ ] **`cargo`**: its download of crates (libcurl, TLS), git, and a lock on
+      its folders (LeptOS has no `flock`).
+- [ ] **LLVM** built for LeptOS as `clang-native` does, for x86 only; the
+      linker is lld, from the pack itself.
+- [ ] **The `libc` crate and the patched crates** of `ports/rust` in the pack,
+      so that `cargo build` works without `leptos-cargo`; and the `mgf` crate.
+- [ ] **Measured**: the pack's size, memory and time for a small program, and
+      for one with many crates (ripgrep).
 
 ## 2027.1b and 2027.2c: USB Wi-Fi and Bluetooth
 
