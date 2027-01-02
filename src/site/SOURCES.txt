@@ -1,0 +1,20 @@
+Source code of the programs here
+================================
+
+LeptOS, and the apps that come with it:
+
+    https://github.com/schoffi92/LeptOS
+
+    third_party/fetch.py there gets the programs by others that are part of
+    it, each from its own address, and puts LeptOS's changes on them.
+
+Programs by others, made for LeptOS (Clang, CMake, Python, nano, rsync, Vim,
+Jackdaw, Linux, ...):
+
+    https://github.com/schoffi92/LeptOS-DevKit, folder ports/
+
+    Each has a folder there. Its build.sh names the release it is built from,
+    its address and its SHA-256; leptos.patch holds the changes for LeptOS.
+    Running build.sh makes the pack.
+
+Each program's licence is in its pack, in share/doc/ or doc/.

@@ -1,0 +1,11 @@
+# The categories of the apps on LeptOS's own update source (mk/site.mk):
+# the Software Center's list can show one alone. An app not named here is
+# only under "All".
+Games: doom leptgp
+Graphics: gears imageview paint sdldemo
+Internet: dropbear links mail netsurf rsync
+Office: calc calendar clock contacts docview epubreader mdedit pdfview sheet
+Programming: clang cmake d8 devkit luajit make nasm ncurses ninja node python qjs sqlite3
+Sound and video: ffplay jackdaw jukebox openal play schism
+System: linux monitor software sysmon
+Tools: 7zz archives bat edit fd hexyl micro nano ripgrep vim xz

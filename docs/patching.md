@@ -386,6 +386,13 @@ before they are over. The release's ISO is on the same server, beside
 else is there. An app is offered as an update only if the version in its
 manifest is higher.
 
+Programs by others, which the DevKit's `ports/` builds (Clang, CMake, Python,
+...), are offered too: put their packs into `release/ports/`, built with the
+same pack key, or name them in `SITE_PORTS`. Build them anew for a release that
+changed the C library's types. `src/site/categories` says under which heading
+the Software Center shows an app. `SOURCES.txt` on the site tells where the
+source code is; the licences of many of these programs ask for that.
+
 The folders are by version: `packs/2027.1/` has the packs whose oldest LeptOS
 is 2027.1, `patches/2027.1/` the patches put on 2027.1. In the list that is
 each app's `"needs_os"`. It is the version the packs were built with, or
