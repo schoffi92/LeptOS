@@ -4,16 +4,22 @@
 #   make update-site
 #       build/site/: what belongs on the web server at UPDATE_URL
 #       (mk/drive.mk): the packs of the ISO, without the test packs, and
-#       their list, signed with PACK_KEY. Upload packs/ and patches/ first,
-#       index.json and index.json.minisig last.
+#       their list, signed with PACK_KEY, and the home page. Upload packs/
+#       and patches/ first, index.json and index.json.minisig last.
 #       SITE_PATCHES="<a.lpatch> ..."   the system patches to offer
 #       SITE_DAYS=90                    how long the list is good
+#
+# The home page is src/site/index.html. It offers the ISO once
+# pack_release.bat has made release/leptos-<version>.iso and its .sha256, and
+# says that it is coming before that. Its picture is release/desktop.png, if
+# there is one (not in the repository).
 #
 # Made anew each time, so it holds nothing old. The keys' paths are in
 # repo.json, which stays in BUILD_DIR.
 SITE_DIR   := $(OUT_DIR)/site
 SITE_WORK  := $(BUILD_DIR)/site
 SITE_DAYS  ?= 90
+SITE_ISO   := release/leptos-$(LEPTOS_VERSION).iso
 SITE_PACKS := $(filter-out $(BUILD_DIR)/tests.lapp $(BUILD_DIR)/greet.lapp,$(ISO_PACKS))
 
 # mkrepo, the Software Center's, for this machine, and the minisign it runs.
@@ -29,7 +35,7 @@ $(HOST_MINISIGN): src/user/apps/minisign/minisign.c $(HOST_SIGN_SRC) src/user/li
 	$(HOSTCC) -std=gnu11 -O2 -Wall -Wextra $(HOST_SIGN_CFLAGS) -o $@ src/user/apps/minisign/minisign.c $(HOST_SIGN_SRC)
 
 # The list of before stays in SITE_WORK: a list's number has to grow.
-update-site: $(SITE_PACKS) $(SITE_PATCHES) $(MKREPO) $(HOST_MINISIGN) $(PACK_PUB) $(PATCH_PUB)
+update-site: src/site/index.html $(SITE_PACKS) $(SITE_PATCHES) $(MKREPO) $(HOST_MINISIGN) $(PACK_PUB) $(PATCH_PUB)
 	rm -rf $(SITE_WORK)/packs $(SITE_WORK)/patches $(SITE_DIR)
 	mkdir -p $(SITE_WORK)/packs $(SITE_WORK)/patches $(SITE_DIR)
 	cp $(SITE_PACKS) $(SITE_WORK)/packs/
@@ -38,5 +44,13 @@ update-site: $(SITE_PACKS) $(SITE_PATCHES) $(MKREPO) $(HOST_MINISIGN) $(PACK_PUB
 	    '$(SITE_DAYS)' '$(PACK_KEY)' '$(abspath $(PACK_PUB))' '$(abspath $(PATCH_PUB))' > $(SITE_WORK)/repo.json
 	PATH="$(abspath $(dir $(HOST_MINISIGN))):$$PATH" $(MKREPO) $(SITE_WORK)
 	cp -r $(SITE_WORK)/packs $(SITE_WORK)/patches $(SITE_WORK)/index.json $(SITE_WORK)/index.json.minisig $(SITE_DIR)/
+	drop() { set -- "$$@" -e "/<!--$$1-->/,/<!--\/$$1-->/d"; shift; sed "$$@"; }; \
+	if [ -f $(SITE_ISO) ] && [ -f $(SITE_ISO).sha256 ]; then \
+	    (cd release && sha256sum -c $(notdir $(SITE_ISO)).sha256) >&2 || exit 1; \
+	    drop coming -e 's/@VERSION@/$(LEPTOS_VERSION)/g' -e "s/@SHA256@/$$(cut -d' ' -f1 $(SITE_ISO).sha256)/" \
+	        -e "s/@SIZE@/$$(($$(stat -c %s $(SITE_ISO)) / 1000000))/" src/site/index.html; \
+	else drop released src/site/index.html; fi > $(SITE_WORK)/page || exit 1; \
+	if [ -f release/desktop.png ]; then cp release/desktop.png $(SITE_DIR)/; cat $(SITE_WORK)/page; \
+	else drop picture $(SITE_WORK)/page; fi | sed '/^<!--\/*[a-z]*-->$$/d' > $(SITE_DIR)/index.html
 
 .PHONY: update-site

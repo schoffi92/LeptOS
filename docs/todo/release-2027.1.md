@@ -85,7 +85,9 @@ Software Center. The wider list is in [usable-system.md](usable-system.md).
         (`make update-site`). Its time is limited (90 days): renew it before.
       - [x] Apps that came with LeptOS are updated from it too, if the
         source's own key signed them.
-      - [x] `make update-site` makes the folder to upload.
+      - [x] `make update-site` makes the folder to upload, with a home page.
+      - [ ] On the day: `pack_release.bat`, then `make update-site`, so that the
+        page offers the ISO; then upload both.
 - [ ] **Signing keys**: make the final ones and back them up. After the
       release they cannot change.
 - [x] **Licences**: the exception for programs, in `LICENSE`, confirmed on

@@ -375,7 +375,10 @@ make update-site SITE_PATCHES="build/leptos-2027.1-to-2027.1a.lpatch"
 ```
 
 makes the folder to upload (`mk/site.mk`): the ISO's packs without the test
-packs, the patches named, and the signed list. Upload `packs/` and `patches/`
+packs, the patches named, the signed list, and the home page
+(`src/site/index.html`). The page offers the ISO once `pack_release.bat` has
+made it in `release/`, and until then says that it is coming; its picture is
+`release/desktop.png`, which is not in the repository. Upload `packs/` and `patches/`
 first, `index.json` and `index.json.minisig` last: until then visitors have the
 old list. The list is good for 90 days (`SITE_DAYS`); make and upload it anew
 before they are over. The release's ISO is on the same server, beside
